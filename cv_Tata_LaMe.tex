@@ -1,0 +1,102 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Degree in Mechanical Engineering \& Master in Numerical Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+\cvsection{Education}
+\begin{cventries}
+  \cventry
+    {Double Degree – Mechanical Engineering \& Master 2 in Numerical Solid Mechanics}
+    {Centrale Lyon -- ENISE \& École Nationale Supérieure Polytechnique de Yaoundé}
+    {Saint-Étienne, France / Yaoundé, Cameroon}
+    {2020 -- 2026 (expected)}
+    {
+      \begin{cvitems}
+        \item Specialisation in computational mechanics and advanced simulation.
+        \item Key courses: Finite Element Method, Continuum Mechanics, Fracture Mechanics, Creep \& Viscoplasticity, Thermal Sciences.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Research \& Industrial Experience}
+\begin{cventries}
+  \cventry
+    {Master Internship – Deterministic‑Stochastic Coupling (DEM + Markov chains)}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mar. 2026 -- Sep. 2026}
+    {
+      \begin{cvitems}
+        \item Coupled DEM simulations with a time‑dependent stochastic model – sensitivity analysis (DoE, Monte Carlo).
+        \item Implemented numerical pipelines in Python (NumPy, SciPy, PyTorch).
+      \end{cvitems}
+    }
+  \cventry
+    {Research Project – Nonlinear FEM Solver for Fatigue (Dang Van Criterion)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mar. 2026}
+    {
+      \begin{cvitems}
+        \item Developed a 3D FEM code in Python/C++ for thermo‑mechanical, static, modal, and transient analyses.
+        \item Validated against analytical benchmarks and Abaqus.
+        \item Deployed as web app: \texttt{huggingface.co/spaces/ktongue/simulations\_apps}
+      \end{cvitems}
+    }
+  \cventry
+    {Research Project – Physics‑Informed Neural Networks (PINN) for Material Identification}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item Built a PINN (PyTorch) coupling deep learning with physical constraints – surrogate modelling and inverse analysis.
+        \item Deployed at: \texttt{huggingface.co/spaces/ktongue/material\_identification}
+      \end{cvitems}
+    }
+  \cventry
+    {Engineering Internship – Industrial Diagnostics \& Data Analysis}
+    {SOPECAM}
+    {Yaoundé, Cameroon}
+    {May 2024 -- Sep. 2024}
+    {
+      \begin{cvitems}
+        \item Instrumentation (vibration, temperature), signal processing, failure mode analysis.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Technical Skills}
+\begin{cvskills}
+  \cvskill{Finite Element Methods}{Abaqus, SolidWorks Simulation, ANSYS Workbench; custom FEM solver (Python/C++).}
+  \cvskill{Material Modelling}{Creep (primary/secondary), plasticity, thermo‑elasticity, damage, wear, corrosion (concepts).}
+  \cvskill{Optimisation \& Uncertainty}{DoE, Monte Carlo, sensitivity analysis, reduced‑order modelling, topology optimisation (motivated).}
+  \cvskill{Programming}{Python (NumPy, SciPy, PyTorch, Matplotlib), C/C++, MATLAB, Git.}
+  \cvskill{Languages}{French (native), English (B2 – certified, technical proficiency).}
+\end{cvskills}
+
+\cvsection{Selected Projects \& Certifications}
+\begin{cvitems}
+  \item Microstructure segmentation (Python, OpenCV) – feature extraction for degraded zones.
+  \item Design of a 3‑axis CNC machine (SolidWorks, manufacturing) – mechanical system optimisation.
+  \item Certifications: MATLAB (advanced), Google Advanced Data Analytics, IBM Data Analyst.
+  \item Robotics club: sensor integration, real‑time processing, team collaboration.
+\end{cvitems}
+
+\end{document}

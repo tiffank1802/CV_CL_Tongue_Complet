@@ -1,0 +1,168 @@
+%-------------------------------------------------------------------------------
+% Kevin Tongue - CV - Navier Lab / IMSIA PhD (Brittle Fracture, Perturbation Models, GPU)
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.2cm, right=1.4cm, bottom=1.2cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-skyblue}
+
+\setbool{acvSectionColorHighlight}{true}
+\setbool{acvHeaderSocialRightLine}{false}
+
+\name{Kevin}{Tongue}
+\position{Mechanical Engineering \& Numerical Mechanics — PhD Applicant}
+\address{65 Rue Jean Parot, 42000 Saint-\'Etienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+
+\makecvheader
+
+\begin{cvparagraph}
+Double-degree student in Mechanical Engineering and MSc in Numerical Solid Mechanics (Centrale Lyon -- ENISE), with a strong background in finite-element and meshless numerical methods, scientific computing, and machine-learning-augmented mechanics. Currently developing a coupled discrete-element / Markov-chain numerical pipeline for granular media, and previously built a custom non-linear FEM solver and Physics-Informed Neural Networks for solid mechanics problems. Motivated to apply a PhD at Navier Lab / IMSIA on perturbation-based, GPU-accelerated variational fracture models for interface design, combining a solid theoretical mechanics background with hands-on numerical-solver development.
+\end{cvparagraph}
+
+%-------------------------------------------------------------------------------
+\cvsection{Education}
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+\cventry
+{Double Degree -- Mechanical Engineering \& Master 2 in Numerical Solid Mechanics}
+{Centrale Lyon -- ENISE}
+{Saint-\'Etienne, France}
+{2023 -- 2026 (expected)}
+{
+  \begin{cvitems}
+    \item Joint programme combining an engineering degree (mechanical engineering) and a research master in numerical mechanics, in collaboration with ENSPY.
+    \item Key courses: Finite Element Method, Continuum Mechanics, Fracture \& Damage Mechanics fundamentals, Fluid Dynamics, Heat Transfer, Uncertainty Quantification, Scientific Computing.
+  \end{cvitems}
+}
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+\cvsection{Research \& Professional Experience}
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+\cventry
+{Master Internship -- Deterministic--Stochastic Coupling for Granular Segregation}
+{IMT Mines Albi \& IMT Mines Saint-\'Etienne}
+{Albi / Saint-\'Etienne, France}
+{Mar. 2026 -- Sep. 2026}
+{
+  \begin{cvitems}
+    \item Coupling Discrete Element Method (DEM) simulations with an inhomogeneous Markov chain model -- multi-physics, multi-scale numerical modelling of granular systems, requiring careful handling of discretized front/interface evolution.
+    \item Designed Design-of-Experiments (DoE) campaigns and performed Monte Carlo sensitivity analyses to characterize segregation behaviour.
+    \item Implemented numerical pipelines in Python (NumPy, SciPy, PyTorch), with emphasis on computational efficiency and reproducibility.
+  \end{cvitems}
+}
+
+\cventry
+{Research Project -- Non-Linear FEM Solver for Fatigue Prediction (Dang Van Criterion)}
+{Centrale Lyon -- ENISE}
+{Saint-\'Etienne, France}
+{Oct. 2025 -- Mar. 2026}
+{
+  \begin{cvitems}
+    \item Developed a custom non-linear finite-element solver from scratch in Python/C++, validated against analytical and reference benchmarks -- direct experience with solver architecture, energy/residual formulations and iterative solution strategies relevant to matrix-free numerical frameworks.
+    \item Deployed as an interactive web application: \href{https://huggingface.co/spaces/ktongue/simulations_apps}{huggingface.co/spaces/ktongue/simulations\_apps}.
+  \end{cvitems}
+}
+
+\cventry
+{Research Project -- Physics-Informed Neural Networks (PINN) for Material Identification}
+{Centrale Lyon -- ENISE}
+{Saint-\'Etienne, France}
+{2025}
+{
+  \begin{cvitems}
+    \item Built Physics-Informed Neural Networks (PyTorch) embedding governing PDEs (elasticity, heat equation) as soft constraints -- experience with automatic differentiation for physics-constrained optimization, directly relevant to adjoint-based topology optimization.
+    \item Deployed at: \href{https://huggingface.co/spaces/ktongue/material_identification}{huggingface.co/spaces/ktongue/material\_identification}.
+  \end{cvitems}
+}
+
+\cventry
+{Engineering Internship -- Industrial Diagnostics \& Data Processing}
+{SOPECAM}
+{Yaound\'e, Cameroon}
+{May 2024 -- Sep. 2024}
+{
+  \begin{cvitems}
+    \item Instrumentation and data acquisition (vibration, temperature); signal processing and analysis in Python.
+  \end{cvitems}
+}
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+\cvsection{Relevant Technical Skills}
+%-------------------------------------------------------------------------------
+\begin{cvskills}
+  \cvskill {Numerical Methods}      {Finite Element Method (Abaqus, custom Python/C++ solver), Discrete Element Method, variational/energy-minimization formulations, finite differences, mesh-free concepts, automatic differentiation \& adjoint-based optimization}
+  \cvskill {Solid \& Fracture Mechanics} {Continuum mechanics, elasticity, structural mechanics, fatigue (Dang Van criterion), fundamentals of fracture mechanics and crack-front modelling}
+  \cvskill {Scientific Machine Learning} {Physics-Informed Neural Networks (PyTorch), Markov chain modelling, Monte Carlo sensitivity analysis, Design of Experiments}
+  \cvskill {Programming \& HPC}      {Python (NumPy, SciPy, PyTorch), C/C++, MATLAB, Git, web-app deployment (Hugging Face); strong interest in GPU-accelerated spectral/solver methods}
+  \cvskill {CAD \& Simulation Tools} {SolidWorks, CATIA, Abaqus}
+  \cvskill {Languages}              {French (native), English (B2 certified -- professional proficiency, TOEIC)}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+\cvsection{Additional Academic Projects}
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+\cventry
+{Soft Robot Digital Twin -- FEM, Newmark Integration, Kalman Filter, PID/LQR Control}
+{Centrale Lyon -- ENISE}
+{Saint-\'Etienne, France}
+{}
+{
+  \begin{cvitems}
+    \item Developed a MATLAB digital-twin framework coupling a FEM structural model, Newmark time integration, a Kalman filter for state estimation, and PID/LQR control -- experience in coupling structural solvers with optimization and control loops.
+    \item Project reference: \href{https://github.com/tiffank1802/Robot-souple}{github.com/tiffank1802/Robot-souple}.
+  \end{cvitems}
+}
+
+\cventry
+{Microstructural Image Segmentation}
+{Centrale Lyon -- ENISE}
+{Saint-\'Etienne, France}
+{}
+{
+  \begin{cvitems}
+    \item Image segmentation pipeline for microstructural characterization (OpenCV, SciPy), relevant to identifying and quantifying interfacial heterogeneities.
+  \end{cvitems}
+}
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+\cvsection{Extracurricular \& Soft Skills}
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+\cventry
+{Core Member -- Robotics Group}
+{Centrale Lyon -- ENISE}
+{Saint-\'Etienne, France}
+{Nov. 2024 -- Present}
+{
+  \begin{cvitems}
+    \item Sensor integration, real-time data processing, collaborative project management.
+    \item Rigorous, curious, team player, quick learner, strong analytical thinking.
+    \item Availability: from late 2026; full mobility to Champs-sur-Marne or Palaiseau.
+  \end{cvitems}
+}
+
+\end{cventries}
+
+\end{document}

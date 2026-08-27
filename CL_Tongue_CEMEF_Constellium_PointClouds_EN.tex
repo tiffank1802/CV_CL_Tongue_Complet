@@ -1,0 +1,34 @@
+% !TEX TS-program = xelatex
+% CL_Tongue_CEMEF_Constellium_PointClouds_EN.tex
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\name{Kevin}{Tongue}
+\position{Application for PhD Position -- CEMEF / Constellium}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+\begin{document}
+\makecvheader[C]
+\begin{cvletter}
+    {CEMEF -- Mines Paris-PSL \\
+     Attn: Prof. David Ryckelynck, Prof. Pierre-Olivier Bouchard}
+    {\today}
+\makelettertitle
+\lettersection{Dear Prof. Ryckelynck and Prof. Bouchard,}
+I am writing to apply for the PhD position "Scientific Machine Learning using point clouds applied to the mechanical characterization of aluminum alloys at high temperature," proposed by CEMEF in partnership with Constellium. I am currently completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE (graduation expected September 2026), and I am seeking to pursue doctoral research combining physically-informed machine learning with computational mechanics, which is precisely the ambition of this project.
+\lettersection{Why this project}
+Building gray-box digital twins that couple the rigor of finite element simulation with the efficiency of learned reduced representations, in order to exploit partial and heterogeneous experimental data, is exactly the kind of methodology I have been developing throughout my training. The prospect of predicting internal thermomechanical fields in near real time from sparse observables, and of turning the hot compression test into a reverse design tool, resonates strongly with two of my own projects: a Kalman-filter-based digital twin for field reconstruction from indirect measurements, and a physics-informed neural network for inverse material identification.
+\lettersection{What I can bring}
+As part of a digital twin project at Centrale Lyon -- ENISE, I built a state estimator, based on a discrete-time Kalman filter, to predict the displacement field at the free extremity of a compliant beam-like structure while the excitation was applied at an arbitrary distance from the observation point, using only a reduced set of sensor measurements away from the point of interest. I implemented the full prediction-update cycle: propagation of the state and its error covariance through the FEM/Newmark model of the structure (prediction step), computation of the innovation between predicted and measured outputs, derivation of the Kalman gain from the predicted covariance and the measurement noise model, and correction of the state estimate and covariance update at each time step. This work trained me concretely in sequential data assimilation and in the trade-offs between model-based prediction and measurement correction for real-time state and field reconstruction, a problem structurally close to inferring internal stress, strain, and temperature fields in the hot compression test from partial experimental observables. In collaboration with the LTDS laboratory, I also developed a physics-informed neural network (PyTorch) for the inverse identification of constitutive-law parameters: I encoded the governing PDEs (heat conduction and elasticity) directly into the loss function through automatic differentiation, so that the network is penalized both on the mismatch to sparse experimental or simulated field data and on the residual of the physical equations at collocation points, allowing the joint reconstruction of the underlying fields and the identification of unknown material parameters from incomplete measurements; this approach directly mirrors the physics-informed, gray-box philosophy central to this thesis. My genuine appetite for research was confirmed during my master's internship at IMT Mines Albi and IMT Mines Saint-Étienne, where I coupled discrete element simulations with an inhomogeneous Markov chain model to describe granular segregation, my first immersion in a research environment, which trained me in the autonomy and scientific rigor needed to carry an open-ended investigation forward. This foundation is reinforced by the CHELS-shared MIAM course (Méthodes d'Intelligence Artificielle pour la Mécanique) at Centrale Lyon -- ENISE, covering classical machine learning algorithms (clustering, linear and multilinear regression), neural network architectures, optimal control, and the integration of physical priors into neural networks leading to PINNs, which gives me both the theoretical grounding and the practical fluency in the AI toolbox this project requires.
+\lettersection{Motivation}
+I am particularly drawn to research at the interface of computational mechanics, materials science, and artificial intelligence, and the close collaboration with Constellium's C-TEC center, bridging theoretical models with real industrial data, is a strong motivation for me. I am available from October 2026 and fully mobile geographically. I would welcome the opportunity to discuss this project with you further and thank you for considering my application.
+\closing{Yours sincerely,}
+\makeletterclosing
+\end{cvletter}
+\end{document}

@@ -1,0 +1,34 @@
+% !TEX TS-program = xelatex
+% CL_Tongue_Constellium_EM2C_ScrapRemelting_EN.tex
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=.8cm, top=.8cm, right=.8cm, bottom=.8cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\name{Kevin}{Tongue}
+\position{Application for PhD Position -- EM2C / Constellium C-TEC}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+\begin{document}
+\makecvheader[C]
+\begin{cvletter}
+    {EM2C -- CentraleSupélec / Université Paris-Saclay \\
+     Attn: Dr. Aymeric Vié, Dr. Morgan Chabanon, Dr. Benoît Rousseau}
+    {\today}
+\makelettertitle
+\lettersection{Dear Dr. Vié, Dr. Chabanon, and Dr. Rousseau,}
+I am writing to apply for the CIFRE PhD position "Multi-scale modelling of aluminium scrap stack remelting in industrial furnaces," conducted between EM2C, LTeN, and Constellium's C-TEC. I am currently completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE (graduation expected September 2026), and I am seeking to pursue doctoral research linking local-scale heat-transfer physics to homogenised, industrially usable models, which is precisely the ambition of this project.
+\lettersection{Why this project}
+Coupling high-fidelity simulations of local melting -- radiative, convective, and conductive heat transfer, evolving solid-liquid interfaces, and surface oxidation -- to a homogenised model of an entire evolving scrap bed is a genuinely multi-scale modelling challenge, and one that touches directly on two threads of my training: physically-based thermomechanical simulation, and the construction of reduced or homogenised representations from detailed local physics. The prospect of validating such a model against real industrial furnace scenarios, with a direct decarbonisation motivation, gives the work a concrete and meaningful horizon.
+\lettersection{What I can bring}
+My Master 2 coursework at Centrale Lyon -- ENISE gave me hands-on experience in nonlinear finite element modelling and thermomechanical coupling, together with a dedicated module on model order reduction in which I personally implemented, in MATLAB, both a Proper Orthogonal Decomposition and a Proper Generalized Decomposition solver: building the snapshot matrix from full-order reference solutions, extracting reduced bases by eigendecomposition, and projecting the governing equations onto them via the principle of virtual work. This experience in systematically deriving effective, reduced representations from detailed physical simulations is directly relevant to linking local fragment-scale melting behaviour to the macroscopic thermal evolution of a full scrap bed. In collaboration with the LTDS laboratory, I also implemented a physics-informed neural network (PyTorch, automatic differentiation) embedding the heat conduction equation and elasticity constraints directly in the loss function, for the joint reconstruction of thermal and mechanical fields and the identification of unknown parameters from sparse data, an approach I believe is well suited to problems where high-fidelity simulations are the main source of information and must be exploited efficiently. My master's research internship at IMT Mines Albi and IMT Mines Saint-Étienne, coupling discrete element simulations of granular media with an inhomogeneous Markov chain model, gave me direct experience with evolving-geometry particle-bed systems and with linking local particle-scale rules to statistical descriptions of bulk behaviour, a methodological parallel to the scrap-bed reorganisation central to this thesis. Finally, my personal research project on the Dang Van fatigue criterion, developed as two independently cross-validated numerical implementations in Python, trained me to rigorously benchmark competing physical formulations against reference cases, while my practice of C++ with the Eigen and deal.II libraries for finite element problems, alongside Python and MATLAB, gives me the numerical toolset needed to develop the high-fidelity local simulations this project requires.
+\lettersection{Motivation}
+I am particularly drawn to research combining rigorous multi-scale physical modelling with a concrete industrial and environmental impact, and the dual EM2C-Constellium environment of this project, with direct validation against industrial furnace data, is a strong motivation for me. I am available from October 2026 and fully mobile geographically. I would welcome the opportunity to discuss this project with you further and thank you for considering my application.
+\closing{Yours sincerely,}
+\makeletterclosing
+\end{cvletter}
+\end{document}

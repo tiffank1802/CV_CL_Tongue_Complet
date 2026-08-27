@@ -1,0 +1,34 @@
+% !TEX TS-program = xelatex
+% CL_Tongue_ADEMUS_RETA_FR.tex
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=.8cm, top=.8cm, right=.8cm, bottom=.8cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\name{Kevin}{Tongue}
+\position{Candidature -- Th\`ese CIFRE ADEMUS}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+\begin{document}
+\makecvheader[C]
+\begin{cvletter}
+    {ADEMUS \\
+     \`A l'attention de M. Lucas Geiser et M. Corentin Kerbiriou}
+    {\today}
+\makelettertitle
+\lettersection{Madame, Monsieur,}
+Je me permets de vous adresser ma candidature pour la th\`ese CIFRE "Mod\'elisation a\'eroacoustique et jumeau num\'erique r\'eversible d'un syst\`eme de g\'en\'eration sonore" propos\'ee par ADEMUS. Je termine actuellement un double dipl\^ome d'ing\'enieur en g\'enie m\'ecanique et un Master 2 en M\'ecanique Num\'erique des Solides \`a Centrale Lyon -- ENISE (dipl\^omation pr\'evue en septembre 2026), et je souhaite orienter ma th\`ese vers un sujet alliant exp\'erimentation physique rigoureuse et mod\'elisation pr\'edictive, ce qui correspond exactement \`a la d\'emarche propos\'ee autour de la technologie RETA.
+\lettersection{Pourquoi ce projet}
+Construire un mod\`ele \`a la fois pr\'edictif et r\'eversible, capable de relier les param\`etres physiques et de commande d'un g\'en\'erateur sonore a\'eroacoustique \`a sa signature acoustique, puis d'inverser cette relation pour atteindre une intention sonore donn\'ee, est un probl\`eme qui combine exactement les deux dimensions qui structurent ma formation~: la rigueur exp\'erimentale d'une part, et la mod\'elisation physique et l'identification inverse de param\`etres d'autre part. Le contexte d'une jeune entreprise passant d'une d\'emarche essentiellement exp\'erimentale \`a une approche pr\'edictive me motive particuli\`erement, car il place le doctorant au c\oe ur d'un programme de recherche \`a construire.
+\lettersection{Ce que je peux apporter}
+Ma formation \`a Centrale Lyon -- ENISE et \`a l'ENSPY m'a donn\'e une base solide en m\'ecanique des fluides, en mod\'elisation multiphysique et en simulation num\'erique, que je souhaite aujourd'hui appliquer \`a un syst\`eme a\'eroacoustique concret. Dans le cadre d'un projet de jumeau num\'erique, j'ai d\'evelopp\'e en MATLAB un filtre de Kalman discret permettant de pr\'edire le champ de d\'eplacement \`a l'extr\'emit\'e d'une structure souple \`a partir de mesures indirectes situ\'ees \`a distance du point d'int\'er\^et~: j'ai impl\'ement\'e le cycle complet de pr\'ediction (propagation de l'\'etat et de sa covariance \`a travers un mod\`ele \'el\'ements finis coupl\'e \`a un sch\'ema de Newmark) et de mise \`a jour (calcul de l'innovation, d\'erivation du gain de Kalman \`a partir de la covariance pr\'edite et du mod\`ele de bruit de mesure, correction de l'\'etat), avant d'exploiter cet estimateur pour l'assimilation de donn\'ees et la pr\'ediction en temps r\'eel. Cette exp\'erience d'estimation d'\'etat \`a partir de mesures partielles et indirectes me semble directement transposable \`a la reconstruction d'un mod\`ele physique pr\'edictif du syst\`eme RETA \`a partir de campagnes exp\'erimentales. Par ailleurs, en collaboration avec le laboratoire LTDS, j'ai d\'evelopp\'e un r\'eseau de neurones physiquement inform\'e (PyTorch) pour l'identification inverse de param\`etres de loi de comportement~: j'ai encod\'e les \'equations physiques directement dans la fonction de perte via la diff\'erentiation automatique, permettant la reconstruction conjointe de champs et l'identification de param\`etres inconnus \`a partir de donn\'ees exp\'erimentales partielles, une d\'emarche qui r\'esonne fortement avec l'objectif de construire un mod\`ele r\'eversible capable de remonter des param\`etres techniques \`a partir d'une intention sonore. Mon stage de recherche de master, couplant simulation par \'el\'ements discrets et mod\`ele de cha\^ine de Markov \`a IMT Mines Albi et IMT Mines Saint-\'Etienne, a \'et\'e ma premi\`ere immersion en laboratoire de recherche et a confirm\'e mon go\^ut pour la d\'emarche scientifique autonome et rigoureuse. Enfin, ma pratique de Python et MATLAB, ainsi que mes certifications en analyse de donn\'ees (Google Advanced Data Analytics, IBM Data Analyst), me donnent les outils n\'ecessaires pour le traitement du signal et l'analyse de donn\'ees exp\'erimentales attendus sur ce sujet.
+\lettersection{Motivation}
+Curieux et rigoureux, je suis particuli\`erement attir\'e par les sujets \`a l'interface entre exp\'erimentation physique et mod\'elisation num\'erique, et l'environnement pluridisciplinaire d'une startup comme ADEMUS, au contact direct des \'equipes de conception et de prototypage, correspond exactement au cadre de recherche que je recherche. Je suis disponible \`a partir d'octobre/novembre 2026 et enti\`erement mobile g\'eographiquement. Je me tiens \`a votre disposition pour \'echanger plus en d\'etail sur ce projet et vous remercie de l'attention port\'ee \`a ma candidature.
+\closing{Cordialement,}
+\makeletterclosing
+\end{cvletter}
+\end{document}

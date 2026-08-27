@@ -1,0 +1,58 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double diplôme Ingénieur Génie Mécanique \& Master Mécanique Numérique}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Doctoral Selection Committee\\LTDS – UMR CNRS 5513}{Centrale Lyon ENISE – Saint-Étienne}
+\date{\today}
+\opening{Dear Members of the Committee,}
+\closing{Yours sincerely,}
+\enclosure[Enclosed]{Curriculum Vitae, Academic transcripts}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application – Instrumentation \& modelling of manual grinding (316L)}
+
+I am applying for the PhD position “Instrumentation et modélisation du meulage manuel – intégrité de surface” proposed by EDF R\&D, Framatome and LTDS. I am a final‑year student of the double diploma programme “Ingénieur Génie Mécanique” and “Master 2 Mécanique Numérique” at Centrale Lyon ENISE (graduating September 2026). My training combines a strong engineering background in mechanical systems with advanced numerical simulation skills – a profile directly aligned with this thesis.
+
+\lettersection{Why this thesis?}
+
+The project’s ambition to couple advanced instrumentation (forces, temperature, vibrations) with efficient numerical modelling and machine learning to predict surface integrity after manual grinding is exactly the multidisciplinary challenge I seek. The close collaboration between LTDS, EDF and Framatome, and the opportunity to work on both physical experiments and digital twin development, strongly motivate me.
+
+\lettersection{Key experiences}
+
+\begin{itemize}
+    \item \textbf{Experiment–simulation coupling:} My Master internship at IMT Mines Albi / Saint-Étienne focused on granular segregation using inhomogeneous Markov chains. I coupled deterministic DEM simulations with a stochastic model, performed Design of Experiments (DoE) and sensitivity analyses – a methodology directly transferable to the experimental plans and data–model coupling of this PhD.
+    \item \textbf{Numerical solver development:} I independently implemented a fatigue failure prediction solver (Dang Van criterion) and a Physics‑Informed Neural Network (PINN) for inverse identification of material parameters, demonstrating my ability to develop and validate numerical models.
+    \item \textbf{Instrumentation \& signal processing:} During my engineering internship I set up failure mode analysis and instrumented data collection (vibration, temperature). I am comfortable with sensors and data acquisition, and I use Python (NumPy, SciPy, PyTorch) for signal processing and data fusion.
+    \item \textbf{Machine learning:} My PINN project and Monte Carlo uncertainty quantification provide a solid foundation for implementing ML diagnostics.
+\end{itemize}
+
+\lettersection{Soft skills \& availability}
+
+I am methodical, customer‑oriented (here, the industrial partners), and comfortable in a multicultural environment (French native, English B2 certified). I am willing to travel between Saint‑Étienne, Chatou and Le Creusot. I am available starting September 2026.
+
+Thank you for considering my application. I would be delighted to discuss my profile further.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

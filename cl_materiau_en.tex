@@ -1,0 +1,68 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%   PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Kevin}{Tongue}
+\position{5th Year Student -- Mechanical Engineering \& Numerical Simulation}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+%-------------------------------------------------------------------------------
+%   LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {PhD Selection Committee\\Centre des Matériaux}
+  {Mines Paris -- PSL\\Doctoral School ISMME\\Corbeil-Essonnes, France}
+\date{\today}
+% \opening{Dear Members of the Selection Committee,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae, Academic Transcripts}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Re: Application for PhD Position -- Physically-Informed Modelling of Microstructural Evolution and Residual High-Temperature Creep Lifetime of Reformer Tubes}
+
+This PhD project, conducted in partnership with Air Liquide under the supervision of Prof. Anne-Françoise Gourgues-Lorenzon and Prof. Jacques Besson, proposes to combine metallurgical experimentation, materials mechanics, and physically-based modelling to predict the residual creep lifetime of reformer tubes exposed to very high temperatures. This combination of experimental campaign design, finite element mechanical analysis, and construction of physically motivated models corresponds directly to the scientific approach I wish to develop during my PhD.
+
+As a 5th-year student at Centrale Lyon -- ENISE, completing a Master~2 in \textbf{Numerical Solid Mechanics}, I believe my background in materials mechanics, my hands-on experience in metallurgical characterisation, and my strong interest in experimental work make me well suited to this position.
+
+\lettersection{Key Qualifications}
+
+\textbf{(1) Experimental materials characterisation and surface integrity.} During my engineering training, I carried out laboratory work on the metallurgical characterisation of steels, including \textbf{residual stress measurement by laser spectroscopy}, \textbf{micro-hardness mapping} (Vickers micro-indentation) on machined parts, and \textbf{microstructural characterisation by Scanning Electron Microscopy (SEM)} coupled with \textbf{Energy-Dispersive X-ray Spectroscopy (EDXS)}. This work, focused on the experimental study of operations ensuring the surface integrity of machined parts, gave me direct practical experience with the microstructural characterisation and stress/hardness measurement techniques essential to this project, particularly for the detailed investigation of crept specimens and in-service tubes.
+
+\textbf{(2) Materials mechanics and viscoplastic behaviour.} My training has given me a solid foundation in continuum mechanics, fracture mechanics, and nonlinear constitutive laws (plasticity, viscoplasticity, thermo-elasticity). I developed and validated a 3D nonlinear finite element solver (Python/C++) covering static, modal, and transient dynamic analyses, and applied it to validate the Dang Van multiaxial fatigue criterion -- an approach to identifying mechanical behaviour from experimental data that is directly transferable to characterising the creep behaviour of the austenitic steels targeted by this project.
+
+\textbf{(3) Physically-based modelling and parameter identification.} In a project conducted with the LTDS laboratory, I developed a Physics-Informed Neural Network (PINN) for the inverse identification of constitutive law parameters from compression test data, combining machine learning with physical constraints derived from elasticity and plasticity. This experience of identifying models from limited experimental data while incorporating underlying physical mechanisms is directly relevant to building a creep lifetime model that integrates an internal ageing variable.
+
+\textbf{(4) Experimental campaign design and data--model coupling.} My current research internship, conducted jointly at IMT Mines Albi and IMT Mines Saint-Étienne, focuses on coupling deterministic simulations (DEM) with stochastic models (Markov chains) to characterise a complex physical phenomenon from experimental data. I design Design of Experiments (DoE) plans and perform Monte Carlo sensitivity analyses -- a test-matrix design methodology directly transferable to building a minimal yet informative creep testing matrix, as envisioned in this project.
+
+\textbf{(5) Scientific programming and experimental data processing.} I am proficient in \textbf{Python} (NumPy, SciPy, PyTorch, Matplotlib), \textbf{C/C++}, and MATLAB, with experience processing data from mechanical tests (signals, microstructure images) and coupling it with finite element simulations -- skills essential for exploiting in-service monitoring data and accelerated creep test results at the core of this project.
+
+\lettersection{Motivation}
+
+I am particularly motivated by the combined fundamental and applied dimension of this project: understanding the physical mechanisms coupling microstructural evolution, viscoplastic deformation, and cavitation damage, while building a model robust and simple enough to be deployed by Air Liquide for the actual assessment of in-service tube lifetime. The Centre des Matériaux, renowned for its expertise in fracture mechanics and mechanical metallurgy, together with the opportunity to work in close contact with an industrial environment facing significant field challenges, align fully with the applied research project I wish to pursue during my PhD.
+
+Thank you for considering my application. I look forward to discussing how my profile can contribute to this project.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

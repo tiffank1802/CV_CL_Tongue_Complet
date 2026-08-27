@@ -1,0 +1,55 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=.8cm, right=2cm, bottom=.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Software Engineer -- Finite Element Frameworks \& Scientific Computing}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Siemens Software Recruitment Team\\Simcenter STAR-CCM+, Digital Industries}{France}
+\date{\today}
+% \opening{Dear Hiring Team,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Application for Software Engineer, Finite Element Framework (Job ID 505693)}
+
+I am writing to apply for the Software Engineer position on the Simcenter STAR-CCM+ Finite Element framework team. I am completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE, after an engineering cycle at ENSPY (Yaound\'e) focused on continuum mechanics and numerical analysis. This dual curriculum has given me a solid theoretical understanding of the finite element method and the ability to relate the equations I implement to the physical phenomena they represent, which matters when developing multiphysics simulation software rather than treating it as a black box.
+
+\lettersection{Why this role}
+
+My coursework covers the variational formulation of elliptic PDEs, discretisation and error analysis, implicit and explicit time integration schemes, and Lagrangian/splitting methods for the Navier--Stokes equations, alongside model order reduction and uncertainty quantification. I am drawn to this role because it sits exactly at the intersection of these theoretical foundations and the large-scale, performance-oriented software engineering I want to grow into, particularly the challenge of adapting a mature FEM framework to modern GPGPU and multicore hardware.
+
+\lettersection{How my profile fits}
+
+I work regularly in C/C++ with an object-oriented approach, and I have used Eigen for linear algebra and explored the deal.II and FEniCS ecosystems to assemble weak forms and discretise PDEs, which gives me a working familiarity with the design principles behind modern finite element frameworks such as the one your team maintains. During my current master's research internship at IMT Mines Albi and IMT Mines Saint-\'Etienne, I designed and implemented an object-oriented Python library coupling Discrete Element Method simulations with an inhomogeneous Markov chain model of granular segregation, with dedicated classes for particle populations, transition-matrix construction and segregation-state management. Building this library from the ground up was my first real exercise in structuring research code as reusable, maintainable software rather than a one-off script, and it strengthened my appreciation for clean architecture in large scientific codebases. In a separate project, I implemented and cross-validated two independent numerical approaches to the Dang Van multiaxial fatigue criterion, which sharpened my ability to reason about the trade-off between numerical rigour and computational cost, a question I understand is central to your work on GPGPU and multicore acceleration.
+
+I do not yet have production experience with CUDA or MPI-parallel environments, but I have the mathematical and mechanical background to understand what these tools are solving for, and I am keen to build the corresponding HPC skills on the job.
+
+\lettersection{Availability}
+
+I am methodical, team-oriented, and fluent in French (native) and English (B2 certified). I am available from October 2026 with full geographic mobility across France, Belgium, the Netherlands and Czechia.
+
+Thank you for considering my application. I would welcome the opportunity to discuss my profile further.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

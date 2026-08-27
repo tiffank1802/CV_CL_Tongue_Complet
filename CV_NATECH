@@ -1,0 +1,159 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%   PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Kevin}{Tongue}
+\position{Predictive Modeling and Quantification of Natech Risk by Coupling\\
+Extreme Value Theory and Bayesian Networks -- Pollutant Transport by Slope Flows}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+%-------------------------------------------------------------------------------
+%   EDUCATION
+%-------------------------------------------------------------------------------
+\cvsection{Education}
+
+\begin{cventries}
+  \cventry
+    {Master 2 in Numerical Solid Mechanics}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2025 -- 2026}
+    {}
+
+  \cventry
+    {Engineering Degree in Mechanical Engineering (Numerical Simulation Specialization)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2023 -- 2026}
+    {}
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%   PROFESSIONAL & RESEARCH EXPERIENCE
+%-------------------------------------------------------------------------------
+\cvsection{Professional \& Research Experience}
+
+\begin{cventries}
+  \cventry
+    {Master Internship -- Modeling of Granular Segregation using Inhomogeneous Markov Chains}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mar. 2026 -- Sep. 2026}
+    {
+      \begin{cvitems}
+        \item{Development of a \textbf{coupled deterministic--stochastic framework}: deterministic DEM simulations provide particle-scale data used to build time-dependent \textbf{inhomogeneous Markov chain} transition matrices, capturing the non-stationary dynamics of segregation.}
+        \item{Calibration of the stochastic model from simulation outputs; \textbf{Monte Carlo--based sensitivity analysis} on transition probabilities.}
+        \item{Implementation of the full numerical pipeline in \textbf{Python} (NumPy, SciPy, Matplotlib) for data extraction, model fitting, and visualization.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Research Project -- Fatigue Failure Prediction Solver (Dang Van Criterion)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mar. 2026}
+    {
+      \begin{cvitems}
+        \item{Implementation of a \textbf{numerical solver} for multiaxial fatigue prediction based on the \textbf{Dang Van criterion}; validation against analytical benchmarks.}
+        \item{Deployed as a web application: \texttt{huggingface.co/spaces/ktongue/simulations\_apps}}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Research Project -- Material Constitutive Law Identification using PINNs}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item{Development of \textbf{Physics-Informed Neural Networks (PINNs)} coupling deep learning with governing equations for \textbf{inverse identification} of material behavior from experimental data.}
+        \item{Deployed at: \texttt{huggingface.co/spaces/ktongue/material\_identification}}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Python Project -- Microstructure Partitioning Model}
+    {École des Mines de Saint-Étienne}
+    {Saint-Étienne, France}
+    {Feb. 2025 -- June 2025}
+    {
+      \begin{cvitems}
+        \item{Development of segmentation algorithms and automated data processing pipelines for microstructure analysis (NumPy, SciPy).}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Engineering Internship -- Industrial Maintenance of Printing Equipment}
+    {SOPECAM}
+    {Yaoundé, Cameroon}
+    {May 2024 -- Sep. 2024}
+    {
+      \begin{cvitems}
+        \item{Failure mode analysis and development of preventive maintenance strategies; structured diagnostic methodology.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%   SKILLS
+%-------------------------------------------------------------------------------
+\cvsection{Skills}
+
+\begin{cvskills}
+  \cvskill
+    {Numerical Simulation}
+    {FEM, CFD, DEM, stochastic modeling, Monte Carlo methods, Bayesian inference, extreme value analysis, PINNs.}
+
+  \cvskill
+    {Programming}
+    {\textbf{Python} (NumPy, SciPy, Matplotlib, pandas, PyTorch), \textbf{C/C++}, Matlab/Simulink, Fortran, LaTeX.}
+
+  \cvskill
+    {Data \& Risk Analysis}
+    {Statistical modeling, uncertainty quantification, probabilistic risk assessment, data-driven calibration.}
+
+  \cvskill
+    {CAD \& Tools}
+    {SolidWorks, CATIA, 3DExperience, HuggingFace Spaces deployment.}
+
+  \cvskill
+    {Languages}
+    {French (native), \textbf{English (B2 certified} -- professional proficiency), German (basic).}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+%   EXTRACURRICULAR
+%-------------------------------------------------------------------------------
+\cvsection{Extracurricular Activities}
+
+\begin{cventries}
+  \cventry
+    {Core Member -- Robotics Group}
+    {Centrale Lyon -- ENISE}
+    {}
+    {Nov. 2024 -- Present}
+    {
+      \begin{cvitems}
+        \item{Design of electronic/mechanical systems; project management and teamwork in competition settings.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\end{document}

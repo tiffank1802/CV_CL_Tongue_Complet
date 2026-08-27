@@ -1,0 +1,68 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%   PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Kevin}{Tongue}
+\position{5th Year Student -- Mechanical Engineering \& Numerical Simulation}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+%-------------------------------------------------------------------------------
+%   LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Doctoral Recruitment Committee\\Department of Engineering}
+  {Faculty of Science, Technology and Medicine\\University of Luxembourg\\Kirchberg Campus, Luxembourg}
+\date{\today}
+% \opening{Dear Dr. Kedziora,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae, Academic Transcripts}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Re: Application for Doctoral Researcher Position -- Next-Generation Hybrid Dampers: Integrating Tuned Metamaterials and Particle Damping (Ref.\ UOL08296)}
+
+This project addresses a problem I find genuinely exciting: overcoming the intrinsic limitations of particle damping --- granular jamming and dead zones --- by coupling it with architected metamaterial structures acting as tuned mass dampers, fabricated through Laser Powder Bed Fusion. The combination of computational modelling, machine learning, topology optimisation, and experimental validation to engineer components with tunable dynamic behaviour lies precisely at the intersection of computational mechanics, granular physics, and data-driven design that I wish to pursue during my doctoral studies.
+
+As a 5th-year Mechanical Engineering student at Centrale Lyon -- ENISE, completing a Master~2 in \textbf{Numerical Solid Mechanics}, I believe my combined background in computational mechanics, granular/particle-based simulation, and machine learning for physical systems makes me a strong fit for this position.
+
+\lettersection{Key Qualifications}
+
+\textbf{(1) Granular and particle-based dynamics.} My ongoing Master research internship, conducted jointly at IMT Mines Albi and IMT Mines Saint-Étienne, focuses on \textbf{Discrete Element Method (DEM) simulations} coupled with an inhomogeneous Markov chain model to characterise granular segregation dynamics in mixing devices. This direct, hands-on experience with particle-scale interactions, jamming-related phenomena, and the statistical characterisation of granular systems under dynamic excitation is immediately relevant to modelling particle activity and energy dissipation within the tuned damping cavities proposed in this project.
+
+\textbf{(2) Computational mechanics and structural dynamics.} I developed and validated a complete 3D nonlinear finite element solver (Python/C++) covering static, modal, and \textbf{transient dynamic analyses}, and applied it to the validation of the Dang Van multiaxial fatigue criterion --- directly relevant to the vibration-induced fatigue failure mechanisms this project seeks to mitigate. This solver development experience gives me a solid foundation for the structural modal analysis and resonance-tuning work required to design internal cavities acting as Tuned Mass Dampers.
+
+\textbf{(3) Machine learning and topology optimisation for physical systems.} In a project conducted with the LTDS laboratory, I built a \textbf{Physics-Informed Neural Network (PINN)} in PyTorch, coupling deep learning with physical constraints from elasticity and plasticity, for the inverse identification of constitutive law parameters. This experience in combining data-driven modelling with physical consistency constraints is directly transferable to the machine-learning-assisted design and topology optimisation frameworks central to this thesis.
+
+\textbf{(4) Experimental validation and materials characterisation.} I have practical laboratory experience in mechanical characterisation, including residual stress measurement by laser spectroscopy and micro-hardness mapping on machined specimens, as well as validating numerical models against experimental benchmarks and reference finite element solutions. This gives me the experimental rigour needed to validate the proposed hybrid damping components against laboratory test setups, as emphasised by the Department of Engineering's research philosophy.
+
+\textbf{(5) Scientific programming.} I am proficient in \textbf{Python} (NumPy, SciPy, PyTorch, Matplotlib), \textbf{C/C++}, and MATLAB, with proven experience developing, validating, and deploying numerical codes --- essential for the computational modelling, machine learning simulations, and optimisation frameworks this project requires.
+
+\lettersection{Motivation}
+
+The prospect of developing new design methodologies and numerical tools for vibration-resistant components, combining architected metamaterials, engineered powders, and data-driven optimisation, is both scientifically stimulating and industrially meaningful. I am particularly drawn to the University of Luxembourg's interdisciplinary Department of Engineering, its strong emphasis on coupling numerical simulation with experimental validation, and its close ties to industrial partners in the Greater Region. I am fully available, geographically mobile, and highly motivated to contribute to this research group's ongoing activities in numerical modelling, experimental testing, and project development.
+
+Thank you for considering my application. I look forward to discussing how my profile can contribute to this project.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

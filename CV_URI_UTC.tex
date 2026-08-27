@@ -1,0 +1,140 @@
+%!TEX program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1cm, right=1.4cm, bottom=1.4cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{PhD Candidate -- Multiscale Modelling \& Machine Learning for Materials}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+\homepage{tiffank1802.github.io}
+
+\begin{document}
+
+\makecvheader
+
+\cvsection{Profile}
+
+\begin{cvparagraph}
+Double-degree engineer (Mechanical Engineering) and Master's student in Numerical Solid Mechanics, with direct research experience in multiscale, deterministic--stochastic modelling (bridging particle-scale dynamics to macroscopic distributions), physics-informed machine learning for inverse material identification, and image-based microstructural characterisation. Solid foundations in the finite element method, constitutive and contact modelling, and uncertainty quantification, with the numerical-methods and materials background needed to integrate multiscale simulation, experimental data and interpretable machine learning for materials design.
+\end{cvparagraph}
+
+\cvsection{Education}
+\begin{cventries}
+
+  \cventry
+  {Double Degree: Mechanical Engineering \& Master's in Numerical Solid Mechanics}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {2023 -- 2026}
+  {
+    \begin{cvitems}
+      \item {Master coursework: Finite Element Method (variational formulation, discretisation and error analysis), Continuum Mechanics, Fracture Mechanics, Nonlinear Mechanics, Residual Stress Analysis, Tribology and Mechanical Contacts, Uncertainty Quantification, Design of Experiments.}
+      \item {Scientific machine learning coursework: physics-informed neural networks, automatic differentiation, model order reduction (POD), clustering and regression.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Engineering Cycle, Mechanical Engineering}
+  {ENSPY -- University of Yaound\'e I}
+  {Yaound\'e, Cameroon}
+  {2020 -- 2023}
+  {
+    \begin{cvitems}
+      \item {Continuum mechanics, elasticity, strength of materials, numerical analysis, PDEs \& tensor calculus, materials science.}
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+\cvsection{Relevant Research Projects}
+\begin{cventries}
+
+  \cventry
+  {Master's Research Internship -- Multiscale Deterministic--Stochastic Coupling (DEM + Markov Chains)}
+  {IMT Mines Albi \& IMT Mines Saint-\'Etienne}
+  {Albi / Saint-\'Etienne, France}
+  {2026}
+  {
+    \begin{cvitems}
+      \item {Coupled Discrete Element Method (DEM) simulations, a particle-scale model, with an inhomogeneous Markov chain model to statistically bridge microscopic particle dynamics to macroscopic segregation distributions -- a multiscale, structure-to-property modelling strategy directly analogous to linking atomistic/mesoscale mechanisms to continuum-scale performance.}
+      \item {Designed and implemented an object-oriented Python library (particle populations, transition-matrix construction, segregation-state management) structuring this multiscale coupling.}
+      \item {Ran a Design of Experiments (DoE) plan and Monte Carlo sensitivity analysis to quantify parameter uncertainty, and validated the stochastic model against DEM reference simulations.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Physics-Informed Neural Network (PINN) for Inverse Identification of Constitutive Laws}
+  {Centrale Lyon -- ENISE (collaboration with LTDS Laboratory)}
+  {Saint-\'Etienne, France}
+  {2025}
+  {
+    \begin{cvitems}
+      \item {Built a Physics-Informed Neural Network (PyTorch, automatic differentiation) embedding the heat equation and elasticity constraints directly in the loss function via the PDE residual at collocation points.}
+      \item {Performed inverse identification of constitutive law parameters from compression test data, validating the identified law against an independent FEM simulation -- a data-driven, physics-constrained approach to structure--property prediction directly transferable to modelling cementitious composites.}
+      \item {Implemented the full pipeline: preprocessing, training loop, hyperparameter tuning, result visualisation and interpretation. Deployed as a web app: \href{https://huggingface.co/spaces/ktongue/ID_Mat_PINNs}{huggingface.co/spaces/ktongue/ID\_Mat\_PINNs}.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Microstructural Image Segmentation for Materials Characterisation}
+  {\'Ecole des Mines de Saint-\'Etienne}
+  {Saint-\'Etienne, France}
+  {Feb. -- Jun. 2025}
+  {
+    \begin{cvitems}
+      \item {Processed and segmented microstructural images (Python, OpenCV, SciPy); performed geometric feature extraction and statistical characterisation of material phases -- directly transferable to microscopy-based microstructural analysis of cementitious samples.}
+      \item {Developed modular segmentation and classification algorithms applicable to materials with heterogeneous microstructures.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Tribology and Mechanical Contacts -- Elastic, Adhesive and Elasto-Plastic Contact Modelling}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {Jan. -- Feb. 2026}
+  {
+    \begin{cvitems}
+      \item {Parametric study of Hertzian contact and comparative evaluation of elastic-limit criteria (Tresca, Von Mises, Tabor) across six materials, and multi-regime modelling (elastic, elasto-plastic, plastic) -- hands-on experience relating microstructural/material parameters to macroscopic mechanical response.}
+      \item {Developed theoretical models and post-processing in Python (NumPy, SciPy, Matplotlib); authored four structured technical reports.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Structural Analysis and FEM-Based Redesign of a Child Tractor Drive Axle}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {2025 -- 2026}
+  {
+    \begin{cvitems}
+      \item {FEM modelling under SolidWorks Simulation (boundary conditions, meshing, static analysis); identified stress-concentration failure mechanisms and validated a redesign reducing peak stress by 44\,\% -- continuum-scale structural analysis and durability-oriented design.}
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+\cvsection{Technical Skills}
+\begin{cvskills}
+  \cvskill{Multiscale \& Numerical Modelling}{Finite Element Method, discrete element method (particle-scale), deterministic-stochastic multiscale coupling, model order reduction (POD).}
+  \cvskill{Machine Learning}{Physics-informed neural networks, automatic differentiation, inverse parameter identification, data-driven structure--property modelling.}
+  \cvskill{Materials Characterisation}{Microstructural image segmentation and feature extraction, elasto-plastic and contact-mechanics characterisation, residual stress analysis.}
+  \cvskill{Validation \& Uncertainty}{Design of Experiments, Monte Carlo sensitivity analysis, benchmarking against analytical and reference-software solutions.}
+  \cvskill{Programming}{Python (NumPy, SciPy, PyTorch, OpenCV), C/C++, MATLAB.}
+  \cvskill{Languages}{French (native), English (B2, professional proficiency).}
+\end{cvskills}
+
+\cvsection{Additional Information}
+\begin{cvitems}
+  \item {Availability: from October 2026, full geographic mobility, including relocation between France and the United States for the dual PhD programme.}
+  \item {Research interests: multiscale materials modelling, physics-informed and interpretable machine learning, sustainable materials, structure--property relationships.}
+  \item {Soft skills: analytical rigour, autonomy, curiosity, effective communication in cross-disciplinary and international teams.}
+\end{cvitems}
+
+\end{document}

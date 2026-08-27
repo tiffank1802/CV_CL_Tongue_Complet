@@ -1,0 +1,55 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=.8cm, top=.8cm, right=.8cm, bottom=.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{PhD Candidate -- Deep Surrogates \& Inverse Problems for PDE-based Simulation}
+\address{65, Rue Jean Parot, 42100 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{A. Ribes, N. Benchekroun (EDF Lab Paris-Saclay)\\B. Raffin, P. Rodrigues (Inria Grenoble)}{Saclay, France}
+\date{\today}
+% \opening{Dear Members of the Committee,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application -- Deep PDE Surrogates and Inverse Problems for Industrial Applications (CIFRE, ref. 2026-10277)}
+
+I am writing to apply for the CIFRE PhD position on deep PDE surrogates and inverse problems for industrial applications, jointly supervised by EDF Lab Paris-Saclay and Inria Grenoble. I am completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE, after an engineering cycle at ENSPY (Yaound\'e) focused on continuum mechanics and numerical analysis. This thesis sits exactly at the intersection of the numerical methods and machine learning I have been trained in: building low-cost, learned approximations of PDE-governed physics and calibrating them against real measurements.
+
+\lettersection{Why this thesis}
+
+I am particularly drawn to the two-sided nature of this project: on one hand, designing neural surrogate architectures that approximate expensive numerical solvers; on the other, using simulation-based inference to calibrate these surrogates against sensor data from real industrial equipment, with rigorous uncertainty quantification. Having built a physics-informed neural network myself, I have a direct appreciation for how much value is added when a learned model is confronted with real measurements rather than evaluated on simulation data alone, and I am motivated to work on extending this to problems as complex as electrical machines and seismology.
+
+\lettersection{How my Master's training fits}
+
+For a project in collaboration with the LTDS laboratory, I built a Physics-Informed Neural Network in PyTorch that embeds the heat equation and elasticity constraints directly in the loss function via the PDE residual, and used the trained network to solve an inverse problem: identifying constitutive law parameters from compression test data, validated against an independent FEM simulation. This gave me hands-on experience with exactly the kind of surrogate-plus-calibration workflow this thesis proposes, on a much smaller scale. My Master's coursework in model order reduction (POD) and uncertainty quantification also connects directly to EDF's prior work on POD-based surrogates, and my research internship coupling Discrete Element Method simulations with an inhomogeneous Markov chain model gave me experience reasoning probabilistically about a physical system, running Design of Experiments plans and Monte Carlo sensitivity analyses. In a separate project, I coupled a FEM model with a Kalman filter to assimilate sparse sensor measurements into a real-time state prediction, a data-assimilation problem structurally close to calibrating a digital twin against sensor data.
+
+I do not yet have hands-on experience with simulation-based inference, score-matching estimators or Vision-Transformer-based architectures, but I have a solid foundation in PDE-based modelling, PyTorch and uncertainty quantification, and I am keen to build this specific expertise during the thesis, in close collaboration with the Statify and Datamove teams.
+
+\lettersection{Availability}
+
+I am fluent in French (native) and English (B2 certified), methodical, and comfortable working in cross-disciplinary, industry-academia collaborations. I am available to start on 1 October 2026, based at EDF Lab Paris-Saclay with visiting periods at Inria Grenoble.
+
+Thank you for considering my application. I would welcome the opportunity to discuss how I could contribute to this thesis.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

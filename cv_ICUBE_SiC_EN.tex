@@ -1,0 +1,113 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Degree in Mechanical Engineering \& Master in Numerical Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+\cvsection{Education}
+\begin{cventries}
+  \cventry
+    {Double Degree – Mechanical Engineering \& Master 2 in Numerical Solid Mechanics}
+    {Centrale Lyon -- ENISE \& École Nationale Supérieure Polytechnique de Yaoundé}
+    {Saint-Étienne, France / Yaoundé, Cameroon}
+    {2020 -- 2026 (expected)}
+    {
+      \begin{cvitems}
+        \item Specialisation in computational mechanics and advanced simulation.
+        \item Key courses: Finite Element Method, Continuum Mechanics, Fracture Mechanics, Materials Science, Uncertainty Quantification.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Research \& Professional Experience}
+\begin{cventries}
+  \cventry
+    {Master Internship – Deterministic‑Stochastic Coupling (DEM + Markov chains)}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mar. 2026 -- Sep. 2026}
+    {
+      \begin{cvitems}
+        \item Coupled DEM simulations with a Markov chain – statistical modelling of granular microstructures and uncertainty quantification.
+        \item Designed Design of Experiments (DoE) and performed Monte Carlo sensitivity analysis.
+        \item Implemented numerical pipelines in Python (NumPy, SciPy, PyTorch).
+      \end{cvitems}
+    }
+  \cventry
+    {Research Project – Nonlinear FEM Solver for Fatigue (Dang Van Criterion)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mar. 2026}
+    {
+      \begin{cvitems}
+        \item Developed a 3D FEM code in Python/C++ for static, modal, and transient analyses – validated against benchmarks.
+        \item Deployed as web app: \texttt{huggingface.co/spaces/ktongue/simulations\_apps}
+      \end{cvitems}
+    }
+  \cventry
+    {Research Project – Machine learning identification of a constitutive law from compression tests}
+    {Centrale Lyon -- ENISE (LTDS collaboration)}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item Built a Physics‑Informed Neural Network (PINN) in PyTorch coupling deep learning with physical constraints (elasticity, plasticity).
+        \item Used compression test data from the LTDS laboratory to inversely identify constitutive law parameters.
+        \item Validated the identified law using finite element simulations.
+        \item Deployed at: \texttt{huggingface.co/spaces/ktongue/material\_identification}
+      \end{cvitems}
+    }
+  \cventry
+    {Academic Project – Microstructure Partitioning (Image Segmentation)}
+    {École des Mines de Saint-Étienne}
+    {Saint-Étienne, France}
+    {Feb. -- Jun. 2025}
+    {
+      \begin{cvitems}
+        \item Processed microstructural images (Python, OpenCV, SciPy) – geometric feature extraction and statistical analysis.
+      \end{cvitems}
+    }
+  \cventry
+    {Engineering Internship – Industrial Diagnostics \& Data Processing}
+    {SOPECAM}
+    {Yaoundé, Cameroon}
+    {May 2024 -- Sep. 2024}
+    {
+      \begin{cvitems}
+        \item Instrumentation (vibration, temperature), signal processing, failure mode analysis.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Technical Skills}
+\begin{cvskills}
+  \cvskill{Fracture \& Material Mechanics}{Continuum mechanics, fracture mechanics, cohesive zone models (CZM – basics), phase‑field (to acquire), fatigue, thermo‑elasticity.}
+  \cvskill{Finite Element Methods}{Abaqus, SolidWorks Simulation, custom FEM solver (Python/C++).}
+  \cvskill{Artificial Intelligence \& Machine Learning}{Physics‑Informed Neural Networks (PyTorch), surrogate modelling, data‑driven microstructure generation, inverse identification of constitutive laws.}
+  \cvskill{Programming}{Python (NumPy, SciPy, PyTorch, Matplotlib, OpenCV), C/C++, MATLAB, Git.}
+  \cvskill{Languages}{French (native), English (B2 – technical proficiency).}
+\end{cvskills}
+
+\cvsection{Certifications \& Activities}
+\begin{cvitems}
+  \item Certifications: MATLAB (advanced), Google Advanced Data Analytics, IBM Data Analyst.
+  \item Robotics club: sensor integration, real‑time processing, teamwork.
+  \item Soft skills: rigorous, curious, analytical, autonomous.
+\end{cvitems}
+
+\end{document}

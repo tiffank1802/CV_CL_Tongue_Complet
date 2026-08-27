@@ -1,0 +1,89 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Élève Ingénieur Génie Mécanique \& Master Mécanique Numérique}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+\cvsection{Formation}
+\begin{cventries}
+  \cventry
+    {Double Diplôme – Ingénieur Génie Mécanique \& Master 2 Mécanique Numérique}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2023 -- 2026 (en cours)}
+    {
+      \begin{cvitems}
+        \item Spécialisation en modélisation numérique, mécanique des milieux continus et analyse d'incertitudes.
+        \item Cours clés : Méthode des Éléments Finis (FEM), Programmation scientifique, Fatigue et Rupture.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Expériences en Recherche \& Ingénierie}
+\begin{cventries}
+  \cventry
+    {Stage Master – Couplage Déterministe-Stochastique (SÉGRÉGATION GRANULAIRE)}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mars 2026 -- Sept. 2026}
+    {
+      \begin{cvitems}
+        \item Couplage de simulations DEM avec des chaînes de Markov pour la modélisation statistique.
+        \item Mise en place de pipelines numériques complets en Python (NumPy, SciPy, PyTorch).
+        \item Analyse de sensibilité Monte Carlo et plans d'expériences (DoE).
+      \end{cvitems}
+    }
+  \cventry
+    {Projet de Recherche – Développeur Solveur Éléments Finis (CRITÈRE DANG VAN)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mars 2026}
+    {
+      \begin{cvitems}
+        \item Développement d'un solveur FEM non-linéaire en Python/C++ pour la prédiction de fatigue.
+        \item Validation numérique par rapport à des benchmarks analytiques et déploiement Web (HuggingFace).
+      \end{cvitems}
+    }
+  \cventry
+    {Projet de Recherche – Physics‑Informed Neural Networks (PINNs)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item Développement d'une architecture PINN (PyTorch) pour l'identification inverse de lois de comportement.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Compétences Techniques}
+\begin{cvskills}
+  \cvskill{Simulation \& Mécanique}{FEM (Abaqus, solveurs personnalisés), DEM, Fatigue, Rupture, Homogénéisation.}
+  \cvskill{Développement IT}{Python (Expert : NumPy, SciPy, PyTorch), C/C++, Matlab, Git, Fortran (notions).}
+  \cvskill{Méthodes Numériques}{Calcul de structures, optimisation, analyse d'incertitudes, plans d'expériences.}
+  \cvskill{Data Science}{Machine Learning appliqué à la physique, traitement de signal, vision par ordinateur.}
+  \cvskill{Langues}{Français (Maternel), Anglais (Certifié B2 - Professionnel).}
+\end{cvskills}
+
+\cvsection{Informations Complémentaires}
+\begin{cvitems}
+  \item Disponibilité : Octobre 2026 -- Mobilité totale (Moissy-Cramayel / IDF).
+  \item Qualités : Rigueur, autonomie, esprit d'équipe, forte capacité d'analyse et de communication.
+\end{cvitems}
+
+\end{document}

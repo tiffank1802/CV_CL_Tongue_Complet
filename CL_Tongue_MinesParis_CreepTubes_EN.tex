@@ -1,0 +1,34 @@
+% !TEX TS-program = xelatex
+% CL_Tongue_MinesParis_CreepTubes_EN.tex
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\name{Kevin}{Tongue}
+\position{Application for PhD Position -- Centre des Matériaux, Mines Paris-PSL}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+\begin{document}
+\makecvheader[C]
+\begin{cvletter}
+    {Centre des Matériaux -- Mines Paris-PSL \\
+     Attn: Dr. Anne-Françoise Gourgues, Dr. Jacques Besson}
+    {\today}
+\makelettertitle
+\lettersection{Dear Dr. Gourgues and Dr. Besson,}
+I am writing to apply for the PhD position on the physically-informed modelling of microstructural evolution and residual high-temperature creep lifetime of reformer tubes, within the GEM team at the Centre des Matériaux. I am currently completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE (graduation expected September 2026), and I am seeking to pursue doctoral research combining experimental metallurgy with physically-based mechanical modelling, which is precisely the balance this project calls for.
+\lettersection{Why this project}
+Linking the evolution of a material's microstructure under long-term thermal and mechanical loading to a predictive model of its remaining lifetime is, to me, one of the most demanding and rewarding challenges in solid mechanics: it requires moving constantly between metallurgical observation and constitutive modelling. The dual nature of this project, experimental characterisation of crept specimens and in-service tubes on one hand, and construction of a physically-motivated viscoplastic and damage model on the other, matches closely the kind of research I want to pursue, and the direct industrial extension of the methodology within Air Liquide gives the work a concrete and motivating horizon.
+\lettersection{What I can bring}
+My training has given me a solid and complementary grounding in both metallurgy and materials mechanics: during my engineering degree at ENSPY, I studied metallurgy in depth, and at Centrale Lyon -- ENISE I followed coursework on materials forming processes, material phases, material constituents, and the microstructural approach to explaining material behaviour, which directly underpins the kind of physically-based reasoning this project requires. This foundation is complemented by my Master 2 coursework at Centrale Lyon -- ENISE in the finite element method, time integration schemes, and the critical assessment of commercial simulation software, together with a dedicated module on tribology and contact mechanics in which I studied elastic and elasto-plastic contact criteria (Tresca, Von Mises, Tabor) as well as adhesive contact models. Through a  research project, I developed, in Python, two independent numerical implementations of the Dang Van multiaxial fatigue criterion to predict part failure under complex loading conditions, one based on angular discretisation of critical planes and a second reformulating the problem in deviatoric stress space. This work trained me to rigorously validate a physical model against reference cases and third-party software, and to compare the robustness and efficiency of competing formulations of the same underlying mechanism, a methodology I would like to bring to the identification of the physical mechanisms governing cavitation and damage in your refractory alloys. In collaboration with the LTDS laboratory, I also implemented a physics-informed neural network (PINN, PyTorch) for the inverse identification of constitutive-law parameters from experimental field data, an approach I believe could usefully support the exploitation of monitoring and creep-test data in this project. My master's internship at IMT Mines Albi and IMT Mines Saint-Étienne, coupling discrete element simulations with a Markov chain model, gave me my first experience of research in an academic setting and trained me in the rigour required to carry a long-term investigation to completion.
+\lettersection{Motivation}
+I am strongly drawn to experimental work grounded in physically-based modelling, and I am confident in my ability to adapt to the metallurgical dimension of this project while contributing the numerical and mechanical modelling skills I have developed so far. I am available from October 2026 and fully mobile geographically. I would welcome the opportunity to discuss this project with you further and thank you for considering my application.
+\closing{Yours sincerely,}
+\makeletterclosing
+\end{cvletter}
+\end{document}

@@ -1,0 +1,175 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%   PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Kevin}{Tongue}
+\position{R\&D Application Engineer Candidate – Metrology \| Test Automation \| CMM}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+%-------------------------------------------------------------------------------
+%   EDUCATION
+%-------------------------------------------------------------------------------
+\cvsection{Education}
+
+\begin{cventries}
+  \cventry
+    {Master 2 in Numerical Solid Mechanics}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2025 -- 2026}
+    {
+      \begin{cvitems}
+        \item{Relevant coursework: Uncertainty Quantification, Experimental Design (DoE), Finite Element Method, Advanced Programming.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Engineering Degree in Mechanical Engineering (Numerical Simulation Specialization)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2023 -- 2026}
+    {
+      \begin{cvitems}
+        \item{Elective modules: Quality Engineering, Dimensional Metrology (ISO 10360 basics), Sensor Integration.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%   PROFESSIONAL & RESEARCH EXPERIENCE
+%-------------------------------------------------------------------------------
+\cvsection{Professional \& Research Experience}
+
+\begin{cventries}
+  \cventry
+    {Master Internship – Deterministic–Stochastic Coupling for Industrial Processes}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mar. 2026 -- Sep. 2026}
+    {
+      \begin{cvitems}
+        \item{Developed a coupled framework where **deterministic DEM simulations** feed an **inhomogeneous Markov chain** to predict segregation dynamics – analogous to using physics‑based models to calibrate stochastic risk tools.}
+        \item{Designed **test plans** (Design of Experiments) to validate the stochastic model, performed sensitivity analysis (Monte Carlo), and documented results.}
+        \item{Implemented the full pipeline in Python (NumPy, SciPy, Matplotlib) – demonstrating strong programming and systematic testing skills.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Project – Test Automation \& Numerical Solver Validation}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mar. 2026}
+    {
+      \begin{cvitems}
+        \item{Developed a **fatigue failure prediction solver** (Dang Van criterion) with **unit tests** and **regression tests** against analytical benchmarks.}
+        \item{Deployed as a web app: \texttt{huggingface.co/spaces/ktongue/simulations\_apps} – shows ability to deliver customer‑ready demonstrators.}
+        \item{Applied **root cause analysis** when results deviated from expectations, iteratively improved the numerical implementation.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Project – Physics‑Informed Neural Networks for Inverse Identification}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item{Built a **PINN** that couples deep learning with physical constraints to identify material parameters from experimental data.}
+        \item{Work involved **data validation**, **uncertainty assessment**, and creating a reproducible pipeline – skills transferable to measurement process analysis (GR\&R, Cp/Cpk).}
+        \item{Deployed at: \texttt{huggingface.co/spaces/ktongue/material\_identification}}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Academic Project – Microstructure Analysis \& Segmentation}
+    {École des Mines de Saint-Étienne}
+    {Saint-Étienne, France}
+    {Feb. 2025 -- June 2025}
+    {
+      \begin{cvitems}
+        \item{Developed **image processing pipelines** (Python, OpenCV, SciPy) for automatic measurement of microstructural features – direct experience in extracting quantitative data from raw measurements.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Engineering Internship – Industrial Diagnostics \& Preventive Maintenance}
+    {SOPECAM}
+    {Yaoundé, Cameroon}
+    {May 2024 -- Sep. 2024}
+    {
+      \begin{cvitems}
+        \item{Performed **failure mode analysis**, established structured troubleshooting procedures, and proposed maintenance plans – reinforcing a **systematic problem‑solving approach** essential for CMM support.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%   TECHNICAL SKILLS
+%-------------------------------------------------------------------------------
+\cvsection{Technical Skills}
+
+\begin{cvskills}
+  \cvskill
+    {Metrology \& CMM}
+    {Basic knowledge of **ISO 10360**, dimensional measurement concepts; eager to master **PC‑DMIS** and **QUINDOS**; familiar with coordinate measuring principles through academic projects.}
+
+  \cvskill
+    {Programming \& Test}
+    {\textbf{Python} (NumPy, SciPy, Matplotlib, pandas, PyTorch) – used for test automation, data analysis, and simulation; \textbf{C/C++}, Matlab/Simulink, Fortran. Experience with unit testing, regression testing, and Jira/Confluence (basic).}
+
+  \cvskill
+    {Data Analysis \& Statistics}
+    {Design of Experiments (DoE), Monte Carlo methods, uncertainty quantification, GR\&R concepts, statistical process control (Cp/Cpk).}
+
+  \cvskill
+    {Tools \& Platforms}
+    {SolidWorks, CATIA, 3DExperience, HuggingFace Spaces, Git, Jupyter, LaTeX.}
+
+  \cvskill
+    {Languages}
+    {French (native), \textbf{English (B2 certified)} – professional communication, technical documentation.}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+%   EXTRACURRICULAR & SOFT SKILLS
+%-------------------------------------------------------------------------------
+\cvsection{Extracurricular \& Soft Skills}
+
+\begin{cventries}
+  \cventry
+    {Core Member – Robotics Group}
+    {Centrale Lyon -- ENISE}
+    {}
+    {Nov. 2024 -- Present}
+    {
+      \begin{cvitems}
+        \item{Collaborative design of electromechanical systems; project management in a team; hands‑on troubleshooting and integration of sensors/actuators.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Additional Information}
+\begin{cvitems}
+  \item \textbf{Availability}: Immediate – less than 10\% travel willingness.
+  \item \textbf{Benefits motivation}: Interested in employer‑covered insurance, attractive pension plan, and company restaurant.
+  \item \textbf{Personal traits}: Customer‑oriented, methodical, open‑minded, comfortable in multicultural teams, strong teaching and communication skills.
+\end{cvitems}
+
+\end{document}

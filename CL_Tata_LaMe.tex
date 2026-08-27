@@ -1,0 +1,60 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=.5cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Degree in Mechanical Engineering \& Master in Numerical Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{PhD Selection Committee\\LaMé – Université d’Orléans \& Tata Steel}{Orléans, France / IJmuiden, Netherlands}
+\date{\today}
+\opening{Dear Members of the Committee,}
+\closing{Yours sincerely,}
+\enclosure[Attached]{CV, transcripts, proof of English, recommendation letters}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Application for the PhD position “Innovative wear modelling and ladle optimization (FEM)” – RefractEUR Project}
+
+I am applying for the PhD position on “Innovative wear modelling and ladle optimization (FEM)” within the European RefractEUR Industrial Doctoral Network. I am a double‑degree student in Mechanical Engineering (Engineering degree) and Numerical Solid Mechanics (Master 2) at Centrale Lyon ENISE, graduating in September 2026. My training in computational mechanics, finite element methods, and materials behaviour is directly aligned with the development of advanced thermo‑mechanical models for ladle linings.
+
+\lettersection{Why this topic?}
+
+Steel ladle linings face extreme conditions: thermal shock, primary/secondary creep, corrosion‑induced property drift, and progressive wear. Optimising between brick and monolithic architectures under multi‑objective constraints (cost, durability, environmental impact) is a challenging industrial problem. The opportunity to work jointly at LaMé (France) and Tata Steel (Netherlands), to validate models against plant data, and to derive simplified topology‑optimisation‑ready models strongly motivates me.
+
+\lettersection{How my profile fits – bullet points of specific skills}
+
+\begin{itemize}
+    \item \textbf{Finite element modelling:} I independently developed a non‑linear FEM solver in Python/C++ for fatigue (Dang Van criterion), including static, modal and transient analyses. I am proficient in Abaqus and SolidWorks Simulation, and have used ANSYS Workbench.
+    \item \textbf{Time‑dependent material behaviour (creep, plasticity):} My Master internship involved deterministic‑stochastic coupling with DEM and Markov chains – capturing time‑dependent granular segregation. My fracture mechanics course covered creep and viscoplasticity. I am ready to implement primary/secondary creep laws.
+    \item \textbf{Thermo‑mechanical coupling and damage:} My fatigue solver included thermal loads. I have modelled heat transfer and thermal expansion. I am familiar with element‑deletion wear approaches and property gradients (from microstructure segmentation work).
+    \item \textbf{Optimisation and reduced‑order modelling:} I have used Design of Experiments (DoE), Monte Carlo sensitivity analysis, and surrogates (PINN). I am eager to develop topology‑optimisation‑ready simplified models.
+    \item \textbf{Programming for numerical methods:} Python (NumPy, SciPy, PyTorch), C/C++, MATLAB. I manage code validation, documentation, and version control (Git).
+    \item \textbf{Industrial collaboration:} My engineering internship at SOPECAM involved field data analysis and diagnostics – preparing me for validation against plant observations at Tata Steel.
+\end{itemize}
+
+\lettersection{Soft skills and mobility}
+
+I am rigorous, autonomous, and comfortable in international environments (French native, English B2 certified). I am available to start on 1 October 2026 and fully mobile to IJmuiden and Orléans.
+
+Thank you for considering my application. I look forward to contributing to the RefractEUR network and to developing innovative ladle design tools.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

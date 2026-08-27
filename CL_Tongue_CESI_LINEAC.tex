@@ -1,0 +1,55 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=.8cm, right=.8cm, bottom=.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{PhD Candidate -- AI \& Multi-Objective Optimization for Predictive Maintenance}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Dr. Marwa Daaji, Dr. Ghita Bencheikh\\CESI LINEACT, Campus C2A -- Pau}{Pau, France}
+\date{\today}
+% \opening{Dear Dr. Daaji and Dr. Bencheikh,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application -- Multi-Objective Optimization of Maintenance Strategies in the Aeronautical Industry (C2A -- Campus A\'ero Adour)}
+
+I am writing to apply for the PhD position on multi-objective optimisation of maintenance strategies for the aeronautical industry, within CESI LINEACT's Team 2, ``Engineering and Digital Tools,'' as part of the C2A -- Campus A\'ero Adour project. I am completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE, after an engineering cycle at ENSPY (Yaound\'e). This thesis particularly resonates with me because it combines two things I have already worked on separately: predictive maintenance grounded in real sensor data, and machine learning under uncertainty.
+
+\lettersection{Why this thesis}
+
+The project's core tension, that optimising a single objective such as fault-detection accuracy can encourage more energy-intensive maintenance strategies, and that a genuine multi-objective, Pareto-based framework is needed to reconcile reliability, cost and energy efficiency, is a problem I find genuinely compelling. I am also motivated by the emphasis on data quality and epistemic uncertainty in deep learning forecasts, an issue I have already encountered in a smaller-scale form in my own research.
+
+\lettersection{How my experience fits}
+
+During an engineering internship at SOPECAM, I investigated the causes of pump failures on industrial printing machines and designed a software tool for managing their preventive maintenance schedule. I instrumented the equipment with vibration and temperature sensors and carried out signal processing and failure mode analysis (FMEA) to anticipate degradation, working with exactly the kind of heterogeneous, sensor-derived industrial data this thesis targets, only in a different industrial setting. On the machine-learning side, I built a Physics-Informed Neural Network in PyTorch that embeds governing physical equations directly into the loss function via automatic differentiation, giving me direct, hands-on experience with the deep learning stack requested for this position. During my current Master's research internship, I coupled Discrete Element Method simulations with an inhomogeneous Markov chain model and ran a Design of Experiments plan together with Monte Carlo sensitivity analysis to quantify how parameter uncertainty propagates through a system, a methodology I see as directly transferable to reasoning about epistemic uncertainty in predictive maintenance indicators. In a separate project, I explicitly traded numerical accuracy against computational cost when implementing a physical failure criterion, which gave me a concrete feel for the kind of competing-objectives reasoning that multi-objective optimisation formalises.
+
+I do not yet have hands-on experience with big data processing at scale, distributed architectures or federated learning, but I have the mathematical, signal-processing and deep-learning foundation to build this expertise quickly, and I am motivated to do so within CESI LINEACT's applied, industry-connected research environment.
+
+\lettersection{Availability}
+
+I am fluent in French (native) and English (B2 certified), rigorous, autonomous, and comfortable working in collaborative academic and industrial settings. I am available to start on 1 October 2026 and fully mobile to Pau.
+
+Thank you for considering my application. I would welcome the opportunity to discuss how my background could contribute to this thesis.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

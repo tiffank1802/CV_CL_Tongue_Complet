@@ -1,0 +1,114 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double diplôme Ingénieur Génie Mécanique \& Master Mécanique Numérique}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+\cvsection{Education}
+\begin{cventries}
+  \cventry
+    {Double diplôme – Ingénieur Génie Mécanique \& Master 2 Mécanique Numérique}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2023 -- 2026 (expected)}
+    {
+      \begin{cvitems}
+        \item Programme conjoint : formation d’ingénieur (génie mécanique) et master recherche (mécanique numérique).
+        \item Cours clés : Finite Element Method, Uncertainty Quantification, Design of Experiments, Residual Stress Analysis.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Research \& Professional Experience}
+\begin{cventries}
+  \cventry
+    {Master Internship – Deterministic–Stochastic Coupling for Granular Segregation}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mar. 2026 -- Sep. 2026}
+    {
+      \begin{cvitems}
+        \item Coupled DEM simulations with an inhomogeneous Markov chain – methodology transferable to data–model coupling for a grinding digital twin.
+        \item Designed Design of Experiments (DoE) and performed Monte Carlo sensitivity analysis.
+        \item Implemented signal processing and data fusion in Python (NumPy, SciPy, Matplotlib).
+      \end{cvitems}
+    }
+  \cventry
+    {Research Project – Fatigue Failure Prediction Solver (Dang Van Criterion)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mar. 2026}
+    {
+      \begin{cvitems}
+        \item Implemented a thermo‑mechanical numerical solver in Python/C++ – validated against benchmarks.
+        \item Deployed as web app: \texttt{huggingface.co/spaces/ktongue/simulations\_apps}
+      \end{cvitems}
+    }
+  \cventry
+    {Research Project – Physics‑Informed Neural Networks for Material Identification}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item Built a PINN combining deep learning with physical constraints (heat equation, elasticity) – directly relevant for ML diagnostics.
+        \item Deployed at: \texttt{huggingface.co/spaces/ktongue/material\_identification}
+      \end{cvitems}
+    }
+  \cventry
+    {Engineering Internship – Industrial Diagnostics \& Preventive Maintenance}
+    {SOPECAM}
+    {Yaoundé, Cameroon}
+    {May 2024 -- Sep. 2024}
+    {
+      \begin{cvitems}
+        \item Set up failure mode analysis, instrumented data collection (vibration, temperature), structured troubleshooting.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Technical Skills}
+\begin{cvskills}
+  \cvskill{Modelling \& Simulation}{FEM (Abaqus, Cast3M basics), DEM (Liggghts), thermo‑mechanical coupling, residual stress prediction.}
+  \cvskill{Instrumentation \& Data}{Sensors (thermocouples, accelerometers, force), data acquisition, signal processing, DoE, uncertainty quantification (Monte Carlo, GR\&R).}
+  \cvskill{Machine Learning}{Physics‑Informed Neural Networks (PyTorch), Markov chains, Monte Carlo methods.}
+  \cvskill{Programming}{Python (NumPy, SciPy, PyTorch, Matplotlib), C/C++, Matlab, Git.}
+  \cvskill{Languages}{French (native), English (B2 certified – professional proficiency).}
+\end{cvskills}
+
+\cvsection{Extracurricular \& Soft Skills}
+\begin{cventries}
+  \cventry
+    {Core Member – Robotics Group}
+    {Centrale Lyon -- ENISE}
+    {}
+    {Nov. 2024 -- Present}
+    {
+      \begin{cvitems}
+        \item Integration of sensors (IMU, encoders, temperature), real‑time data processing, collaborative project management.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Additional Information}
+\begin{cvitems}
+  \item Availability: September 2026 – full mobility between Saint-Étienne, Chatou (EDF) and Le Creusot (Framatome).
+  \item Soft skills: systematic problem solving, customer‑oriented, open‑minded, team player.
+\end{cvitems}
+
+\end{document}

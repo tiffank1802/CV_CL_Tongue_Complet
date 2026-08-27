@@ -1,0 +1,59 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double diplôme Ingénieur Génie Mécanique \& Master Mécanique Numérique}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Doctoral Selection Committee\\LBMC UMR T9406 – Université Gustave Eiffel / UCBL}{Lyon, France}
+\date{\today}
+\opening{Dear Members of the Committee,}
+\closing{Yours sincerely,}
+\enclosure[Enclosed]{Curriculum Vitae, Academic transcripts}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application – Model Simplification and Reduction Methods for Collision Simulation}
+
+I am applying for the PhD position on “Model Simplification and Reduction Methods for Collision Simulation” at LBMC, Lyon. I am a double‑degree student in Mechanical Engineering (Engineering degree) and Numerical Solid Mechanics (Master 2) at Centrale Lyon ENISE (graduating September 2026). My training in continuum mechanics, structural dynamics, numerical methods, and scientific computing is directly aligned with the challenges of this thesis.
+
+\lettersection{Why this thesis?}
+
+Reducing simulation time for strongly nonlinear impact problems while preserving predictive capability is a critical bottleneck for road safety and protective device optimization. The three axes proposed – simplifying weakly deformed regions, reducing highly deformed regions with nonlinear reduction methods (POD, PGD), and building robust metamodels – form a coherent and ambitious framework. I am particularly motivated by the opportunity to work on non‑smooth phenomena (contact, friction, plasticity) and to contribute to digital sobriety by reducing the energy cost of high‑fidelity simulations.
+
+\lettersection{How my profile fits}
+
+My background provides a solid foundation for each axis:
+\begin{itemize}
+    \item \textbf{Axis 1 (complexity control in slightly deformed regions):} My Master internship involved coupling deterministic DEM simulations with a stochastic Markov chain, where I learned to identify dominant mechanisms and simplify models while preserving key outputs. I am comfortable with modal analysis and reduced representations.
+    \item \textbf{Axis 2 (reduction for highly deformed regions):} I independently developed a fatigue failure solver (Dang Van criterion) with large deformations and implemented a Physics‑Informed Neural Network (PINN) – both requiring handling of strong nonlinearities. I am eager to learn POD, PGD, and other reduction methods and to apply them to contact‑impact problems.
+    \item \textbf{Axis 3 (robust metamodels for optimization):} I have practical experience with Design of Experiments (DoE), Monte Carlo sensitivity analysis, and surrogate modelling (through my Markov chain work and PINN). I am proficient in Python and ready to implement polynomial‑based or non‑intrusive metamodels.
+\end{itemize}
+I have strong programming skills (Python, Matlab, C/C++) and have used FEM software. My robotics group experience involved real‑time data processing and sensor integration – relevant for understanding numerical robustness.
+
+\lettersection{Soft skills \& availability}
+
+I am methodical, team‑oriented, and fluent in French (native) and English (B2 certified). I am available to start on 1 September 2026 and fully mobile to Lyon.
+
+Thank you for considering my application. I would be delighted to discuss how my profile can contribute to the LBMC’s research.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

@@ -1,0 +1,160 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+% Personal information
+\name{Kevin}{Tongue}
+\position{Double Degree in Mechanical Engineering \& Master in Numerical Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+%-------------------------------------------------------------------------------
+% EDUCATION
+%-------------------------------------------------------------------------------
+\cvsection{Education}
+
+\begin{cventries}
+  \cventry
+    {Double Degree – Mechanical Engineering \& Master 2 in Numerical Solid Mechanics}
+    {Centrale Lyon -- ENISE \& École Nationale Supérieure Polytechnique de Yaoundé}
+    {Saint-Étienne, France / Yaoundé, Cameroon}
+    {2020 -- 2026 (expected)}
+    {
+      \begin{cvitems}
+        \item Specialisation in mechanical design and advanced numerical simulation.
+        \item Key courses: Finite Element Method, Structural Dynamics, Continuum Mechanics, Advanced Numerical Methods.
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% NUMERICAL SIMULATION SKILLS (research experience)
+%-------------------------------------------------------------------------------
+\cvsection{Numerical Simulation Skills}
+
+\begin{cventries}
+  \cventry
+    {Master Internship – Deterministic-Stochastic Coupling (DEM + Markov chain)}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mar. 2026 -- Sep. 2026}
+    {
+      \begin{cvitems}
+        \item Developed a multi‑physics simulation code in Python (NumPy, SciPy, PyTorch).
+        \item Implemented Design of Experiments (DoE) and Monte Carlo sensitivity analysis.
+        \item Experience transferable to hybrid electromagnetic methods (RCWA, FDFD).
+      \end{cvitems}
+    }
+  \cventry
+    {Nonlinear FEM Solver – Fatigue Prediction (Dang Van criterion)}
+    {Research project – Centrale Lyon ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mar. 2026}
+    {
+      \begin{cvitems}
+        \item Developed a 3D FEM code in Python/C++ for static, modal, and transient dynamic analyses.
+        \item Validated against analytical benchmarks and Abaqus.
+        \item Deployed as web app: \texttt{huggingface.co/spaces/ktongue/simulations\_apps}
+      \end{cvitems}
+    }
+  \cventry
+    {Physics-Informed Neural Network (PINN) for Material Identification}
+    {Research project – Centrale Lyon ENISE}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item Built a PyTorch code coupling deep learning with physical constraints (elasticity, heat equation).
+        \item Inverse parameter identification – data‑driven approach.
+        \item Deployed at: \texttt{huggingface.co/spaces/ktongue/material\_identification}
+      \end{cvitems}
+    }
+  \cventry
+    {Microstructure Partitioning Model (Image Segmentation)}
+    {École des Mines de Saint-Étienne}
+    {Saint-Étienne, France}
+    {Feb. -- Jun. 2025}
+    {
+      \begin{cvitems}
+        \item Processed microstructural images (Python, OpenCV, SciPy) – geometric feature extraction.
+        \item Directly relevant for generating disordered metasurface patterns.
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% MECHANICAL DESIGN SKILLS (engineering experience)
+%-------------------------------------------------------------------------------
+\cvsection{Mechanical Design Skills}
+
+\begin{cventries}
+  \cventry
+    {Design and Manufacturing of a 3‑axis CNC Machine}
+    {Fablab ENSPY}
+    {Yaoundé, Cameroon}
+    {Sep. -- Dec. 2023}
+    {
+      \begin{cvitems}
+        \item Full CAD design with SolidWorks (assemblies, sheet metal, machining preparation).
+        \item Structural sizing and component selection (linear guides, transmission).
+      \end{cvitems}
+    }
+  \cventry
+    {Design of a Food‑Industry Lifting Trolley}
+    {Centrale Lyon ENISE}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item Pre‑dimensioning study, strength of materials calculations, 3D modelling, static simulation (SolidWorks Simulation).
+      \end{cvitems}
+    }
+  \cventry
+    {Design of a Gardening Assistance Cart}
+    {Centrale Lyon ENISE}
+    {Saint-Étienne, France}
+    {Sep. -- Dec. 2024}
+    {
+      \begin{cvitems}
+        \item Mechanical design (SolidWorks, CATIA), functional analysis, technical documentation.
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% TECHNICAL SKILLS & TOOLS
+%-------------------------------------------------------------------------------
+\cvsection{Tools \& Languages}
+
+\begin{cvskills}
+  \cvskill{CAD \& Design}{SolidWorks (assemblies, sheet metal, machining), CATIA (moulding, surfacing, PLM).}
+  \cvskill{Numerical Simulation}{Abaqus, SolidWorks Simulation, ANSYS Workbench (basics).}
+  \cvskill{Scientific Programming}{Python (NumPy, SciPy, PyTorch, Matplotlib), C/C++, MATLAB, Git.}
+  \cvskill{Electromagnetic Methods}{RCWA, FDFD, FEM concepts – strong motivation to learn.}
+  \cvskill{Languages}{French (fluent – 85/100), English (technical, B2), German (beginner).}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+% CERTIFICATIONS & ACTIVITIES
+%-------------------------------------------------------------------------------
+\cvsection{Certifications \& Activities}
+
+\begin{cvitems}
+  \item Certifications: MATLAB (multiple modules), Google Advanced Data Analytics, IBM Data Analyst.
+  \item Activities: Active member of a robotics club (design, sensors, teamwork).
+  \item Personal traits: Scientific rigour, analytical mindset, autonomy, fast learner.
+\end{cvitems}
+
+\end{document}

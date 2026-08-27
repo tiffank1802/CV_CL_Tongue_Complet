@@ -1,0 +1,169 @@
+%-------------------------
+% Resume in LaTeX
+% Based on awesome-cv class
+% Tailored for: Groupe HEF -- Ingénieur R&D Composants Mécaniques de Friction / Tribologie
+%-------------------------
+
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=.4cm, top=1.2cm, right=.4cm, bottom=1.2cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-emerald}
+
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\begin{document}
+
+\name{Kevin}{Tongue}
+\position{Ingénieur Tribologie \& Mécanique des Structures -- R\&D Composants de Friction}
+
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\makecvheader
+
+%-----------FORMATION-----------
+\cvsection{Formation}
+
+\cventry
+{Diplôme d'Ingénieur en Génie Mécanique \& Master 2 en Mécanique des Solides Numérique}
+{Centrale Lyon -- ENISE \& École Nationale Supérieure Polytechnique de Yaoundé (ENSPY)}
+{Saint-Étienne, France / Yaoundé, Cameroun}
+{2020 -- 2026 (prévu)}
+{
+\begin{cvitems}
+\item {Spécialisation : conception mécanique, simulation numérique avancée, mécanique des structures et mécanique computationnelle.}
+\item {Cours clés : \textbf{Tribologie et Contacts Mécaniques} (frottement, adhésion, usure, lubrification, régimes élastique/élasto-plastique/plastique), Mécanique des Solides, Méthode des Éléments Finis, Mécanique des Milieux Continus, Mécanique de la Rupture, Dynamique des Structures, Procédés de Fabrication, Traitement du Signal.}
+\end{cvitems}
+}
+
+%-----------EXPERIENCE TRIBOLOGIE-----------
+\cvsection{Projets en Tribologie et Contacts Mécaniques}
+
+\cventry
+{Projets Académiques -- Modélisation des Contacts Élastiques, Adhésifs et Élasto-Plastiques}
+{Centrale Lyon -- ENISE}
+{Saint-Étienne, France}
+{Jan. -- Fév. 2026}
+{
+\begin{cvitems}
+\item {Étude paramétrique du contact hertzien sphère-plan (12 configurations : rayons, charges, matériaux) : rayon de contact, pression maximale, raideur de contact, profil de pression, contraintes sous-surfaciques (Boussinesq) et cisaillement maximal -- identification des zones critiques d'amorçage de fissures en fatigue de contact.}
+\item {Évaluation comparative des critères de limite élastique (Tresca, Von Mises, Tabor) pour six matériaux (plomb à acier allié) sur trois échelles de rayon ; calcul des forces et déplacements critiques de transition élasto-plastique, pertinent pour le dimensionnement de composants soumis à l'indentation répétée.}
+\item {Modélisation du \textbf{contact adhésif (théorie JKR)} sur élastomères silicone de rigidités variables ; décomposition expérimentale du coefficient de frottement total en composantes de \textbf{déformation} et d'\textbf{adhésion}, avec analyse temporelle des efforts tangentiel/normal en glissement stabilisé.}
+\item {Modélisation multi-régime (élastique, élasto-plastique, plastique) du contact non-adhésif sphère-plan ; analyse de sensibilité de la transition de régime au rayon de courbure et à la dureté du matériau -- directement transposable à l'analyse de pièces de friction en environnement sévère.}
+\item {Développement de l'ensemble des modèles théoriques et post-traitement sous Python (NumPy, SciPy, Matplotlib) ; rédaction de quatre rapports techniques structurés.}
+\end{cvitems}
+}
+
+%-----------AUTRES EXPERIENCES-----------
+\cvsection{Autres Expériences Professionnelles \& Projets}
+
+\cventry
+{Stage de Master -- Couplage Déterministe--Stochastique pour la Ségrégation Granulaire (DEM + Chaînes de Markov)}
+{IMT Mines Albi \& IMT Mines Saint-Étienne}
+{Albi / Saint-Étienne, France}
+{Mar. 2026 -- Sep. 2026}
+{
+\begin{cvitems}
+\item {Couplage de simulations DEM avec un modèle de chaînes de Markov inhomogènes pour caractériser statistiquement la dynamique de ségrégation granulaire, incluant les interactions de contact et de frottement particule-particule.}
+\item {Extraction de probabilités de transition à l'échelle particulaire depuis les sorties DEM ; pipelines numériques en Python (NumPy, SciPy, PyTorch, Matplotlib).}
+\end{cvitems}
+}
+
+\cventry
+{Projet de Recherche -- Solveur EF 3D Non Linéaire pour la Prédiction de Défaillance en Fatigue (Critère de Dang Van)}
+{Centrale Lyon -- ENISE}
+{Saint-Étienne, France}
+{Oct. 2025 -- Mar. 2026}
+{
+\begin{cvitems}
+\item {Implémentation d'un solveur éléments finis 3D non linéaire (Python/C++) : analyses statique, modale et dynamique transitoire.}
+\item {Application et validation du critère de fatigue multiaxiale de Dang Van avec détermination du plan critique ; validation croisée avec Abaqus.}
+\end{cvitems}
+}
+
+\cventry
+{Projet Académique -- Calcul de Structure : Reconception de l'Axe de Roue Motrice d'un Tracteur Enfant}
+{Centrale Lyon -- ENISE}
+{Saint-Étienne, France}
+{2025 -- 2026}
+{
+\begin{cvitems}
+\item {Diagnostic de rupture en service (acier C9D) : concentration de contraintes sous chargement combiné torsion-flexion, aggravée par les contraintes résiduelles de matriçage à froid.}
+\item {Simulation EF sous SolidWorks Simulation et proposition de solutions correctives ; contrainte réduite de 450 à 250\,MPa, coefficient de sécurité porté de 0,67 à 2,4.}
+\end{cvitems}
+}
+
+\cventry
+{Stage Ingénieur -- Diagnostics Industriels \& Maintenance Préventive}
+{SOPECAM (Société de Presse et d'Éditions du Cameroun)}
+{Yaoundé, Cameroun}
+{Mai 2024 -- Sep. 2024}
+{
+\begin{cvitems}
+\item {Analyse des causes de défaillances de pompes (usure, vibrations) sur machines d'impression KBA ; stratégies de maintenance corrective et préventive.}
+\item {Instrumentation par capteurs de vibration et de température ; analyse des modes de défaillance (approche AMDEC).}
+\end{cvitems}
+}
+
+\cventry
+{Stage Technicien -- Conception \& Fabrication d'une Machine CNC 3 Axes}
+{FabLab -- École Nationale Supérieure Polytechnique de Yaoundé (ENSPY)}
+{Yaoundé, Cameroun}
+{Mai -- Sep. 2023}
+{
+\begin{cvitems}
+\item {Conception CAO complète (SolidWorks) et fabrication d'une machine CNC 3 axes ; sélection de guidages linéaires et systèmes de transmission, sensibilisation aux problématiques de frottement et d'usure des composants mobiles.}
+\end{cvitems}
+}
+
+%-----------COMPÉTENCES TECHNIQUES-----------
+\cvsection{Compétences Techniques}
+
+\begin{cvskills}
+\cvskill {Tribologie \& Contacts Mécaniques} {Frottement, usure, adhésion (théorie JKR), théorie de Hertz, lubrification, critères de limite élastique (Tresca, Von Mises, Tabor), états de surface, modélisation multi-régime élastique/élasto-plastique/plastique, calcul de contraintes sous-surfaciques (Boussinesq).}
+\cvskill {Conception \& CAO} {SolidWorks (assemblages, tôlerie, simulation, cotation fonctionnelle), CATIA V5(pièces, surfaces, PLM),3DExperience.}
+\cvskill {Simulation \& EF} {Abaqus (statique, dynamique, thermique), SolidWorks Simulation, ANSYS Workbench (bases), solveur EF(Python/C++).}
+\cvskill {Mécanique des Structures} {Mécanique des milieux continus, mécanique de la rupture, fatigue multiaxiale (Dang Van, Goodman), dynamique des structures, analyse des contraintes résiduelles, identification de lois de comportement.}
+\cvskill {Métrologie \& Instrumentation} {Capteurs (accéléromètres, thermocouples), acquisition de données, analyse vibratoire, AMDEC, GR\&R, Cp/Cpk.}
+\cvskill {Fabrication \& Procédés} {Soudure, pliage, découpe laser, tournage, fraisage, injection, fonderie ; gammes de fabrication et de montage.}
+\cvskill {Programmation} {Python (NumPy, SciPy, PyTorch, Matplotlib, OpenCV, Pandas), C/C++, MATLAB, LaTeX, Git/GitHub.}
+\cvskill {Langues} {Français (langue maternelle), Anglais (B2 -- TOEIC, compétence technique professionnelle), Allemand (débutant).}
+\end{cvskills}
+
+%-----------CERTIFICATIONS-----------
+\cvsection{Certifications \& Activités}
+
+\begin{cvhonors}
+\cvhonor {MATLAB Certified} {MATLAB, Simulink, Computer Vision, Power System Onramp} {MathWorks} {2024 -- 2025}
+\cvhonor {Google Advanced Data Analytics Professional Certificate} {} {Google / Coursera} {2024}
+\cvhonor {IBM Data Analyst Professional Certificate} {} {IBM / Coursera} {2024}
+\end{cvhonors}
+
+\cventry
+{Membre Actif -- Club Robotique}
+{Centrale Lyon -- ENISE}
+{Saint-Étienne, France}
+{Nov. 2024 -- Présent}
+{
+\begin{cvitems}
+\item {Intégration de capteurs, traitement de données temps réel, développement firmware, gestion de projet collaborative.}
+\end{cvitems}
+}
+
+%-----------INFORMATIONS COMPLÉMENTAIRES-----------
+\cvsection{Informations Complémentaires}
+
+\begin{cvitems}
+\item {\textbf{Disponibilité} : Septembre/Octobre 2026.}
+\item {\textbf{Intérêts techniques} : Tribologie et contacts mécaniques, mécanique computationnelle, fatigue et rupture, simulation multi-physique, évaluation non destructive.}
+\end{cvitems}
+
+\end{document}

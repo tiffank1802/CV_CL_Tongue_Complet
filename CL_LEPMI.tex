@@ -1,0 +1,68 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%   PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Kevin}{Tongue}
+\position{5th Year Student -- Mechanical Engineering \& Numerical Simulation}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+%-------------------------------------------------------------------------------
+%   LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {PhD Selection Committee\\LEPMI \& LRP Laboratories}
+  {Grenoble INP -- Université Grenoble Alpes\\Saint Martin d'Hères, France}
+\date{\today}
+\opening{Dear Dr.\ Lupsea, Dr.\ Svecova, and Dr.\ Thivel,}
+\closing{Yours sincerely,}
+\enclosure[Enclosed]{Curriculum Vitae, Academic Transcripts}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Re: Application for PhD Position -- Metal Recovery from IBA by Hydrometallurgy at Pilot-Scale}
+
+This PhD project addresses the critical challenge of recovering valuable metals---copper and zinc---from the fine fraction of incineration bottom ash (IBA), transforming waste into a resource for the energy transition. The work involves \textbf{up-scaling a hydrometallurgical process} from laboratory to pilot scale, with particular emphasis on \textbf{leaching in percolation columns}, \textbf{coupled reactive-transport modeling} (PhreeqC, COMSOL), and \textbf{process optimization} using USIMPAC. The combination of rigorous experimental work and numerical simulation to understand flow--speciation coupling is especially compelling.
+
+As a 5th-year Mechanical Engineering student at Centrale Lyon -- ENISE, completing a Master~2 in \textbf{Numerical Solid Mechanics}, I have developed strong competencies in \textbf{numerical modeling}, \textbf{fluid dynamics simulation}, and \textbf{scientific programming}. While my background is in mechanical engineering rather than process engineering, my training in \textbf{transport phenomena}, \textbf{CFD}, and \textbf{coupled multi-physics modeling} provides a solid foundation for the reactive-transport simulations central to this thesis.
+
+\lettersection{Key Qualifications}
+
+\textbf{(1) Coupled multi-physics modeling and numerical simulation.} My Master curriculum includes extensive coursework in \textbf{fluid mechanics}, \textbf{heat and mass transfer}, and \textbf{finite element methods}---all directly relevant to modeling flow and reactive transport in porous media. I have experience with \textbf{CFD simulations} and have developed custom numerical solvers, including a fatigue prediction tool based on the Dang Van criterion (\texttt{huggingface.co/spaces/ktongue/simulations\_apps}). This demonstrates my ability to implement, validate, and deploy physics-based numerical codes---skills transferable to coupling PhreeqC speciation models with COMSOL flow simulations.
+
+\textbf{(2) Data-driven modeling and experimental data integration.} During my current Master internship at IMT Mines Albi \& Saint-Étienne, I am developing a \textbf{coupled deterministic--stochastic framework} for granular segregation, where DEM simulation outputs are used to calibrate inhomogeneous Markov chain models. This methodology of \textbf{integrating experimental/simulation data into predictive models} mirrors the thesis approach of using experimental leaching data to validate and refine up-scaled process models in USIMPAC.
+
+\textbf{(3) Programming and autonomous work capacity.} I am proficient in \textbf{Python} (NumPy, SciPy, Matplotlib, pandas), \textbf{C/C++}, Matlab, and Fortran, with a proven track record of independently developing and deploying numerical tools. My Physics-Informed Neural Networks project for material identification (\texttt{huggingface.co/spaces/ktongue/material\_identification}) further illustrates my capacity to combine data-driven methods with physics-based constraints. I am highly motivated to learn process-specific software (PhreeqC, COMSOL reactive transport modules, USIMPAC) and to contribute to both the experimental and modeling aspects of this project.
+
+\textbf{(4) Experimental aptitude and rigorous methodology.} My engineering internship at SOPECAM involved systematic \textbf{failure mode analysis} and development of maintenance protocols, demonstrating attention to detail and structured diagnostic thinking---qualities essential for pilot-scale experimental campaigns involving column leaching, electrodeposition, and process optimization.
+
+\lettersection{Motivation}
+
+The opportunity to contribute to the circular economy by transforming IBA into an "urban mine" for critical metals is both scientifically stimulating and environmentally meaningful. I am particularly motivated by the \textbf{tight coupling between experimental work and numerical modeling} that characterizes this project, as well as the challenge of understanding flow--speciation interactions in percolation columns. My \textbf{English proficiency (B2 certified, actively improving toward C1)} and strong writing skills---evidenced by technical reports and documentation of my deployed applications---will support effective scientific communication.
+
+I am aware that my background is in mechanical rather than process engineering; however, I am confident that my strong foundation in fluid mechanics, transport phenomena, and numerical methods, combined with my capacity for autonomous learning, will enable me to contribute meaningfully to this research. I would welcome the opportunity to discuss how my profile can complement the expertise of the LEPMI and LRP teams.
+
+Thank you for considering my application.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

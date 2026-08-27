@@ -1,0 +1,46 @@
+%!TEX program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=2cm, right=2cm, bottom=2cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+
+\name{Kevin}{Tongue}
+\position{Software Engineer -- Finite Element Frameworks \& Scientific Computing}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+
+\correspondence{
+  Siemens Industry Software SAS\\
+  Simcenter STAR-CCM+ Team\\
+  Digital Industries Software
+}
+
+\begin{letter}
+
+\lettersection{Application for the position of Software Engineer, Finite Element Framework (Job ID 505693)}
+
+\makelettertitle
+
+Dear Hiring Team,
+
+I am writing to apply for the Software Engineer position on the Simcenter STAR-CCM+ Finite Element framework team. I am completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE, after an engineering cycle at ENSPY (Yaound\'e) focused on continuum mechanics and numerical analysis. This dual curriculum has given me both a solid theoretical understanding of the finite element method and the ability to relate the equations I implement to the physical phenomena they represent, which I believe is essential when developing multiphysics simulation software rather than treating it as a black box.
+
+My coursework covers the variational formulation of elliptic PDEs, discretisation and error analysis, implicit and explicit time integration schemes, and Lagrangian/splitting methods for the Navier--Stokes equations, alongside model order reduction and uncertainty quantification. On the software side, I work regularly in C/C++ with an object-oriented approach, and I have used Eigen for linear algebra and explored the deal.II and FEniCS ecosystems to assemble weak forms and discretise PDEs, which gives me a working familiarity with the design principles behind modern finite element frameworks such as the one your team maintains.
+
+During my current master's research internship at IMT Mines Albi and IMT Mines Saint-\'Etienne, I designed and implemented an object-oriented Python library coupling Discrete Element Method simulations with an inhomogeneous Markov chain model of granular segregation. Building this library from the ground up, with dedicated classes for particle populations, transition-matrix construction and segregation-state management, was my first real exercise in structuring research code as reusable, maintainable software rather than a one-off script, and it strengthened my appreciation for clean architecture in large scientific codebases. In a separate project, I implemented and cross-validated two independent numerical approaches to the Dang Van multiaxial fatigue criterion, which sharpened my ability to reason about the trade-off between numerical rigour and computational cost, a question I understand is central to your work on GPGPU and multicore acceleration.
+
+I am particularly drawn to this role because it sits at the intersection of the theoretical foundations I have been trained in and the large-scale, performance-oriented software engineering I want to grow into. I do not yet have production experience with CUDA or MPI-parallel environments, but I have the mathematical and mechanical background to understand what these tools are solving for, and I am keen to build the corresponding HPC skills on the job. I would welcome the opportunity to discuss how I could contribute to your team, and I am available from October 2026 with full geographic mobility.
+
+Thank you for considering my application.
+
+\makeletterclosing
+
+\end{letter}
+
+\end{document}

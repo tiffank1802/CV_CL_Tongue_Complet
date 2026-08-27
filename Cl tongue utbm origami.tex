@@ -1,0 +1,41 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\name{Kevin}{Tongue}
+\position{Double Degree in Mechanical Engineering \& Master in Numerical Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802.github.io}
+\linkedin{tongue-kevin-52b100330}
+\recipient{Prof. Fr\'ed\'eric Demoly and Dr. Thibaut Hirschler\\ICB UMR 6303 CNRS, Universit\'e de Technologie de Belfort-Montb\'eliard}{Sevenans, Belfort, France}
+\date{\today}
+% \opening{Dear Prof. Demoly and Dr. Hirschler,}
+% \closing{Yours sincerely,}
+% \enclosure[Attached]{CV, academic transcripts}
+\begin{document}
+\makecvheader
+\makelettertitle
+\begin{cvletter}
+\lettersection{PhD Application -- Inverse Design of 4D-Printed Origami/Kirigami-Inspired Deployable Structures}
+I am applying for the PhD position on the Inverse Design of 4D-Printed Origami/Kirigami-Inspired Deployable Structures (Ref ABG-139618) at UTBM, within the DSTL-DGA/AID collaboration. I am a double-degree student in Mechanical Engineering (Engineering degree) and Numerical Solid Mechanics (Master 2) at Centrale Lyon -- ENISE, graduating in 2026. My training in computational mechanics, scientific machine learning, and numerical methods for PDEs is directly aligned with the generative design and differentiable FEM framework you aim to develop.
+\lettersection{Why this thesis?}
+Programmable, adaptive shape transformation in 4D-printed structures sits at the crossing of geometry, material distribution, and embedded functionality, a multi-scale, multi-physics design problem that classical trial-and-error approaches cannot solve efficiently. The opportunity to combine differentiable finite element methods with deep learning for the inverse design of origami and kirigami systems, in close interaction with the experimental teams responsible for prototyping and testing, strongly motivates me.
+\lettersection{How my profile fits}
+\begin{itemize}
+    \item \textbf{Scientific machine learning for inverse problems:} I built a Physics-Informed Neural Network (PyTorch) for the inverse identification of constitutive laws, embedding physical constraints such as the heat equation and elasticity directly into the loss function. This experience is directly transferable to hybrid deep learning/reduced-order approaches for generative design under printability constraints.
+    \item \textbf{Computational mechanics and FEM implementation:} I independently developed a nonlinear 3D FEM solver for fatigue failure prediction (Dang Van criterion) in Python/C++, validated against analytical benchmarks. This gave me practical insight into nonlinear FEM internals, a natural basis for differentiable FEM formulations and sensitivity analysis.
+    \item \textbf{Stochastic modeling and uncertainty quantification:} My Master internship at IMT Mines Albi coupled deterministic DEM simulations with an inhomogeneous Markov chain, including Monte Carlo sensitivity analysis and Design of Experiments (DoE), an approach directly relevant to handling variability in physical parameters for inverse design.
+    \item \textbf{Actuation and shape control:} My work on a soft-robot digital twin (FEM assembly, Newmark integration, Kalman filtering, PID/LQR/noncausal control) gave me hands-on experience with programmable shape control of compliant structures, closely related to the actuation mechanisms targeted by this project.
+    \item \textbf{Programming:} I am proficient in Python (NumPy, SciPy, PyTorch), C/C++, and MATLAB, with experience in Git and code validation.
+\end{itemize}
+\lettersection{Soft skills \& availability}
+I am rigorous, analytical, and autonomous, with strong problem-solving abilities and a collaborative mindset. I hold French and EU citizenship, am a native French speaker with a B2 level in English, and am available to start on 1 October 2026, fully mobile to Belfort.
+Thank you for considering my application. I would be delighted to discuss how my profile can contribute to the development of your sciML-based design tools.
+\end{cvletter}
+\makeletterclosing
+\end{document}

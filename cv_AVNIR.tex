@@ -1,0 +1,162 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+% Informations personnelles
+\name{Kevin}{Tongue}
+\position{Ingénieur en Conception Mécanique \& Simulation Numérique}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+%-------------------------------------------------------------------------------
+%   FORMATION
+%-------------------------------------------------------------------------------
+\cvsection{Formation}
+
+\begin{cventries}
+  \cventry
+    {Double Diplôme – Ingénieur Génie Mécanique \& Master Mécanique Numérique des Solides}
+    {Centrale Lyon -- ENISE \& École Nationale Supérieure Polytechnique de Yaoundé}
+    {Saint-Étienne, France / Yaoundé, Cameroun}
+    {2020 -- 2026 (attendue)}
+    {
+      \begin{cvitems}
+        \item Spécialisation en Conception et Simulation mécanique.
+        \item Cours clés : Méthode des éléments finis, Dynamique des structures, Vibrations, Conception assistée par ordinateur (CAO).
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%   EXPÉRIENCES PROFESSIONNELLES
+%-------------------------------------------------------------------------------
+\cvsection{Expériences professionnelles}
+
+\begin{cventries}
+  \cventry
+    {Stage ingénieur – Maintenance de machines d’impression}
+    {SOPECAM}
+    {Yaoundé, Cameroun}
+    {Mai -- Sept. 2024}
+    {
+      \begin{cvitems}
+        \item Diagnostic de pannes et mise en place de procédures de maintenance préventive.
+        \item Analyse vibratoire et thermique des équipements industriels.
+      \end{cvitems}
+    }
+  \cventry
+    {Stage technicien tourneur – FABLAB ENSPY}
+    {ENSPY}
+    {Yaoundé, Cameroun}
+    {Mai -- Sept. 2023}
+    {
+      \begin{cvitems}
+        \item Réalisation de pièces mécaniques sur tour conventionnel et commande numérique.
+        \item Participation à la fabrication de prototypes.
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%   PROJETS ACADÉMIQUES (conception et simulation)
+%-------------------------------------------------------------------------------
+\cvsection{Projets de conception mécanique}
+
+\begin{cventries}
+  \cventry
+    {Conception et fabrication d’une CNC 3 axes}
+    {Fablab ENSPY}
+    {}
+    {Sept. -- Déc. 2023}
+    {
+      \begin{cvitems}
+        \item Conception complète sous SolidWorks (assemblages, tôlerie, usinage).
+        \item Dimensionnement de la structure porteuse et guidage linéaire.
+      \end{cvitems}
+    }
+  \cventry
+    {Conception d’un diable élévateur agroalimentaire}
+    {Centrale Lyon ENISE}
+    {}
+    {2025}
+    {
+      \begin{cvitems}
+        \item Étude de pré-dimensionnement, calculs de résistance des matériaux.
+        \item Modélisation 3D et simulation statique sous SolidWorks Simulation.
+      \end{cvitems}
+    }
+  \cventry
+    {Conception d’un chariot d’assistance au jardinage}
+    {Centrale Lyon ENISE}
+    {}
+    {Sept. -- Déc. 2024}
+    {
+      \begin{cvitems}
+        \item Conception mécanique (SolidWorks, CATIA), analyse de mouvement.
+        \item Réalisation d’une maquette et documentation technique.
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Simulation numérique}
+\begin{cventries}
+  \cventry
+    {Modèle de partitionnement de microstructures (Python)}
+    {École des Mines de Saint-Étienne}
+    {}
+    {Fév. -- Juin 2025}
+    {
+      \begin{cvitems}
+        \item Développement d’algorithmes de segmentation d’images et d’analyse de données microstructurales.
+        \item Utilisation de bibliothèques scientifiques : NumPy, SciPy, Matplotlib.
+      \end{cvitems}
+    }
+  \cventry
+    {Analyse par éléments finis (Abaqus, SolidWorks Simulation)}
+    {Projets académiques}
+    {}
+    {2024 -- 2025}
+    {
+      \begin{cvitems}
+        \item Simulations statiques linéaires et non linéaires, analyses modales.
+        \item Validation des résultats par confrontation à des calculs analytiques.
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%   COMPÉTENCES TECHNIQUES
+%-------------------------------------------------------------------------------
+\cvsection{Compétences}
+
+\begin{cvskills}
+  \cvskill{CAO \& Conception}{SolidWorks (assemblages, tôlerie, préparation usinage), CATIA (moulage, surfaçage, PLM).}
+  \cvskill{Simulation EF}{ANSYS, Abaqus, SolidWorks Simulation, RDM7 – statique, modal, dynamique.}
+  \cvskill{Programmation}{Python, C, C++, C\#, Java, PHP, MATLAB.}
+  \cvskill{Outils \& autres}{Arduino, Blender, Symfony, Machine Learning (bases).}
+  \cvskill{Langues}{Français (courant – 85/100), Anglais (technique et professionnel), Allemand (débutant).}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+%   CERTIFICATIONS ET ENGAGEMENTS
+%-------------------------------------------------------------------------------
+\cvsection{Certifications \& Centres d'intérêt}
+\begin{cvitems}
+  \item Certifications : MATLAB (plusieurs modules), Google Advanced Data Analytics, IBM Data Analyst.
+  \item Engagement : Membre actif de clubs de robotique et de conception mécanique.
+  \item Qualités : Rigueur, esprit d’analyse, travail en équipe, créativité technique.
+\end{cvitems}
+
+\end{document}

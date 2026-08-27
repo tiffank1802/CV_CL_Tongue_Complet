@@ -1,0 +1,68 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%   PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Kevin}{Tongue}
+\position{5th Year Student -- Mechanical Engineering \& Numerical Simulation}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+%-------------------------------------------------------------------------------
+%   LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Comité de sélection doctorale\\Centre des Matériaux}
+  {Mines Paris -- PSL\\École Doctorale ISMME\\Corbeil-Essonnes, France}
+\date{\today}
+% \opening{Madame, Monsieur,}
+% \closing{Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées,}
+% \enclosure[Pièces jointes]{Curriculum Vitae, Relevés de notes}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Objet~: Candidature au poste de Doctorant(e) -- Modélisation physiquement informée de l'évolution microstructurale et de la durée de vie résiduelle en fluage de tubes de reformage}
+
+Ce projet de thèse, mené en partenariat avec Air Liquide sous la direction de Mme Anne-Françoise Gourgues-Lorenzon et de M. Jacques Besson, propose d'articuler expérimentation métallurgique, mécanique des matériaux et modélisation à base physique pour prédire la durée de vie résiduelle en fluage de tubes de reformage soumis à de très hautes températures. Cette combinaison de conception de campagnes expérimentales, d'analyse mécanique par éléments finis et de construction de modèles physiquement motivés correspond directement à la démarche scientifique que je souhaite développer en doctorat.
+
+Actuellement en 5\textsuperscript{e} année à Centrale Lyon -- ENISE, en Master~2 de \textbf{Mécanique Numérique des Solides}, je pense que ma formation en mécanique des matériaux, mon expérience concrète de caractérisation métallurgique et mon goût pour le travail expérimental correspondent au profil recherché pour ce poste.
+
+\lettersection{Compétences clés}
+
+\textbf{(1) Caractérisation expérimentale des matériaux et intégrité de surface.} Au cours de ma formation, j'ai mené des travaux de laboratoire portant sur la caractérisation métallurgique d'aciers~: mesure de contraintes résiduelles par spectroscopie laser, cartographie de microdureté (micro-indentation Vickers) sur pièces usinées, et caractérisation microstructurale par Microscopie Électronique à Balayage (MEB) couplée à la Spectroscopie de rayons X à dispersion d'énergie (EDXS). Ces travaux, centrés sur l'étude expérimentale des opérations garantissant l'intégrité de surface des pièces, m'ont donné une pratique directe des techniques de caractérisation microstructurale et des mesures de contraintes/dureté indispensables à ce projet, en particulier pour l'expertise détaillée des éprouvettes de fluage et des tubes sollicités en service.
+
+\textbf{(2) Mécanique des matériaux et comportement viscoplastique.} Mon parcours m'a donné une solide formation en mécanique des milieux continus, mécanique de la rupture et lois de comportement non-linéaires (plasticité, viscoplasticité, thermo-élasticité). J'ai notamment développé et validé un solveur éléments finis 3D non-linéaire (Python/C++) couvrant des analyses statiques, modales et dynamiques transitoires, puis appliqué ce solveur à la validation du critère de fatigue multiaxiale de Dang Van -- une démarche d'identification de comportement mécanique à partir de données expérimentales directement transposable à la caractérisation du comportement en fluage des aciers austénitiques visés par ce projet.
+
+\textbf{(3) Modélisation à base physique et identification de paramètres.} Dans le cadre d'un projet mené avec le laboratoire LTDS, j'ai développé un réseau de neurones physiquement informé (PINN) pour l'identification inverse de paramètres de lois de comportement à partir d'essais de compression, en couplant apprentissage automatique et contraintes physiques issues de l'élasticité et de la plasticité. Cette expérience d'identification de modèles à partir de données expérimentales limitées, en intégrant les mécanismes physiques sous-jacents, est directement pertinente pour la construction d'un modèle de durée de vie en fluage intégrant une variable interne de vieillissement microstructural.
+
+\textbf{(4) Conception de campagnes expérimentales et couplage données--modèle.} Mon stage de recherche actuel, mené conjointement à l'IMT Mines Albi et à l'IMT Mines Saint-Étienne, porte sur le couplage entre simulations déterministes (DEM) et modèles stochastiques (chaînes de Markov) pour caractériser un phénomène physique complexe à partir de données expérimentales. J'y conçois des plans d'expériences (DoE) et réalise des analyses de sensibilité Monte Carlo -- une méthodologie de conception de matrices d'essais directement transposable à la construction d'une matrice d'essais de fluage minimale et informative, telle qu'envisagée dans ce projet.
+
+\textbf{(5) Programmation scientifique et traitement de données expérimentales.} Je maîtrise \textbf{Python} (NumPy, SciPy, PyTorch, Matplotlib), \textbf{C/C++} et MATLAB, avec une expérience de traitement de données issues d'essais mécaniques (signaux, images de microstructures) et de couplage avec des simulations par éléments finis -- des compétences essentielles pour l'exploitation des données de suivi en service et d'essais de fluage accélérés au c\oe ur de ce projet.
+
+\lettersection{Motivation}
+
+Je suis particulièrement motivé par la dimension à la fois fondamentale et appliquée de ce projet~: comprendre les mécanismes physiques de couplage entre évolution microstructurale, déformation viscoplastique et endommagement par cavitation, tout en construisant un modèle suffisamment robuste et simple pour être déployé par Air Liquide dans l'évaluation réelle de la durée de vie de tubes en service. Le cadre du Centre des Matériaux, reconnu pour son expertise en mécanique de la rupture et en métallurgie mécanique, ainsi que la perspective de travailler au contact direct d'un environnement industriel à forts enjeux de terrain, correspondent pleinement au projet de recherche appliquée que je souhaite mener en doctorat.
+
+Je vous remercie de l'attention portée à ma candidature et reste à votre disposition pour un entretien.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

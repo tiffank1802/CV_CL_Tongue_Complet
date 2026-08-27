@@ -1,0 +1,55 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=.8cm, top=.8cm, right=.8cm, bottom=.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{PhD Candidate -- Physics-Informed \& Interpretable Machine Learning for Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Doctoral Selection Committee\\LMPS -- Laboratoire de M\'ecanique Paris-Saclay, Universit\'e Paris-Saclay}{Gif-sur-Yvette, France}
+\date{\today}
+% \opening{Dear Members of the Committee,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application -- Interpretable, Thermodynamics-Consistent Generative AI for Active Metamaterials (KAN)}
+
+I am writing to apply for the PhD position on an interpretable, thermodynamics-consistent generative AI framework for active mechanical metamaterials, based on Kolmogorov--Arnold Networks, supervised by Dr. Cuong Ha-Minh at LMPS. I am completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE, after an engineering cycle at ENSPY (Yaound\'e) focused on continuum mechanics and numerical analysis. This project sits precisely at the intersection of the finite element background, physics-informed machine learning and constitutive modelling that my training has built.
+
+\lettersection{Why this thesis}
+
+Designing active metamaterials by coupling elastic support structures with stimuli-responsive materials is a compelling multiphysics problem, and I am particularly motivated by TheGeKAN's core idea: embedding the two laws of thermodynamics directly into the network architecture through automatic differentiation of free energy and dissipation rate, so that thermodynamic consistency does not need to be learned from data. This is exactly the principle I explored, at a smaller scale, in a physics-informed neural network I built during my Master's, and I am keen to develop it further with Kolmogorov--Arnold Networks and the interpretability they offer.
+
+\lettersection{How my Master's training fits}
+
+My Master 2 in Numerical Solid Mechanics gave me direct, hands-on experience with the building blocks of this project. For a project in collaboration with the LTDS laboratory, I built a Physics-Informed Neural Network in PyTorch that embeds the heat equation and elasticity constraints directly in the loss function via the PDE residual at collocation points, and used it for inverse identification of constitutive law parameters from compression test data, validating the identified law against an independent FEM simulation. This gave me first-hand experience of the exact mechanism TheGeKAN relies on: using automatic differentiation to enforce physical laws inside a trainable model rather than learning them from data alone.
+
+In a dedicated Master's course on tribology and mechanical contacts, I modelled elastic, adhesive (JKR) and elasto-plastic contact for a range of materials and studied elastic-limit criteria (Tresca, Von Mises, Tabor), which gives me a working understanding of the elasto-plastic base materials used in active mechanical metamaterials. I also implemented and validated the Dang Van multiaxial fatigue criterion from first principles in Python, and coupled Discrete Element Method simulations with a stochastic Markov chain model during my current Master's research internship, an exercise in linking microscopic dynamics to macroscopic distributions across two scales. My Master's coursework in the finite element method, uncertainty quantification and design of experiments, together with proficiency in Python and PyTorch, directly matches the profile sought for this project.
+
+\lettersection{Availability}
+
+I am fluent in French (native) and English (B2 certified), methodical, and comfortable working in international, cross-disciplinary teams. I am available to start on 1 October 2026 and fully mobile to Gif-sur-Yvette.
+
+Thank you for considering my application. I would be delighted to discuss my profile further.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

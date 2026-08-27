@@ -1,0 +1,120 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Degree – Mechanical Engineering \& Master in Numerical Solid Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient
+  {IMOS Lab -- Intelligent Maintenance and Operations Systems}
+  {EPFL -- École Polytechnique Fédérale de Lausanne\\
+   Station 11\\
+   1015 Lausanne, Switzerland}
+
+\letterdate{\today}
+
+\lettertitle{Application for the PhD Position: Physics-Informed Graph Neural Networks
+for Wind Turbine Health Monitoring (ERC Consolidator Grant)}
+
+\letteropening{Dear IMOS Lab Hiring Committee,}
+
+\letterclosing{I look forward to the opportunity to discuss my application and remain fully
+available for an interview at your earliest convenience. Yours sincerely,}
+
+\begin{document}
+
+\makecvheader[C]
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Motivation}
+The challenge of coupling physical knowledge with modern learning architectures to model
+degradation in complex engineered systems is, in my view, one of the most compelling open
+problems at the interface of computational mechanics and scientific machine learning.
+The IMOS Lab's ERC Consolidator project tackles this challenge in a particularly stimulating
+setting: graph-based representations of interacting subsystems, physics-based inductive biases,
+and load-driven fatigue accumulation in wind turbines.
+These are precisely the themes I have been building towards throughout my double degree in
+Mechanical Engineering and Numerical Solid Mechanics (Centrale Lyon -- ENISE / ENSPY),
+and I am very pleased to apply for this PhD position.
+
+\lettersection{Why my profile fits the scientific challenges}
+Three pillars of the proposed research align directly with the work I have undertaken over
+the past two years: physics-informed learning, fatigue and damage modelling, and
+spatiotemporal modelling of coupled subsystems.
+
+\textbf{Physics-informed machine learning.}
+My most recent research project involved designing and training a full Physics-Informed Neural
+Network (PINN) in PyTorch, coupling deep learning with physical constraints drawn from
+elasticity theory, the heat equation, and plasticity criteria. The network was used for
+inverse identification of constitutive law parameters from compression test data supplied by
+the LTDS laboratory, with the recovered law subsequently validated through independent FEM
+simulations. This end-to-end experience covers the full pipeline: embedding differential
+equations directly into the loss landscape, managing the tension between data fit and
+physical consistency, and deploying the solver as a reproducible web application. It is
+methodologically close to the physics-based inductive bias framework at the core of your
+project. The extension from PINNs to graph-structured, spatially distributed architectures
+(PI-GNNs), where each node carries local physical state and edges encode load-transfer
+paths, is the natural next step I am eager to take.
+
+\textbf{Fatigue and damage modelling.}
+As part of a six-month research project, I implemented a complete 3D nonlinear finite element
+solver (Python/C++) for static, modal, and transient analyses, and applied the Dang Van
+multiaxial fatigue criterion with critical-plane determination following the Agard
+optimisation methodology. Validating against Abaqus reference solutions and analytical
+benchmarks gave me a rigorous understanding of how cyclic load histories translate into
+damage accumulation, a physical insight I believe is critical for grounding the graph-based
+degradation models you aim to develop. The ability to reason from first principles about
+stress redistribution, fatigue indicator parameters, and damage thresholds will, I think,
+be a direct asset when designing physics-consistent message-passing rules across turbine
+subsystems.
+
+\textbf{Stochastic and dynamical systems modelling.}
+My ongoing master internship (IMT Mines Albi -- IMT Mines Saint-Étienne) couples Discrete
+Element Method (DEM) simulations with inhomogeneous Markov chains to statistically
+characterise granular segregation dynamics. Extracting particle-scale transition
+probabilities from DEM outputs, calibrating stochastic models against macroscopic
+distributions, and conducting Monte Carlo sensitivity analyses have sharpened my ability
+to work at the interface of deterministic physics solvers and probabilistic system
+representations, a skill directly relevant to modelling the stochastic variability of
+wind loads and their long-term effect on component degradation.
+
+\textbf{Signal processing from instrumented physical systems.}
+During a four-month engineering internship at SOPECAM, I instrumented KBA newspaper
+printing machines with vibration and temperature sensors, performed signal processing and
+failure mode analysis (FMEA), and designed a preventive maintenance scheduling package.
+This industrial exposure covers the full chain, from raw sensor data to actionable
+maintenance decisions, and reinforces the applied dimension of the IMOS Lab's research
+agenda.
+
+\lettersection{What draws me to the IMOS Lab and EPFL}
+The IMOS Lab's positioning at the intersection of physics-informed AI, intelligent
+maintenance, and reliability modelling corresponds exactly to the research direction I
+want to pursue at doctoral level. The ERC project's ambition to build models that are
+simultaneously physically consistent, interpretable, and robust under varying operating
+conditions is, to me, a more scientifically meaningful goal than purely data-driven
+performance benchmarks, and one whose difficulty I appreciate from my own experience
+balancing neural network flexibility with physical constraints.
+
+EPFL's exceptional research environment, the Lab's active connections with industrial
+stakeholders, and the opportunity to contribute to an ambitious multi-year ERC programme
+make this position uniquely compelling. I am fully available from September 2026,
+geographically mobile, and genuinely motivated to join the IMOS Lab.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

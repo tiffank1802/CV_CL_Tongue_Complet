@@ -1,0 +1,111 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Degree – Mechanical Engineering \& Master in Numerical Solid Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient
+  {CGI -- Centre Génie Industriel}
+  {IMT Mines Albi -- École Mines-Télécom\\
+   Campus Jarlard\\
+   81013 Albi CT Cedex 09, France}
+
+\letterdate{\today}
+
+\lettertitle{Application for the PhD Position --- Digital Twin for Short-Term Planning in Surface Treatment Industries 
+% (INFINITY Project -- CORAC Funding)
+}
+
+\letteropening{Dear Dr Lamothe, Dr Durieux and Dr Romero,}
+
+\letterclosing{I look forward to the opportunity to discuss my application further and remain at your disposal for an interview at your earliest convenience. Yours sincerely,}
+
+% \letterenclosure[Attached]{Curriculum Vitæ}
+
+\begin{document}
+
+\makecvheader[C]
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Motivation}
+The deployment of organisational digital twins in industrial settings sits at the
+intersection of the challenges I find most compelling: coupling heterogeneous simulation
+models, integrating data-driven and physics-based approaches, and translating research
+outputs into concrete decision-support tools for real production environments. The PhD
+project, embedded in the INFINITY project in partnership with Mecaprotec and funded
+by CORAC, tackles precisely this challenge in the demanding context of aeronautical
+surface treatment --- an industry whose specificities (make-to-order, very short lead
+times, high product variety, semi-autonomous workshops) make the planning problem
+genuinely difficult and scientifically rich. I am very pleased to apply for this position
+within the FLOWS axis and HOPOPOP programme of the CGI laboratory.
+
+\lettersection{Why my profile is a strong fit}
+I am currently completing a double degree in Mechanical Engineering and an MSc in
+Numerical Solid Mechanics (Centrale Lyon -- ENISE / ENSPY). Although my core
+training is in computational mechanics, several projects have given me skills directly
+relevant to the scientific challenges you have identified.
+
+My ongoing research internship --- a collaboration between IMT Mines Saint-Étienne
+and IMT Mines Albi --- centres on coupling deterministic simulation (DEM) with
+stochastic models (inhomogeneous Markov chains) to characterise and predict dynamic
+system behaviour. This experience of designing a coupled simulation--stochastic
+framework, calibrating model parameters from experimental data, and performing
+Monte Carlo sensitivity analyses is methodologically close to the simulation--optimisation
+coupling and the discrete-event simulation challenges at the core of your thesis.
+Specifically, the question of proposing an efficient, frugal coupling between
+discrete-event simulation and equivalent reinforcement learning models for
+finite-capacity simulation is a challenge I have engaged with from the stochastic
+modelling side, and one I am eager to approach from the industrial engineering angle
+that the project demands.
+
+On the software development and digital twin side, I have hands-on experience
+building a complete numerical digital twin of a soft robot (flexible beam system),
+implemented in MATLAB/Octave. The project covered finite-element assembly of
+mass and stiffness matrices, time integration via Newmark schemes, and ---
+critically --- the coupling of a Kalman filter for real-time state estimation with
+several control strategies: PID, optimal LQR, and noncausal reconstruction.
+This experience of designing a bidirectional loop between a physical model
+and its virtual replica for decision support --- state estimation, control
+optimisation, and robustness analysis under noisy inputs --- is directly
+in line with the digital twin architecture you are building for the INFINITY
+project. I also have strong Python software development skills through
+end-to-end numerical pipeline development, a full nonlinear FEM solver
+(Python/C++), and deployed interactive web applications, covering the full
+cycle from architecture design to validation that mirrors the systems
+engineering methodology you plan to apply to the production planning twin.
+
+\lettersection{What draws me to the CGI and the INFINITY project}
+The CGI's positioning at the frontier of artificial intelligence and industrial engineering,
+and its focus on enabling responsible decision-making in disrupted environments,
+resonates strongly with the type of research I want to pursue. The INFINITY project's
+ambition to study the scalability of digital twin systems and to evaluate their
+organisational impact goes well beyond a purely technical exercise --- it is the kind
+of research that produces both rigorous science and transferable industrial value.
+The prospect of working closely with Dr Lamothe, Dr Durieux and Dr Romero, within
+a multi-PhD project covering complementary horizons (data collection, short/medium-term
+planning, and strategic planning), is also particularly appealing: I thrive in
+collaborative, structured research environments where individual contributions feed
+into a larger scientific programme.
+
+I am fully available from September or October 2026, geographically mobile, and
+genuinely motivated to contribute to the FLOWS axis at IMT Mines Albi.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

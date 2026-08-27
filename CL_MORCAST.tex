@@ -1,0 +1,56 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% Margin configuration for a professional layout
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+
+% Personal Information
+\name{Kevin}{Tongue}
+\position{Double Degree Mechanical Engineering \& Master in Numerical Solid Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+% Recipient Information
+\recipient
+  {PhD Selection Committee}
+  {CEMEF, Mines Paris - PSL\\Sophia Antipolis, France}
+\date{\today}
+% \opening{Dear Members of the Selection Committee,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae, Academic Transcripts}
+
+\begin{document}
+
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Subject: Application for CIFRE PhD Position -- MORCAST (Model Order Reduction for Real-Time Digital Twins of Continuous Casting)}
+
+As a final-year double degree student in Mechanical Engineering and Numerical Solid Mechanics at Centrale Lyon - ENISE and the École Nationale Supérieure Polytechnique de Yaoundé (ENSPY), I am writing to express my profound interest in the MORCAST PhD project. The ambition to develop projection-based reduced-order models (ROM) for the near real-time prediction and control of continuous casting perfectly aligns with my academic trajectory, which sits at the intersection of computational thermomechanics, advanced scientific programming, and data-driven surrogate modeling.
+
+\lettersection{Thermomechanical Modeling and FEM Solver Development}
+Understanding the highly non-linear multiphysics phenomena involved in continuous casting—such as solidification, latent heat release, and massive thermomechanical strains—requires deep insights into continuum mechanics. To master these concepts, I engineered and programmed a 3D non-linear finite element solver from scratch using Python and C++. This project required implementing complex constitutive laws and managing large deformations to predict structural failure. My hands-on experience navigating the core architecture of a computational solver ensures my autonomy in extending existing FEM/CFD codes and implementing robust projection methods to capture transient thermal and mechanical fields.
+
+\lettersection{Model Order Reduction, Machine Learning, and Digital Twins}
+The core challenge of the MORCAST project—achieving real-time process control through reduced-order modeling—resonates strongly with my recent research in hybrid artificial intelligence. In collaboration with the LTDS Laboratory, I developed Physics-Informed Neural Networks (PINNs) in PyTorch to solve inverse material identification problems. By embedding classical physical constraint equations into deep learning architectures, I successfully built predictive data-driven models that respect fundamental thermodynamics. This expertise in scientific machine learning and surrogate modeling directly translates to the construction of reliable, low-latency digital twins required for industrial casting optimization.
+
+\lettersection{Scientific Programming and Industrial Mindset}
+I am highly proficient in Python, C/C++, and Matlab, with foundational knowledge of Fortran—the essential computational stack for high-performance process simulation. Furthermore, my current Master's internship involves coupling deterministic Discrete Element Methods (DEM) with stochastic Markov chains, requiring the manipulation of massive datasets and the execution of Monte Carlo sensitivity analyses. This rigorous approach to modeling complex, dynamic systems will be highly beneficial when validating the MORCAST reduced models against full-order simulations or experimental casting data.
+
+The opportunity to conduct this research within the prestigious environment of CEMEF in Sophia Antipolis, under a CIFRE framework, represents the ideal setting to produce high-impact, industrially relevant numerical science. I am available starting October 2026 and would welcome the opportunity to discuss my technical background in an interview.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

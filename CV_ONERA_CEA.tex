@@ -1,0 +1,169 @@
+% !TEX TS-program = xelatex
+% CV_Tongue_ONERA_CEA_PhaseField_EN.tex (corrigé)
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{PhD Candidate -- Numerical Modelling of Dynamic Fracture (Ref. MAS-DMAS-2026-10)}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader[C]
+
+%-------------------------------------------------------------------------------
+% EDUCATION
+%-------------------------------------------------------------------------------
+\cvsection{Education}
+\begin{cventries}
+  \cventry
+    {Double Degree -- Engineering in Mechanical Engineering \& Master 2 in Numerical Solid Mechanics}
+    {Centrale Lyon -- ENISE \& École Nationale Supérieure Polytechnique de Yaoundé (ENSPY)}
+    {Saint-Étienne, France / Yaoundé, Cameroon}
+    {2020 -- 2026 (expected)}
+    {
+      \begin{cvitems}
+        \item {Specialisation in computational mechanics and numerical simulation methods.}
+        \item {Key courses (Master): Finite Element Method, Continuum Mechanics, Fracture Mechanics, Structural Dynamics, Nonlinear Mechanics, Viscoplasticity, Uncertainty Quantification, Design of Experiments.}
+        \item {Key courses (Engineering): Strength of Materials, Thermodynamics, System Dynamics, Signal Processing, Applied Mathematics.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% RESEARCH EXPERIENCE
+%-------------------------------------------------------------------------------
+\cvsection{Research Experience}
+\begin{cventries}
+  \cventry
+    {Master Internship -- Deterministic--Stochastic Coupling (DEM + Markov Chain)}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mar. 2026 -- Sep. 2026}
+    {
+      \begin{cvitems}
+        \item {First research-institution experience: coupled Discrete Element Method (DEM) simulations with an inhomogeneous Markov chain model to statistically characterise granular segregation.}
+        \item {Extracted particle-scale transition probabilities from DEM outputs; built stochastic models linking microscopic particle dynamics to macroscopic distributions.}
+        \item {Designed and ran a Design of Experiments (DoE) plan and Monte Carlo sensitivity analysis for uncertainty quantification of model parameters.}
+        \item {Developed end-to-end numerical pipelines in Python (NumPy, SciPy, PyTorch), with strong emphasis on validation and scientific documentation.}
+      \end{cvitems}
+    }
+  \cventry
+    {Research Project -- Fatigue Failure Prediction under Complex Multiaxial Loading (Dang Van Criterion)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mar. 2026}
+    {
+      \begin{cvitems}
+        \item {Developed, in Python, two independent numerical implementations of the Dang Van multiaxial fatigue criterion to predict failure of parts under complex cyclic loading.}
+        \item {Original method (1973) by angular discretisation: exhaustive sweep over candidate slip planes to identify the critical plane of maximum shear.}
+        \item {Lightweight method, inspired by the 1989 formulation: geometric reformulation in the 5-dimensional deviatoric stress space, substituting the exact smallest circumscribed sphere with the midpoint of the most distant chord; achieved a $\sim$160x reduction in computation time.}
+        \item {Cross-validated against reference cases (uniaxial tension, pure torsion) and against the chronocad software; graphical identification of material parameters $\alpha$, $\beta$.}
+      \end{cvitems}
+    }
+  \cventry
+    {Research Project -- Physics-Informed Neural Networks (PINN) for Material Identification}
+    {Centrale Lyon -- ENISE (collaboration with the LTDS Laboratory)}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item {Built a Physics-Informed Neural Network (PyTorch) coupling deep learning with physical constraints (elasticity, heat equation, plasticity criteria).}
+        \item {Performed inverse identification of constitutive-law parameters from \textbf{experimental field data} (compression tests provided by LTDS); validated the identified law through FEM simulations.}
+        \item {Experience directly transferable to parameter identification from optical kinematic-field measurements.}
+        \item {Deployed at: huggingface.co/spaces/ktongue/material\_identification}
+      \end{cvitems}
+    }
+  \cventry
+    {Academic Project -- FEM Diagnosis and Redesign of a Drive Axle Following In-Service Fracture}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2025 -- 2026}
+    {
+      \begin{cvitems}
+        \item {Diagnosed an in-service fracture (stress concentration under combined torsion and bending, compounded by cold-forging residual stresses).}
+        \item {FEM modelling and simulation (SolidWorks Simulation); Von Mises stress maps confirmed the crack initiation site.}
+        \item {Proposed and compared three solution families; reduced peak stress by 44\,\% and raised the safety factor from 0.67 to 2.4.}
+      \end{cvitems}
+    }
+  \cventry
+    {Engineering Internship -- Industrial Diagnostics \& Data Analysis}
+    {SOPECAM}
+    {Yaoundé, Cameroon}
+    {May 2024 -- Sep. 2024}
+    {
+      \begin{cvitems}
+        \item {Instrumentation (vibration, temperature), signal processing, failure mode analysis (FMEA).}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% TECHNICAL SKILLS
+%-------------------------------------------------------------------------------
+\cvsection{Technical Skills}
+\begin{cvskills}
+  \cvskill
+    {Fracture Mechanics \& Damage}
+    {Linear and nonlinear fracture mechanics, damage-gradient models, Phase-Field Fracture concepts, cohesive zone models (basics), multiaxial fatigue (Dang Van criterion, critical plane), constitutive-law identification.}
+  \cvskill
+    {Numerical Methods \& Fast Dynamics}
+    {Finite elements (static, modal, transient dynamic), explicit/implicit time-integration schemes, numerical stability and critical time step, Discrete Element Method (DEM), geometric methods in deviatoric stress space.}
+  \cvskill
+    {Simulation Codes}
+    {Abaqus, SolidWorks Simulation, ANSYS Workbench (basics); development of failure-prediction algorithms (multiaxial fatigue, Python).}
+  \cvskill
+    {Scientific Programming}
+    {Python (NumPy, SciPy, PyTorch, Matplotlib), C/C++, MATLAB, Fortran (basics), Git.}
+  \cvskill
+    {Machine Learning for Physics}
+    {Physics-Informed Neural Networks (PINNs), inverse parameter identification, surrogate modelling.}
+  \cvskill
+    {Probabilistic Methods \& Identification}
+    {Design of Experiments (DoE), Monte Carlo, uncertainty quantification, exploitation of experimental kinematic fields (digital image correlation, optical measurements).}
+  \cvskill
+    {Languages}
+    {French (native), English (B2 -- certified, technical and scientific proficiency).}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+% CERTIFICATIONS
+%-------------------------------------------------------------------------------
+\cvsection{Certifications}
+\begin{cvhonors}
+  \cvhonor
+    {MATLAB (Onramp, Simulink, Computer Vision, Power System)}
+    {MathWorks}
+    {}
+    {2024/2025}
+  \cvhonor
+    {Google Advanced Data Analytics Professional Certificate}
+    {Google / Coursera}
+    {}
+    {2024}
+  \cvhonor
+    {IBM Data Analyst Professional Certificate}
+    {IBM / Coursera}
+    {}
+    {2024}
+\end{cvhonors}
+
+%-------------------------------------------------------------------------------
+% ADDITIONAL INFORMATION
+%-------------------------------------------------------------------------------
+\cvsection{Additional Information}
+
+\begin{cvparagraph}
+  \textbf{Availability:} October 2026 -- fully mobile geographically. \\
+  \textbf{Research interests:} Computational fracture mechanics, fast dynamics, damage-gradient models, machine-learning-based inverse identification, granular media mechanics. \\
+  \textbf{Attributes:} Scientific rigour, research autonomy, strong appetite for numerical code development, fast learner.
+\end{cvparagraph}
+
+\end{document}

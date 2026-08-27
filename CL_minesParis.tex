@@ -1,0 +1,64 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% Margin configuration for a dense, professional layout
+\geometry{left=1.4cm, top=.4cm, right=1.4cm, bottom=.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-emerald}
+\setbool{acvSectionColorHighlight}{true}
+
+% Personal Information (No photo)
+\name{Kevin}{Tongue}
+\position{Mechanical Engineering Student{\enskip\cdotp\enskip}Master in Numerical Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+% Recipient Information
+\recipient
+  {PhD Selection Committee}
+  {Centre des Matériaux, Mines Paris - PSL\\Versailles Satory, France}
+\date{\today}
+% \opening{Dear Members of the Selection Committee,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae, Academic Transcripts}
+
+\begin{document}
+
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Subject: Application for CIFRE PhD Position -- Ref. ABG-137705 (CO\textsubscript{2} Pipelines)}
+
+Currently completing a double degree—an Engineering Diploma in Mechanical Engineering and a Research Master in Numerical Solid Mechanics at Centrale Lyon - ENISE—I am submitting my application for the PhD position focusing on the numerical modeling of crack propagation and arrest in CO\textsubscript{2} pipelines. The challenge of coupling fluid dynamics (intense thermodynamic decompression) with dynamic fracture mechanics within the OpenRadioss industrial code represents an exceptional scientific opportunity. My academic trajectory has rigorously prepared me for complex multi-physics challenges, and I have developed advanced algorithmic and mechanical skills through several concrete research projects.
+
+\lettersection{Numerical Expertise and Applied Research Projects}
+
+My training has been heavily focused on the numerical resolution of complex mechanics, with a strong emphasis on scientific programming. The projects I have led directly echo the scientific bottlenecks of this thesis:
+
+\textbf{1. Deterministic-Stochastic Coupling (Master's Internship, IMT Mines Albi \& Saint-Étienne)} \\
+For my final-year internship, I am modeling granular segregation phenomena by coupling physical Discrete Element Method (DEM) simulations with inhomogeneous Markov chains. The objective is to link the deterministic local dynamics of particles to a macroscopic stochastic evolution, while performing sensitivity analyses using Monte Carlo methods. This mastery of multi-scale coupling and the management of spatial heterogeneities will be indispensable for modeling localized thermal gradients and microstructural impacts (such as welds and heat-affected zones) on crack propagation and arrest criteria.
+
+\textbf{2. Native Development of a Non-Linear FEM Solver} \\
+I independently designed and programmed from scratch (in Python and C++) a non-linear thermo-mechanical finite element solver dedicated to multiaxial fatigue failure prediction, based on the Dang Van criterion. This project confronted me with the architectural challenges of implementing complex constitutive laws, managing large deformations, and rigorously validating codes against analytical reference solutions. This hands-on experience with the core mechanics of an FEM solver guarantees my autonomy in implementing new constitutive models (such as non-local Gurson-Tvergaard-Needleman ductile damage or Beremin cleavage criteria) within the explicit dynamics framework of OpenRadioss.
+
+\textbf{3. Physics-Informed Neural Networks (PINNs) and Data Processing} \\
+I also developed a hybrid artificial intelligence framework using PyTorch, coupling deep learning algorithms with physical constraint equations (PINNs) to solve inverse problems for material parameter identification. This competency in numerical hybridization will be a decisive asset for developing reduced-order surrogate models or for the assimilation of the experimental testing data (MDCB, Charpy, and full-scale burst tests) that will be provided by your industrial partner, NATRAN.
+
+\lettersection{Motivation for the Centre des Matériaux and the CIFRE Partnership}
+
+Joining the Centre des Matériaux at Mines Paris - PSL at the Versailles Satory site guarantees immersion in a world-class research environment. The CIFRE framework—combining the academic rigor of CMAT, the experimental validation of NATRAN, and the software technological support of Altair—constitutes the ideal ecosystem to produce research that is both fundamental and directly applicable to the crucial safety challenges of the energy transition.
+
+I am available starting October 2026 and remain entirely at your disposal for an interview to further detail my research and motivations.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

@@ -1,0 +1,55 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=.8cm, top=.8cm, right=.8cm, bottom=.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{PhD Candidate -- Multiscale Modelling \& Machine Learning for Materials}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Doctoral Selection Committee\\Universit\'e de Technologie de Compi\`egne (UTC) \& University of Rhode Island (URI)}{Compi\`egne, France}
+\date{\today}
+% \opening{Dear Members of the Committee,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application -- Integrated Multiscale Modelling, Experimental Characterisation and Machine Learning for Sustainable Cementitious Materials}
+
+I am writing to apply for the dual PhD position between UTC and the University of Rhode Island on integrated multiscale modelling, experimental characterisation and machine learning for sustainable cementitious materials. I am completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE, after an engineering cycle at ENSPY (Yaound\'e) focused on continuum mechanics and materials science. The combination of multiscale modelling, data-driven structure--property prediction and experimental validation at the heart of this project matches directly with the research I have carried out during my Master's.
+
+\lettersection{Why this thesis}
+
+Reducing the environmental footprint of cementitious materials by developing and validating alternative binders and SCMs is a problem where mechanistic understanding across scales, from physicochemical mechanisms to macroscopic durability, has to be combined with data-driven methods to make the exploration of formulations tractable. I am motivated by the prospect of working across atomistic, mesoscale and continuum modelling, and of using interpretable machine learning to identify the microstructural features that actually govern performance, rather than treating prediction as a black box.
+
+\lettersection{How my Master's training fits}
+
+During my current Master's research internship at IMT Mines Albi and IMT Mines Saint-\'Etienne, I coupled Discrete Element Method simulations, a particle-scale model, with an inhomogeneous Markov chain model to statistically bridge microscopic particle dynamics to macroscopic segregation distributions. I designed the coupling as an object-oriented Python library and validated it through a Design of Experiments plan and Monte Carlo sensitivity analysis, which gave me direct, hands-on experience of the multiscale, structure-to-property reasoning this project requires. In a separate project with the LTDS laboratory, I built a Physics-Informed Neural Network in PyTorch embedding the heat equation and elasticity constraints directly in the loss function via the PDE residual, and used it for inverse identification of constitutive parameters from compression test data, validated against an independent FEM simulation -- the same combination of physics-based and data-driven modelling that TheGeKAN-style interpretable frameworks rely on. I also developed microstructural image segmentation algorithms (Python, OpenCV) to extract geometric features and statistically characterise material phases, which is directly transferable to the microscopy-based microstructural analysis planned for this project, and I have hands-on finite element and elasto-plastic contact modelling experience relevant to the mesoscale and continuum components of the work.
+
+I do not have prior experience specifically with cementitious materials or molecular dynamics, but my background in continuum mechanics, finite elements, materials characterisation and physics-informed machine learning gives me the foundation to contribute quickly to both the modelling and the data-driven sides of this project, and I am motivated to build the missing domain-specific expertise during the thesis.
+
+\lettersection{Availability}
+
+I am fluent in French (native) and English (B2 certified), methodical, and comfortable working in international, cross-disciplinary teams. I am available to start on 1 October 2026 and fully mobile between France and the United States for the duration of the dual PhD programme.
+
+Thank you for considering my application. I would be delighted to discuss my profile further.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

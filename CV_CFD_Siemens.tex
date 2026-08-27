@@ -1,0 +1,128 @@
+%!TEX program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1cm, right=1.4cm, bottom=1.4cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Computational Physicist -- CFD, DEM \& GPU-based Multiphysics Solvers}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+\homepage{tiffank1802.github.io}
+
+\begin{document}
+
+\makecvheader
+
+\cvsection{Profile}
+
+\begin{cvparagraph}
+Double-degree engineer (Mechanical Engineering) and Master's student in Numerical Solid Mechanics, with hands-on experience coupling the Discrete Element Method with stochastic transport models, and a solid academic background in numerical methods for fluid dynamics, advection-diffusion and heat transfer. Comfortable implementing physical models from first principles in Python/C++ and validating them against reference data, with a strong motivation to move into GPU-accelerated, large-scale multiphysics solver development.
+\end{cvparagraph}
+
+\cvsection{Education}
+\begin{cventries}
+
+  \cventry
+  {Double Degree: Mechanical Engineering \& Master's in Numerical Solid Mechanics}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {2023 -- 2026}
+  {
+    \begin{cvitems}
+      \item {Finite Element Method, time integration schemes, Lagrangian and splitting methods for the Navier--Stokes equations, model order reduction (POD).}
+      \item {Heat transfer, advection-diffusion, contact mechanics (Hertzian contact, elasto-plastic contact), uncertainty quantification, design of experiments.}
+      \item {Critical evaluation of commercial simulation software (numerical assumptions, discretisation choices, limitations).}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Engineering Cycle, Mechanical Engineering}
+  {ENSPY -- University of Yaound\'e I}
+  {Yaound\'e, Cameroon}
+  {2020 -- 2023}
+  {
+    \begin{cvitems}
+      \item {Continuum mechanics, fluid mechanics, applied thermodynamics, numerical analysis, PDEs \& tensor calculus.}
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+\cvsection{Relevant Research \& Software Projects}
+\begin{cventries}
+
+  \cventry
+  {Master's Research Internship -- DEM / Markov Chain Coupling for Granular Segregation}
+  {IMT Mines Albi \& IMT Mines Saint-\'Etienne}
+  {Albi / Saint-\'Etienne, France}
+  {2026}
+  {
+    \begin{cvitems}
+      \item {Coupled Discrete Element Method (DEM) simulations of particle systems with an inhomogeneous Markov chain model to statistically characterise granular segregation, working directly with particle-scale transition data extracted from DEM outputs.}
+      \item {Designed and implemented, from scratch, an object-oriented Python library structuring this deterministic--stochastic coupling: dedicated classes for particle populations, transition-matrix construction and segregation-state management.}
+      \item {Ran a Design of Experiments (DoE) plan and Monte Carlo sensitivity analysis to quantify parameter uncertainty; validated the stochastic model against DEM reference simulations.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Fatigue Failure Predictor -- Dang Van Multiaxial Criterion}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {2025 -- 2026}
+  {
+    \begin{cvitems}
+      \item {Implemented and cross-validated two independent Python approaches to the Dang Van multiaxial fatigue criterion: the original 1973 critical-plane search (angular discretisation) and a lightweight geometric formulation in the 5-D deviatoric stress space.}
+      \item {Benchmarked both against uniaxial tension, pure torsion and chronocad reference cases; the geometric formulation reaches equivalent accuracy about 160$\times$ faster, an explicit exercise in trading numerical rigour for computational efficiency.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {PINN for Inverse Identification of Constitutive Laws}
+  {Centrale Lyon -- ENISE (with LTDS)}
+  {Saint-\'Etienne, France}
+  {2025}
+  {
+    \begin{cvitems}
+      \item {Physics-Informed Neural Network (PyTorch, automatic differentiation) embedding the heat equation and elasticity constraints in the loss function via the PDE residual at collocation points, jointly reconstructing physical fields and identifying material parameters from sparse data.}
+      \item {Deployed as a web app: \href{https://huggingface.co/spaces/ktongue/ID_Mat_PINNs}{huggingface.co/spaces/ktongue/ID\_Mat\_PINNs}.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Soft Robot Digital Twin -- FEM Assembly, Newmark Integration \& Kalman Filtering}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {2024 -- 2025}
+  {
+    \begin{cvitems}
+      \item {Assembled a FEM model of a compliant structure, integrated in time with the Newmark scheme (MATLAB), and coupled it with a discrete-time Kalman filter for real-time field prediction from sparse remote sensors, combined with PID/LQR control.}
+      \item {Code: \href{https://github.com/tiffank1802/Robot-souple.git}{github.com/tiffank1802/Robot-souple}.}
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+\cvsection{Technical Skills}
+\begin{cvskills}
+  \cvskill{Numerical Methods for Transport Physics}{Advection-diffusion and heat transfer (PDE residual formulations), Lagrangian/splitting methods for Navier--Stokes, particle-based methods (DEM), time integration schemes.}
+  \cvskill{Particle \& Multiphysics Modelling}{Discrete Element Method (particle-scale transition extraction, coupling with stochastic models), FEM assembly and coupling with data-driven/state estimation methods.}
+  \cvskill{Programming}{Python (NumPy, SciPy, PyTorch), object-oriented C/C++, MATLAB; Git-based development.}
+  \cvskill{Validation \& Uncertainty}{Design of Experiments, Monte Carlo sensitivity analysis, benchmarking against analytical and reference-software solutions (Abaqus, chronocad).}
+  \cvskill{Languages}{French (native), English (B2, professional proficiency).}
+\end{cvskills}
+
+\cvsection{Additional Information}
+\begin{cvitems}
+  \item {Availability: from October 2026, full geographic mobility including relocation within the United States.}
+  \item {Strong interest in GPU-native solver development (CUDA), MPI-based multi-GPU programming and Lattice Boltzmann Methods; motivated to build this expertise on a role that is otherwise well aligned with my numerical-methods and DEM background.}
+  \item {Soft skills: analytical rigour, autonomy, curiosity, effective communication in cross-disciplinary teams.}
+\end{cvitems}
+
+\end{document}

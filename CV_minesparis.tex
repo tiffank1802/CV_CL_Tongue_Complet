@@ -1,0 +1,189 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% Margin configuration
+\geometry{left=1.4cm, top=1.0cm, right=1.4cm, bottom=1.5cm, footskip=.5cm}
+
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Degree Mechanical Engineering \& Master in Numerical Solid Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+%-------------------------------------------------------------------------------
+%	EDUCATION
+%-------------------------------------------------------------------------------
+\cvsection{Education}
+\begin{cventries}
+  \cventry
+    {Double Degree: Engineering Diploma (Mechanical Engineering) \& Master 2 in Numerical Solid Mechanics}
+    {Centrale Lyon - ENISE \& École Nationale Supérieure Polytechnique de Yaoundé (ENSPY)}
+    {Saint-Étienne, France / Yaoundé, Cameroon}
+    {2020 -- 2026 (Expected)}
+    {
+      \begin{cvitems}
+        \item {\textbf{Specialisation:} Mechanical design, advanced numerical simulation, and computational mechanics.}
+        \item {\textbf{Key Courses (Master):} Finite Element Method, Continuum Mechanics, Fracture Mechanics, Structural Dynamics, Nonlinear Mechanics, Uncertainty Quantification, Design of Experiments, Residual Stress Analysis, Fluid Dynamics, Heat Transfer, Materials Science.}
+        \item {\textbf{Key Courses (Engineering):} Solid Mechanics, Thermodynamics, Machine Design, Manufacturing Processes, System Dynamics, Signal Processing, Applied Mathematics.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	RESEARCH & PROFESSIONAL EXPERIENCE
+%-------------------------------------------------------------------------------
+\cvsection{Research \& Professional Experience}
+\begin{cventries}
+  \cventry
+    {Master Internship -- Deterministic-Stochastic Coupling for Granular Segregation (DEM + Markov Chains)}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mar. 2026 -- Sep. 2026}
+    {
+      \begin{cvitems}
+        \item {Coupled Discrete Element Method (DEM) simulations with an inhomogeneous Markov chain model to statistically characterise granular segregation dynamics in mixing devices.}
+        \item {Extracted particle-scale transition probabilities from DEM outputs; developed stochastic models linking microscopic particle dynamics to macroscopic distributions.}
+        \item {Designed and executed a Design of Experiments (DoE) plan and performed Monte Carlo sensitivity analysis for uncertainty quantification (UQ).}
+        \item {Implemented end-to-end numerical pipelines in Python (NumPy, SciPy, PyTorch, Matplotlib) including data fusion, signal processing, and model validation.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Research Project -- Nonlinear FEM Solver for Fatigue Failure Prediction (Dang Van Criterion)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mar. 2026}
+    {
+      \begin{cvitems}
+        \item {Implemented a 3D nonlinear finite element solver in Python/C++ covering static, modal, and transient dynamic analyses.}
+        \item {Applied and validated the Dang Van multiaxial fatigue criterion, including critical plane determination (Agard et al. optimisation methodology).}
+        \item {Validated results against analytical benchmarks and Abaqus reference solutions; produced structured technical documentation.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Research Project -- Physics-Informed Neural Networks (PINN) for Material Identification}
+    {Centrale Lyon -- ENISE (collaboration with LTDS Laboratory)}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item {Built a Physics-Informed Neural Network (PINN) in PyTorch coupling deep learning with physical constraints (elasticity, heat equation, plasticity criteria).}
+        \item {Performed inverse identification of constitutive law parameters from compression test data provided by the LTDS laboratory; validated the identified law via FEM simulations.}
+        \item {Implemented data-driven surrogate modelling pipeline: preprocessing, training loop, hyperparameter tuning, and result visualisation.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Academic Project -- Microstructure Partitioning Model (Image Segmentation)}
+    {École des Mines de Saint-Étienne}
+    {Saint-Étienne, France}
+    {Feb. 2025 -- Jun. 2025}
+    {
+      \begin{cvitems}
+        \item {Processed and segmented microstructural images using Python (NumPy, OpenCV, SciPy); performed geometric feature extraction and statistical characterisation of material phases.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Engineering Internship -- Industrial Diagnostics \& Preventive Maintenance}
+    {SOPECAM (Société de Presse et d'Éditions du Cameroun)}
+    {Yaoundé, Cameroon}
+    {May 2024 -- Sep. 2024}
+    {
+      \begin{cvitems}
+        \item {Investigated root causes of pump failures on KBA newspaper printing machines; proposed corrective and preventive maintenance strategies.}
+        \item {Instrumented machines with vibration and temperature sensors; performed signal processing and failure mode analysis (FMEA approach).}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Technician Internship -- Design \& Manufacturing of a 3-Axis CNC Machine}
+    {FabLab - ENSPY}
+    {Yaoundé, Cameroon}
+    {May 2023 -- Sep. 2023}
+    {
+      \begin{cvitems}
+        \item {Full CAD design (SolidWorks) and manufacturing of a 3-axis CNC machine for prototyping; conducted structural sizing and assembly supervision.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	TECHNICAL SKILLS
+%-------------------------------------------------------------------------------
+\cvsection{Technical Skills}
+\begin{cvskills}
+  \cvskill{Mechanics \& Materials}{Continuum mechanics, fracture mechanics, fatigue (Dang Van, Goodman), thermo-elasticity, cohesive zone models, residual stress analysis, multi-scale modelling.}
+  \cvskill{Finite Element Methods}{Abaqus (static, dynamic, thermal), SolidWorks Simulation, ANSYS Workbench (basics), Cast3M (basics), custom FEM solver (Python/C++).}
+  \cvskill{Discrete \& Stochastic}{Discrete Element Method (DEM/LIGGGHTS), Markov chain modelling, Monte Carlo, DoE, surrogate modelling.}
+  \cvskill{AI \& Machine Learning}{Physics-Informed Neural Networks (PINNs, PyTorch), inverse parameter identification, data-driven microstructures.}
+  \cvskill{Scientific Programming}{Python (NumPy, SciPy, PyTorch, Matplotlib, OpenCV, Pandas), C/C++, MATLAB, Fortran (basics), Git.}
+  \cvskill{CAD \& Design}{SolidWorks, CATIA V5, 3DExperience platform.}
+  \cvskill{Instrumentation}{Sensors (accelerometers, thermocouples, IMU, encoders), data acquisition, vibration analysis, GR\&R, Cp/Cpk.}
+  \cvskill{Languages}{French (Native), English (B2 - Professional technical proficiency, TOEIC), German (Beginner).}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+%	CERTIFICATIONS & OPEN-SOURCE PROJECTS
+%-------------------------------------------------------------------------------
+\cvsection{Certifications \& Open-Source Projects}
+\begin{cventries}
+  \cventry
+    {Professional Certifications}
+    {MathWorks, Google, IBM}
+    {}
+    {2024 -- 2025}
+    {
+      \begin{cvitems}
+        \item {\textbf{MathWorks:} MATLAB Certified, MATLAB Onramp, Simulink Onramp, Computer Vision Onramp, Power System Onramp.}
+        \item {\textbf{Google/Coursera:} Advanced Data Analytics Professional Certificate (Python, statistics, machine learning).}
+        \item {\textbf{IBM/Coursera:} Data Analyst Professional Certificate (Data analysis, visualization, SQL).}
+      \end{cvitems}
+    }
+  \cventry
+    {Deployed Engineering Web Applications}
+    {Hugging Face Spaces}
+    {}
+    {2025 -- 2026}
+    {
+      \begin{cvitems}
+        \item {\textbf{FEM Fatigue Solver:} Nonlinear 3D FEM solver (Dang Van criterion) with Python/C++ backend (\texttt{huggingface.co/spaces/ktongue/simulations\_apps}).}
+        \item {\textbf{PINN Material ID:} Inverse identification of constitutive laws from compression tests (\texttt{huggingface.co/spaces/ktongue/material\_identification}).}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	REFERENCES
+%-------------------------------------------------------------------------------
+\cvsection{References}
+\begin{cvitems}
+  \item {\textbf{Guillaume DUMAZER} -- \textit{MINES Saint-Étienne} \textbar{} \href{mailto:guillaume.dumazer@emse.fr}{guillaume.dumazer@emse.fr}}
+  \item {\textbf{Eric SERRIS} -- \textit{MINES Saint-Étienne} \textbar{} \href{mailto:serris@emse.fr}{serris@emse.fr}}
+  \item {\textbf{Cendrine GATUMEL} -- \textit{IMT Mines Albi} \textbar{} \href{mailto:cendrine.gatumel@mines-albi.fr}{cendrine.gatumel@mines-albi.fr}}
+  \item {\textbf{Eric FEULVARCH} -- \textit{Centrale Lyon - ENISE} \textbar{} \href{mailto:eric.feulvarch@enise.fr}{eric.feulvarch@enise.fr}}
+\end{cvitems}
+
+%-------------------------------------------------------------------------------
+%	ADDITIONAL INFORMATION
+%-------------------------------------------------------------------------------
+\vspace{2mm}
+\cvsection{Additional Information}
+\begin{cvitems}
+  \item {\textbf{Availability:} September/October 2026 - full geographic mobility (France and internationally).}
+  \item {\textbf{Research Interests:} Computational mechanics, granular media, fracture and fatigue, inverse problems, scientific machine learning, NDE.}
+\end{cvitems}
+
+\end{document}

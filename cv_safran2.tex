@@ -1,0 +1,79 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Élève Ingénieur Génie Mécanique \& Master Mécanique Numérique}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+\cvsection{Formation}
+\begin{cventries}
+  \cventry
+    {Double Diplôme – Ingénieur Génie Mécanique \& Master 2 Mécanique Numérique}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2023 -- 2026 (attendu)}
+    {
+      \begin{cvitems}
+        \item Formation approfondie en Méthode des Éléments Finis (FEM) et Mécanique des Milieux Continus[cite: 1, 2].
+        \item Cours spécialisés : Science des matériaux, Transformations de phase, Méthodes numériques[cite: 1].
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Expérience en Recherche}
+\begin{cventries}
+  \cventry
+    {Stage Master – Couplage Déterministe-Stochastique pour la Ségrégation Granulaire}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mars 2026 -- Sept. 2026}
+    {
+      \begin{cvitems}
+        \item Modélisation de microstructures et évolution temporelle via couplage DEM et chaînes de Markov[cite: 1, 2].
+        \item Développement de pipelines numériques en Python (NumPy, SciPy, PyTorch)[cite: 1, 4].
+        \item Analyse de sensibilité Monte Carlo et Plans d'Expériences (DoE)[cite: 1, 3].
+      \end{cvitems}
+    }
+  \cventry
+    {Projet de Recherche – Solveur FEM pour la Prédiction de Rupture en Fatigue}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mars 2026}
+    {
+      \begin{cvitems}
+        \item Développement d'un solveur FEM non-linéaire en Python/C++[cite: 1, 2].
+        \item Validation de modèles numériques par rapport à des benchmarks analytiques[cite: 3].
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Compétences Techniques}
+\begin{cvskills}
+  \cvskill{Simulation \& Matériaux}{Solidification, formation de microstructures, homogénéisation, fatigue[cite: 1, 4].}
+  \cvskill{Numérique}{FEM, DEM, couplage multi-physique, analyse d'incertitudes[cite: 4].}
+  \cvskill{Informatique}{Python (Expert : NumPy, PyTorch), C/C++, Matlab, Git[cite: 4, 10].}
+  \cvskill{IA appliquée}{Physics-Informed Neural Networks (PINN), modèles de substitution (surrogates)[cite: 1, 5].}
+  \cvskill{Langues}{Français (natif), Anglais (B2 certifié)[cite: 1, 5].}
+\end{cvskills}
+
+\cvsection{Informations Complémentaires}
+\begin{cvitems}
+  \item Disponibilité : 1er Octobre 2026 – Mobilité totale (Colombes / IDF)[cite: 1].
+  \item Qualités : Rigueur, esprit d'analyse, travail en équipe, curiosité scientifique[cite: 1, 10].
+\end{cvitems}
+
+\end{document}

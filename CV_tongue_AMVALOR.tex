@@ -1,0 +1,137 @@
+%!TEX program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1cm, right=1.4cm, bottom=1.4cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Doctorant -- Fatigue, Endommagement \& Mod\'elisation Multi-\'Echelle des Structures}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+\homepage{tiffank1802.github.io}
+
+\begin{document}
+
+\makecvheader
+
+\cvsection{Profil}
+\begin{cvparagraph}
+Ing\'enieur en double dipl\^ome (G\'enie M\'ecanique) et \'etudiant en Master 2 M\'ecanique des Solides Num\'erique, avec une exp\'erience concr\`ete de mod\'elisation de l'endommagement en fatigue, de couplage multi-\'echelle et d'\'el\'ements finis. Solide formation en m\'ecanique de la rupture, fatigue multiaxiale, contraintes r\'esiduelles et tribologie, associ\'ee \`a une pratique r\'eguli\`ere de Python, MATLAB et Abaqus pour l'impl\'ementation et la validation de mod\`eles physiques.
+\end{cvparagraph}
+
+\cvsection{Formation}
+\begin{cventries}
+
+  \cventry
+  {Double Dipl\^ome : Ing\'enieur G\'enie M\'ecanique \& Master 2 M\'ecanique des Solides Num\'erique}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {2023 -- 2026}
+  {
+    \begin{cvitems}
+      \item {M\'ethode des \'El\'ements Finis (formulation variationnelle, discr\'etisation), M\'ecanique de la Rupture, M\'ecanique Non Lin\'eaire, Analyse des Contraintes R\'esiduelles, Tribologie et Contacts M\'ecaniques.}
+      \item {Quantification des Incertitudes, Plan d'Exp\'eriences, mod\`eles de r\'eduction (POD).}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Cycle Ing\'enieur, G\'enie M\'ecanique}
+  {ENSPY -- Universit\'e de Yaound\'e I}
+  {Yaound\'e, Cameroun}
+  {2020 -- 2023}
+  {
+    \begin{cvitems}
+      \item {M\'ecanique des milieux continus, \'elasticit\'e, r\'esistance des mat\'eriaux, analyse num\'erique, science des mat\'eriaux.}
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+\cvsection{Projets de Recherche Pertinents}
+\begin{cventries}
+
+  \cventry
+  {Pr\'ediction de D\'efaillance en Fatigue -- Crit\`ere Multiaxial de Dang Van}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {2025 -- 2026}
+  {
+    \begin{cvitems}
+      \item {D\'eveloppement et validation crois\'ee de deux impl\'ementations Python ind\'ependantes d'un crit\`ere de fatigue multiaxiale, sur cas de r\'ef\'erence analytiques et comparaison au logiciel chronocad -- exp\'erience directe de mod\'elisation de la d\'egradation des performances m\'ecaniques sous chargement cyclique.}
+      \item {La formulation g\'eom\'etrique atteint une pr\'ecision \'equivalente environ 160 fois plus rapidement, illustrant un arbitrage rigueur/co\^ut de calcul directement transposable \`a des outils num\'eriques pr\'edictifs pour la conception.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Stage de Master -- Couplage D\'eterministe--Stochastique Multi-\'Echelle (DEM + Cha\^ines de Markov)}
+  {IMT Mines Albi \& IMT Mines Saint-\'Etienne}
+  {Albi / Saint-\'Etienne, France}
+  {2026}
+  {
+    \begin{cvitems}
+      \item {Couplage de simulations DEM (\'echelle des particules) avec un mod\`ele de cha\^ines de Markov inhomog\`enes pour relier la dynamique microscopique aux distributions macroscopiques -- d\'emarche de mod\'elisation multi-\'echelle transposable \`a la redistribution des efforts entre fibres, matrice, plis et structure.}
+      \item {Plan d'Exp\'eriences et analyse de sensibilit\'e par Monte Carlo pour la quantification d'incertitude ; pipeline Python orient\'e objet (NumPy, SciPy, PyTorch).}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Calcul de Structure : Reconception de l'Axe de Roue Motrice d'un Tracteur Enfant}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {2025 -- 2026}
+  {
+    \begin{cvitems}
+      \item {Identification des m\'ecanismes de rupture par concentration de contraintes sous chargement combin\'e, aggrav\'es par des contraintes r\'esiduelles de matri\c{c}age.}
+      \item {Mod\'elisation EF sous SolidWorks Simulation (conditions aux limites, maillage, analyse statique) ; solution valid\'ee num\'eriquement : contrainte r\'eduite de 450 \`a 250 MPa, coefficient de s\'ecurit\'e port\'e de 0,67 \`a 2,4.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {Tribologie et Contacts M\'ecaniques -- Mod\'elisation \'Elastique, Adh\'esive et \'Elasto-Plastique}
+  {Centrale Lyon -- ENISE}
+  {Saint-\'Etienne, France}
+  {Jan. -- F\'ev. 2026}
+  {
+    \begin{cvitems}
+      \item {\'Etude param\'etrique du contact hertzien, \'evaluation des crit\`eres de limite \'elastique (Tresca, Von Mises, Tabor) et mod\'elisation multi-r\'egime (\'elastique, \'elasto-plastique, plastique) pour six mat\'eriaux.}
+      \item {D\'eveloppement des mod\`eles th\'eoriques et post-traitement sous Python (NumPy, SciPy, Matplotlib) ; r\'edaction de quatre rapports techniques structur\'es.}
+    \end{cvitems}
+  }
+
+  \cventry
+  {R\'eseau de Neurones Physiquement Inform\'e (PINN) pour l'Identification de Lois de Comportement}
+  {Centrale Lyon -- ENISE (collaboration avec le laboratoire LTDS)}
+  {Saint-\'Etienne, France}
+  {2025}
+  {
+    \begin{cvitems}
+      \item {Identification inverse de param\`etres de loi de comportement \`a partir de donn\'ees d'essais de compression ; validation par simulation \'el\'ements finis ind\'ependante -- exp\'erience de confrontation d'un mod\`ele num\'erique \`a des donn\'ees exp\'erimentales, similaire \`a la validation demand\'ee dans ce projet de th\`ese.}
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+\cvsection{Comp\'etences Techniques}
+\begin{cvskills}
+  \cvskill{M\'ecanique des Structures}{Fatigue multiaxiale (Dang Van), m\'ecanique de la rupture, concentration de contraintes, contraintes r\'esiduelles, mod\'elisation \'elasto-plastique.}
+  \cvskill{\'El\'ements Finis}{Formulation variationnelle, discr\'etisation, Abaqus, SolidWorks Simulation, code EF personnalis\'e (Python/C++).}
+  \cvskill{Mod\'elisation Multi-\'Echelle}{Couplage d\'eterministe-stochastique (DEM + cha\^ines de Markov), liaison \'echelle microscopique--macroscopique, identification de lois de comportement.}
+  \cvskill{Validation \& Incertitude}{Plan d'Exp\'eriences, quantification d'incertitude par Monte Carlo, benchmarking sur cas analytiques et logiciels de r\'ef\'erence.}
+  \cvskill{Programmation}{Python (NumPy, SciPy, PyTorch), MATLAB, C/C++, Git.}
+  \cvskill{Langues}{Fran\c{c}ais (langue maternelle), Anglais (B2, lecture et r\'edaction de publications scientifiques).}
+\end{cvskills}
+
+\cvsection{Informations Compl\'ementaires}
+\begin{cvitems}
+  \item {Disponibilit\'e : \`a partir d'octobre 2026, mobilit\'e compl\`ete vers Paris (PIMM -- Arts et M\'etiers).}
+  \item {Int\'er\^et fort pour les mat\'eriaux composites et le stockage hydrog\`ene ; motivation \`a construire cette expertise sp\'ecifique durant la th\`ese, en s'appuyant sur des bases solides en fatigue, m\'ecanique de la rupture et mod\'elisation multi-\'echelle.}
+  \item {Qualit\'es transverses : rigueur scientifique, autonomie, curiosit\'e, capacit\'e d'analyse, travail en \'equipe acad\'emique et industrielle.}
+\end{cvitems}
+
+\end{document}

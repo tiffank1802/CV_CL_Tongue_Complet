@@ -1,0 +1,101 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Degree – Mechanical Engineering \& Master in Numerical Solid Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient
+  % {PhD Selection Committee}
+  {CEMEF -- Mines Paris PSL / CNRS UMR 7635\\
+   1 rue Claude Daunesse\\
+   06904 Sophia Antipolis, France}
+
+\letterdate{\today}
+
+\lettertitle{
+% Application for the PhD Position --- 
+Scientific Machine Learning using Point Clouds Applied to the Mechanical Characterisation of Aluminium Alloys at High Temperature}
+
+\letteropening{Dear Prof. Ryckelynck, Dear Prof. Bouchard,}
+
+\letterclosing{I look forward to the opportunity to discuss my application further and remain at your disposal for an interview at your earliest convenience. Yours sincerely,}
+
+% \letterenclosure[Attached]{Curriculum Vitæ}
+
+\begin{document}
+
+\makecvheader[C]
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Motivation}
+The intersection of computational mechanics, materials science, and scientific machine
+learning represents for me the most compelling frontier in engineering research today.
+Your PhD project at CEMEF, developed in close collaboration with Constellium's C-TEC
+R\&D centre, addresses precisely the challenges I am most excited by: building
+physically consistent, interpretable reduced models capable of exploiting multimodal
+data --- finite element simulations, experimental observables, and industrial databases
+--- to construct thermomechanical digital twins of real forming processes. I am very
+pleased to apply for this position.
+
+\lettersection{Why my profile is a strong fit}
+I am currently completing a double degree in Mechanical Engineering and an MSc in
+Numerical Solid Mechanics (Centrale Lyon -- ENISE / ENSPY). The project most directly
+relevant to your PhD is my work on Physics-Informed Neural Networks (PINNs) in
+PyTorch, conducted in collaboration with the LTDS laboratory. I built a PINN coupling
+deep learning with physical constraints from elasticity and plasticity criteria to perform
+inverse identification of constitutive law parameters from compression test data ---
+then validated the identified law against FEM simulations. This is essentially the
+same scientific problem you are tackling: exploiting the thermomechanical field
+information provided by FE simulations of hot compression tests to accelerate and
+enrich the identification of viscoplastic and damage laws, while remaining physically
+grounded. The ``gray box'' philosophy you describe, combining reference FE simulations
+with data-driven reduced models, is the approach I have already implemented and
+believe in deeply.
+
+On the finite element side, I developed a full 3D nonlinear FEM solver in Python/C++
+covering static, modal, and transient dynamic analyses, and applied it to the
+validation of the Dang Van multiaxial fatigue criterion. This background in
+computational mechanics gives me the necessary foundation to work fluently with
+LS-DYNA outputs and to contribute meaningfully to the model reduction and
+autoencoder strategies planned in the thesis.
+
+My ongoing research internship --- a collaboration between IMT Mines Saint-Étienne
+and IMT Mines Albi --- on deterministic--stochastic coupling for granular segregation
+(DEM + Markov chains) has further strengthened my end-to-end Python pipeline skills:
+large dataset handling, Design of Experiments, Monte Carlo uncertainty quantification,
+and surrogate modelling. These skills transfer directly to the pre-training strategy
+on large simulated databases that you describe.
+
+\lettersection{What draws me to CEMEF and Constellium}
+Prof. Ryckelynck's work on hyper-reduction and data-driven mechanics, and
+Prof. Bouchard's expertise in damage modelling and metal forming, represent a
+supervision environment ideally suited to the scientific objectives of this thesis.
+The close interaction with Constellium's C-TEC centre, with dedicated missions
+aligned on real industrial data, is equally important to me: I am looking for a PhD
+that produces both rigorous science and transferable industrial impact. The
+prospect of turning a laboratory compression test into a reverse design tool capable
+of digitally prototyping rolling conditions is a genuinely ambitious and original goal
+that I would be proud to contribute to.
+
+I am fully available from October 2026, geographically mobile, and deeply motivated
+to join the CSM team at CEMEF.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

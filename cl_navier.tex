@@ -1,0 +1,48 @@
+%-------------------------------------------------------------------------------
+% Kevin Tongue - Cover Letter - Navier Lab / IMSIA PhD (Brittle Fracture, GPU, Interface Design)
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.2cm, right=1.4cm, bottom=1.2cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-skyblue}
+
+\name{Kevin}{Tongue}
+\position{Mechanical Engineering \& Numerical Mechanics -- PhD Applicant}
+\address{65 Rue Jean Parot, 42000 Saint-\'Etienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+
+\correspondence{
+  Prof. Véronique Lazarus \& Dr. Mathias Lebihain \\
+  Navier Laboratory (ENPC, IP Paris, Univ Eiffel, CNRS) \\
+  \& IMSIA (ENSTA, IP Paris, EDF, CNRS) \\
+  Champs-sur-Marne / Palaiseau, France
+}
+
+\letterdate{\today}
+
+\opening{Dear Prof. Lazarus and Dr. Lebihain,}
+
+\closing{Sincerely,}
+
+\makelettertitle
+
+I am writing to apply for the PhD position \textit{``Bridging perturbation models and variational approaches in brittle fracture on GPU: application to interface design''} at Navier Laboratory and IMSIA. As a double-degree student in Mechanical Engineering and Numerical Solid Mechanics at Centrale Lyon -- ENISE, with hands-on experience developing finite-element solvers, physics-constrained machine-learning models, and coupled multi-scale numerical pipelines, I am strongly motivated by the prospect of reformulating Rice's perturbation framework within a variational, GPU-accelerated setting to study fingering instabilities and interface toughening.
+
+My current master's internship at IMT Mines Albi and IMT Mines Saint-\'Etienne, coupling Discrete Element Method simulations with an inhomogeneous Markov chain model, has given me direct experience in multi-scale modelling of front-like phenomena and in designing numerical experiments to characterize how heterogeneity governs macroscopic behaviour -- a problem structurally close to how crack fronts roughen across scales in heterogeneous interfaces. In parallel, I built a non-linear finite-element solver from scratch in Python/C++ for fatigue prediction, which required me to implement energy-based formulations and iterative solution strategies; this experience gives me a concrete entry point into adapting matrix-free conjugate-gradient solvers for the proposed variational fracture framework. I also developed Physics-Informed Neural Networks coupling deep learning with elasticity and heat-equation constraints, working extensively with automatic differentiation in PyTorch, which directly relates to the adjoint-based topology optimization of stress and fracture-energy patterns described in the project.
+
+I am particularly drawn to the originality of reformulating Rice's 1D crack-front perturbation approach inside a variational brittle-fracture framework, since it elegantly resolves the computational bottleneck of resolving full 3D crack-front geometries while remaining open to deliberate microstructural design -- a topic that resonates with my interest in scientific machine learning for simulation-driven engineering. I am comfortable working across the solid mechanics, applied mathematics and scientific-computing boundary that this project requires, and I am eager to develop further expertise in spectral GPU methods and optimization algorithms for variational mechanics problems under your supervision.
+
+I would welcome the opportunity to discuss how my background in numerical solid mechanics and physics-informed machine learning could contribute to this project, and I am available to start from late 2026, with full mobility to Champs-sur-Marne or Palaiseau.
+
+\makeletterclosing
+
+\end{document}

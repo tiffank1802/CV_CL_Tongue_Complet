@@ -1,0 +1,64 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=.4cm, top=1.8cm, right=.4cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-emerald}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%   PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Kevin}{Tongue}
+\position{5th Year Student -- Mechanical Engineering \& Numerical Simulation}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+%-------------------------------------------------------------------------------
+%   LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {Comité de sélection doctorale\\Centre des Matériaux -- Équipe SIMS}
+  {Mines Paris -- PSL\\École Doctorale ISMME\\Corbeil-Essonnes, France}
+\date{\today}
+% \opening{Madame, Monsieur,}
+% \closing{Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées,}
+% \enclosure[Pièces jointes]{Curriculum Vitae, Relevés de notes}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Objet~: Candidature : Simulation numérique probabiliste et intelligence artificielle pour la prédiction des points bas en résilience des aciers forgés}
+
+Ce sujet de thèse répond à un enjeu industriel majeur pour l'industrie nucléaire~: comprendre et prédire la forte variabilité des résultats d'essais Charpy observée sur les pièces forgées de grandes dimensions produites par Framatome, en couplant \textbf{simulation par éléments finis non-linéaires}, \textbf{modélisation probabiliste} et \textbf{intelligence artificielle générative}. L'approche envisagée, combinant génération de microstructures 3D par IA générative (GAN, réseaux de diffusion, champs gaussiens) et accélération neuronale des calculs de rupture, s'inscrit exactement dans la direction scientifique que je souhaite approfondir en thèse.
+
+Actuellement en 5\textsuperscript{e} année à Centrale Lyon -- ENISE, en Master~2 de \textbf{Mécanique Numérique des Solides}, je pense que la combinaison de mes compétences en \textbf{simulation numérique}, en \textbf{couplage déterministe--stochastique} et en \textbf{programmation scientifique Python/C++} correspond fortement au profil recherché pour ce poste.
+
+\lettersection{Compétences clés}
+
+\textbf{(1) Couplage déterministe--stochastique et modélisation probabiliste.} Je réalise actuellement mon stage de Master à l'IMT Mines Albi \& Saint-Étienne (encadré par Guillaume Dumazer, Éric Serris, Cendrine Gatumel et Éric Feulvarch) sur la \textbf{modélisation de la ségrégation granulaire par chaînes de Markov inhomogènes}. La démarche scientifique est directement analogue à celle de cette thèse~: des \textbf{simulations déterministes} (DEM) génèrent des données physiques qui alimentent un \textbf{modèle stochastique} (chaînes de Markov dépendantes du temps) afin de prédire un comportement macroscopique sous incertitude. Je réalise également des analyses de sensibilité Monte Carlo sur les probabilités de transition. Cette expérience directe du couplage entre modèles physiques et cadres probabilistes est immédiatement transposable à la caractérisation statistique de la variabilité en résilience des aciers de forge méso-ségrégés.
+
+\textbf{(2) Développement de solveurs numériques et simulation mécanique.} Je possède de solides compétences en \textbf{éléments finis non-linéaires}, ayant développé de façon autonome un solveur EF 3D complet (statique, modal, dynamique transitoire) et l'ayant appliqué à la validation du critère de fatigue multiaxiale de Dang Van, déployé sur \texttt{huggingface.co/spaces/ktongue/simulations\_apps}. J'ai également développé des \textbf{Physics-Informed Neural Networks (PINNs)} pour l'identification inverse de lois de comportement (\texttt{huggingface.co/spaces/ktongue/material\_identification}), démontrant ma capacité à intégrer des méthodes d'apprentissage automatique avec des contraintes physiques -- directement pertinent pour la génération de champs de mésoségrégation 3D à partir d'observations 2D et pour la correction neuronale des modèles éléments finis simplifiés.
+
+\textbf{(3) Programmation et analyse quantitative.} Je maîtrise \textbf{Python} (NumPy, SciPy, PyTorch, Matplotlib), \textbf{C/C++}, MATLAB et Fortran, avec une expérience avérée de développement, validation et déploiement de codes numériques. Ces compétences sont essentielles pour la mise en \oe uvre des simulateurs statistiques de microstructure, des modèles de rupture Weibull-Beremin, de la réduction de modèle par IA, et des études de propagation d'incertitude par Monte Carlo au c\oe ur de ce projet.
+
+\lettersection{Motivation}
+
+La perspective de développer des outils numériques permettant de mieux comprendre l'origine des points bas en résilience des aciers de forge est à la fois scientifiquement stimulante et directement utile à la certification de pièces critiques pour l'industrie nucléaire. Je suis particulièrement motivé par le cadre CIFRE de cette thèse, qui allie l'excellence scientifique du Centre des Matériaux et de l'équipe SIMS à une application industrielle concrète en partenariat avec Framatome. Mon niveau d'anglais certifié B2 me permettra en outre de communiquer efficacement dans ce contexte de recherche à visée industrielle.
+
+Je vous remercie de l'attention portée à ma candidature et reste à votre disposition pour un entretien.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

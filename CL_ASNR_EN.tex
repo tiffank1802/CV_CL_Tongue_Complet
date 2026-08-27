@@ -1,0 +1,58 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Degree in Mechanical Engineering \& Master in Numerical Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Selection Committee\\ASNR – Laboratory of Statistics and Advanced Methods (LSMA)}{Cadarache, France}
+\date{\today}
+\opening{Dear Members of the Committee,}
+\closing{Yours sincerely,}
+\enclosure[Attached]{CV, academic transcripts}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application – Ductile‑Brittle Transition Modeling of Ferritic Steels}
+
+I am applying for the PhD position “Modélisation de la transition ductile‑fragile des aciers ferritiques. Application au vieillissement des cuves de réacteurs nucléaires” (Ref Th RES 26-15) at ASNR, Cadarache. I am a double‑degree student in Mechanical Engineering (Engineering degree) and Numerical Solid Mechanics (Master 2) at Centrale Lyon ENISE, graduating in September 2026. My training in solid mechanics, fracture mechanics, stochastic modeling, and scientific computing is directly aligned with the probabilistic cohesive zone approach you aim to develop.
+
+\lettersection{Why this thesis?}
+
+The aging of nuclear reactor pressure vessels is a critical safety issue. Understanding and predicting the ductile‑brittle transition – including scatter in fracture toughness, temperature dependence, and specimen size effects – requires a probabilistic framework that introduces defects into cohesive zone models. The opportunity to implement such a model in XPER/LMGC90, to validate against FRACTESUS experimental data, and to contribute to nuclear safety strongly motivates me.
+
+\lettersection{How my profile fits}
+
+\begin{itemize}
+    \item \textbf{Stochastic modeling and uncertainty quantification:} My Master internship at IMT Mines Albi focused on coupling deterministic DEM simulations with an inhomogeneous Markov chain. I performed Monte Carlo sensitivity analysis and Design of Experiments (DoE). This experience is directly transferable to the probabilistic defect distribution and the variability of cohesive parameters required for this PhD.
+    \item \textbf{Fracture mechanics and numerical implementation:} I independently developed a nonlinear FEM solver for fatigue failure prediction (Dang Van criterion) in Python/C++, validated against analytical benchmarks. I am familiar with cohesive zone concepts (CZM) and phase‑field methods, and I am motivated to learn the XPER platform and LMGC90 software.
+    \item \textbf{Materials behavior:} My coursework in continuum mechanics, damage, and fracture, combined with my PINN‑based material identification project, gives me a solid understanding of steel behavior (plasticity, cleavage, ductile‑brittle transition).
+    \item \textbf{Programming:} I am proficient in Python (NumPy, SciPy, PyTorch), C/C++, and MATLAB, with experience in Git and code validation.
+\end{itemize}
+
+\lettersection{Soft skills \& availability}
+
+I am rigorous, analytical, and autonomous, with strong writing skills and a collaborative mindset. I am a native French speaker and hold a B2 level in English. I am available to start on 15 October 2026 and fully mobile to Cadarache.
+
+Thank you for considering my application. I would be delighted to discuss how my profile can contribute to the LSMA’s research on nuclear vessel aging.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

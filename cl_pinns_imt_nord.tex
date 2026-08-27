@@ -1,0 +1,66 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%   PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Kevin}{Tongue}
+\position{5th Year Student -- Mechanical Engineering \& Numerical Simulation}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+%-------------------------------------------------------------------------------
+%   LETTER INFORMATION
+%-------------------------------------------------------------------------------
+\recipient
+  {PhD Selection Committee\\CERI Matériaux \& Procédés}
+  {IMT Nord Europe\\764 Boulevard Lahure\\59500 Douai, France}
+\date{\today}
+% \opening{Dear Dr. Shakoor, Dr. Rajaoarisoa, Dr. Vasiukov, Prof. Chaki, and Dr. Bennebach,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae, Academic Transcripts}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Re: Application for PhD Position -- Physics-Informed Neural Network for Digital Twin-Based Residual Life Prognosis of Pressure Equipment under Fatigue}
+
+This PhD project, conducted jointly between IMT Nord Europe (CERI Matériaux \& Procédés and CERI Systèmes Numériques) and CETIM, addresses a research question I find deeply compelling: building a physics-informed neural network capable of exploiting sparse, optimally placed strain measurements to prognose the residual fatigue life of pressure equipment under uncertainty. This combination of physics-constrained deep learning, sensor placement optimisation, and experimental validation lies exactly at the intersection of computational mechanics and scientific machine learning that I wish to pursue during my doctoral studies.
+
+As a 5th-year student at Centrale Lyon -- ENISE, completing a Master~2 in \textbf{Numerical Solid Mechanics}, I believe my combined expertise in physics-informed machine learning, nonlinear finite element mechanics, and uncertainty-aware stochastic modelling makes me a strong fit for this position.
+
+\lettersection{Key Qualifications}
+
+\textbf{(1) Physics-informed neural networks and inverse identification.} In a project conducted with the LTDS laboratory, I developed a \textbf{Physics-Informed Neural Network (PINN)} in PyTorch that couples deep learning with physical constraints derived from elasticity, the heat equation, and plasticity criteria, applied to the inverse identification of constitutive law parameters from compression test data. I validated the identified law against finite element simulations, confirming the physical consistency of the trained model. This is directly the same scientific and technical challenge as embedding fatigue-based physical constraints into a neural network's loss function for residual life prognosis.
+
+\textbf{(2) Nonlinear finite element mechanics and fatigue.} I developed and validated a full 3D nonlinear finite element solver (Python/C++) covering static, modal, and transient dynamic analyses, and applied it to the validation of the \textbf{Dang Van multiaxial fatigue criterion}, including critical plane determination. This hands-on experience with fatigue criteria and nonlinear structural mechanics gives me the necessary foundation to formulate and embed physically consistent fatigue-based loss terms into the neural network architecture proposed in this thesis.
+
+\textbf{(3) Uncertainty modelling and stochastic scenario generation.} My ongoing Master research internship, conducted jointly at IMT Mines Albi and IMT Mines Saint-Étienne, focuses on coupling Discrete Element Method (DEM) simulations with an inhomogeneous Markov chain model, together with Monte Carlo sensitivity analysis for uncertainty quantification. This experience in generating realistic stochastic scenarios under model and material uncertainty is directly transferable to the uncertainty modelling of material properties, loading conditions, and simplified mechanical models required in this project.
+
+\textbf{(4) Scientific programming and experimental validation.} I am proficient in \textbf{Python} (NumPy, SciPy, PyTorch, Matplotlib), \textbf{C/C++}, and MATLAB, with proven experience building, training, and validating data-driven models against experimental and simulated data --- including a deployed web application for FEM-based fatigue analysis (\texttt{huggingface.co/spaces/ktongue/simulations\_apps}). I also carried out laboratory work on residual stress measurement (laser spectroscopy) and micro-hardness mapping on machined specimens, giving me direct experience with the experimental strain/stress measurement techniques relevant to sensor-based validation campaigns.
+
+\lettersection{Motivation}
+
+The prospect of building a sensor-informed digital twin that predicts residual fatigue life while explicitly accounting for physical constraints and uncertainty is both scientifically rich and industrially meaningful. I am particularly motivated by the strong applied dimension of this project, bridging IMT Nord Europe's expertise in numerical mechanics and autonomous resilient systems with CETIM's industrial reference role in mechanical engineering, and by the opportunity to validate the developed methodology on a real pressure equipment. This combination of rigorous physics-informed research and direct industrial transfer corresponds exactly to the doctoral project I wish to pursue.
+
+Thank you for considering my application. I look forward to discussing how my profile can contribute to this project.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

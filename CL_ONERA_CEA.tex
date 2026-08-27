@@ -1,0 +1,50 @@
+% !TEX TS-program = xelatex
+% CL_Tongue_ONERA_CEA_PhaseField_EN.tex (corrigé)
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Application for PhD Position MAS-DMAS-2026-10}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader[C]
+
+\begin{cvletter}
+    {ONERA -- Materials and Structures Department, Lille Centre \\
+     CEA \\
+     Attn: Dr. Jérémy Germain, Dr. Thomas Fourest, and Prof. Djimedo Kondo}
+    {\today}
+
+\makelettertitle
+
+\lettersection{Dear Dr. Germain, Dr. Fourest, and Prof. Kondo,}
+
+I am writing to apply for the PhD position MAS-DMAS-2026-10, "Phase-field models for dynamic fracture in the presence of material nonlinearities," co-funded by ONERA and CEA. I am currently completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE (graduation expected September 2026), and I wish to pursue doctoral research on dynamic fracture and damage-gradient modelling, which lies at the core of my research trajectory.
+
+\lettersection{Why this project}
+
+Extending Phase-Field models to fast dynamics while accounting for material nonlinearities combines the two strands that have shaped my training: rigorous scientific-code development, and the modelling of nonlinear material behaviour. The prospect of grounding parameter identification in optical kinematic-field measurements also connects directly with my experience in machine-learning-based inverse identification.
+
+\lettersection{What I can bring}
+
+Through a research project at Centrale Lyon -- ENISE, I developed, in Python, two independent numerical implementations of the Dang Van multiaxial fatigue criterion to predict part failure under complex loading: an original method based on angular discretisation of critical planes, and a lightweight method reformulating the problem in deviatoric stress space, roughly 160 times faster. This work trained me in cross-validating multiple formulations of a given physical model against reference cases and third-party software, and in comparatively analysing their robustness and numerical efficiency -- a methodology I see reflected in the objectives of this project. In collaboration with the LTDS laboratory, I also implemented a physics-informed neural network (PINN, PyTorch) for the inverse identification of constitutive-law parameters from experimental field data, an approach directly transferable to the exploitation of optical kinematic-field measurements. My master's internship at IMT Mines Albi and IMT Mines Saint-Étienne, coupling discrete element simulations with a Markov chain model, is my first experience within a research institution and has trained me in the methodological rigour expected in an academic setting.
+
+\lettersection{Motivation}
+
+Rigorous and independent, I am particularly drawn to topics at the interface of theoretical formulation and numerical implementation. I am available from October 2026 and fully mobile geographically. I would welcome the opportunity to discuss this project with you further and thank you for considering my application.
+
+\closing{Yours sincerely,}
+
+\makeletterclosing
+
+\end{cvletter}
+\end{document}

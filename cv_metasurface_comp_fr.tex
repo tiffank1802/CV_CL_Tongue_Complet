@@ -1,0 +1,160 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.6cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+% Informations personnelles
+\name{Kevin}{Tongue}
+\position{Double diplôme Ingénieur Génie Mécanique \& Master Mécanique Numérique}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+%-------------------------------------------------------------------------------
+% FORMATION
+%-------------------------------------------------------------------------------
+\cvsection{Formation}
+
+\begin{cventries}
+  \cventry
+    {Double diplôme – Ingénieur Génie Mécanique \& Master 2 Mécanique Numérique des Solides}
+    {Centrale Lyon -- ENISE \& École Nationale Supérieure Polytechnique de Yaoundé}
+    {Saint-Étienne, France / Yaoundé, Cameroun}
+    {2020 -- 2026 (attendue)}
+    {
+      \begin{cvitems}
+        \item Spécialisation en conception mécanique et simulation avancée.
+        \item Cours clés : Éléments finis, Dynamique des structures, Mécanique des milieux continus, Méthodes numériques avancées.
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% EXPÉRIENCE EN SIMULATION NUMÉRIQUE (recherche)
+%-------------------------------------------------------------------------------
+\cvsection{Compétences en simulation numérique}
+
+\begin{cventries}
+  \cventry
+    {Stage de master – Couplage déterministe-stochastique (DEM + chaîne de Markov)}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne}
+    {mars 2026 -- sept. 2026}
+    {
+      \begin{cvitems}
+        \item Développement d’un code de simulation multiphysique en Python (NumPy, SciPy, PyTorch).
+        \item Mise en œuvre de plans d’expériences (DoE) et d’analyses de sensibilité de Monte Carlo.
+        \item Capacité à coupler des modèles déterministes et stochastiques – transférable aux méthodes hybrides (RCWA, FDFD).
+      \end{cvitems}
+    }
+  \cventry
+    {Solveur éléments finis non linéaire – Prédiction de fatigue (critère de Dang Van)}
+    {Projet de recherche – Centrale Lyon ENISE}
+    {Saint-Étienne}
+    {oct. 2025 -- mars 2026}
+    {
+      \begin{cvitems}
+        \item Implémentation en Python/C++ d’un code EF 3D : analyses statiques, modales, dynamiques transitoires.
+        \item Validation sur benchmarks analytiques et comparaison avec Abaqus.
+        \item Déploiement d’une application web : \texttt{huggingface.co/spaces/ktongue/simulations\_apps}
+      \end{cvitems}
+    }
+  \cventry
+    {Réseau de neurones physic‑informé (PINN) pour l’identification de lois matériau}
+    {Projet de recherche – Centrale Lyon ENISE}
+    {Saint-Étienne}
+    {2025}
+    {
+      \begin{cvitems}
+        \item Construction d’un code PyTorch couplant apprentissage profond et équations physiques (élasticité, thermique).
+        \item Application à l’inversion de paramètres matériaux – approche data‑driven.
+        \item Déploiement : \texttt{huggingface.co/spaces/ktongue/material\_identification}
+      \end{cvitems}
+    }
+  \cventry
+    {Modèle de partitionnement de microstructures (segmentation d’images)}
+    {École des Mines de Saint-Étienne}
+    {Saint-Étienne}
+    {fév. -- juin 2025}
+    {
+      \begin{cvitems}
+        \item Traitement d’images microstructurales (Python, OpenCV, SciPy) – extraction de caractéristiques géométriques.
+        \item Compétence directement utile pour la génération de métasurfaces désordonnées.
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% COMPÉTENCES EN CONCEPTION MÉCANIQUE (ingénieur)
+%-------------------------------------------------------------------------------
+\cvsection{Compétences en conception mécanique}
+
+\begin{cventries}
+  \cventry
+    {Conception et fabrication d’une machine CNC 3 axes}
+    {Fablab ENSPY}
+    {Yaoundé, Cameroun}
+    {sept. -- déc. 2023}
+    {
+      \begin{cvitems}
+        \item Conception complète sous SolidWorks (assemblages, tôlerie, préparation usinage).
+        \item Dimensionnement structurel et choix des composants (guidage, transmission).
+      \end{cvitems}
+    }
+  \cventry
+    {Conception d’un diable élévateur agroalimentaire}
+    {Centrale Lyon ENISE}
+    {Saint-Étienne}
+    {2025}
+    {
+      \begin{cvitems}
+        \item Étude de pré-dimensionnement, calculs RDM, modélisation 3D, simulation statique sous SolidWorks Simulation.
+      \end{cvitems}
+    }
+  \cventry
+    {Conception d’un chariot d’assistance au jardinage}
+    {Centrale Lyon ENISE}
+    {Saint-Étienne}
+    {sept. -- déc. 2024}
+    {
+      \begin{cvitems}
+        \item Conception mécanique (SolidWorks, CATIA), analyse fonctionnelle, dossier de définition.
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% COMPÉTENCES TECHNIQUES & OUTILS
+%-------------------------------------------------------------------------------
+\cvsection{Outils \& langages}
+
+\begin{cvskills}
+  \cvskill{CAO \& conception}{SolidWorks (assemblages, tôlerie, usinage), CATIA (moulage, surfaçage, PLM).}
+  \cvskill{Simulation numérique}{Abaqus, SolidWorks Simulation, ANSYS Workbench (bases).}
+  \cvskill{Programmation scientifique}{Python (NumPy, SciPy, PyTorch, Matplotlib), C/C++, MATLAB, Git.}
+  \cvskill{Méthodes électromagnétiques}{RCWA, FDFD, méthode des éléments finis (concepts – forte motivation à apprendre).}
+  \cvskill{Langues}{Français (courant – 85/100), Anglais (technique, B2), Allemand (débutant).}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+% CERTIFICATIONS & ENGAGEMENTS
+%-------------------------------------------------------------------------------
+\cvsection{Certifications \& activités}
+
+\begin{cvitems}
+  \item Certifications : MATLAB (plusieurs modules), Google Advanced Data Analytics, IBM Data Analyst.
+  \item Engagement : Membre actif d’un club robotique (conception, capteurs, travail en équipe).
+  \item Qualités : Rigueur scientifique, esprit d’analyse, autonomie, forte capacité d’apprentissage.
+\end{cvitems}
+
+\end{document}

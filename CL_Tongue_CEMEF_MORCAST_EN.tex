@@ -1,0 +1,34 @@
+% !TEX TS-program = xelatex
+% CL_Tongue_CEMEF_MORCAST_EN.tex
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\name{Kevin}{Tongue}
+\position{Application for PhD Position -- MORCAST, CEMEF / Mines Paris-PSL / Transvalor}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+\begin{document}
+\makecvheader[C]
+\begin{cvletter}
+    {CEMEF -- Mines Paris-PSL \\
+     Attn: Dr. Yancheng Zhang, Dr. David Ryckelynck, Prof. Michel Bellet}
+    {\today}
+\makelettertitle
+\lettersection{Dear Dr. Zhang, Dr. Ryckelynck, and Prof. Bellet,}
+I am writing to apply for the CIFRE PhD position "Model Order Reduction for Real-Time Digital Twins of Continuous Casting (MORCAST)," proposed by CEMEF in partnership with Transvalor. I am currently completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE (graduation expected September 2026), and I am seeking to pursue doctoral research at the interface of nonlinear finite element modelling and model order reduction, which is precisely the focus of this project.
+\lettersection{Why this project}
+Reconciling the physical fidelity of nonlinear thermomechanical simulation with the real-time constraints of process control and optimisation is, to me, one of the most stimulating challenges in computational mechanics. My Master 2 coursework at Centrale Lyon -- ENISE has given me a solid foundation precisely in this area, including a dedicated module on Proper Orthogonal Decomposition and model reduction techniques, together with coursework on the finite element method for elliptic problems, time integration schemes, and Lagrangian and splitting methods for the Navier-Stokes equations. The prospect of extending these ideas, together with the Inherent Strain Rate method, to the nonlinear mechanical resolution of Thercast\textsuperscript{\textregistered} for steel continuous casting, within a close academic-industrial collaboration, corresponds exactly to the kind of research I wish to carry out.
+\lettersection{What I can bring}
+Through a personal research project at Centrale Lyon -- ENISE, I developed, in Python, two independent numerical implementations of the Dang Van multiaxial fatigue criterion to predict part failure under complex loading conditions: an original method based on angular discretisation of critical planes, and a lightweight method reformulating the problem in deviatoric stress space, roughly 160 times faster than the first. This work trained me to rigorously validate a physical model against reference cases and third-party software, and to compare the robustness and computational efficiency of competing formulations of the same underlying mechanism, a methodology directly relevant to comparing full-order and reduced-order approaches for the same nonlinear mechanical problem. My training also includes a strong background in nonlinear material behaviour, notably through a tribology module covering elastic and elasto-plastic contact criteria (Tresca, Von Mises, Tabor) and adhesive contact modelling, which resonates with the treatment of roller contact non-linearity central to this project. In collaboration with the LTDS laboratory, I additionally implemented a physics-informed neural network (PyTorch, automatic differentiation) for the inverse identification of constitutive-law parameters, which has given me practical experience combining physically-based modelling with data-driven methods. Finally, my master's internship at IMT Mines Albi and IMT Mines Saint-Étienne, coupling discrete element simulations with a Markov chain model, gave me my first experience of research within an academic institution and trained me in the rigour required to carry a long-term project to completion, while my proficiency in Python, C/C++, MATLAB, and Fortran gives me the programming versatility needed to contribute directly to the development of Thercast\textsuperscript{\textregistered}.
+\lettersection{Motivation}
+I am particularly drawn to research that combines rigorous scientific-code development with concrete industrial impact, and the dual CEMEF-Transvalor environment of this project, with the prospect of seeing my work integrated into software used by industrial R\&D centres worldwide, is a strong motivation for me. I am available from October 2026 and fully mobile geographically. I would welcome the opportunity to discuss this project with you further and thank you for considering my application.
+\closing{Yours sincerely,}
+\makeletterclosing
+\end{cvletter}
+\end{document}

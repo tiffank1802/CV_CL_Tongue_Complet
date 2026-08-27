@@ -1,0 +1,53 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Computational Physicist -- CFD, DEM \& GPU-based Multiphysics Solvers}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Siemens Digital Industries Software\\M-Star Team}{United States}
+\date{\today}
+% \opening{Dear Hiring Team,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Application for CFD Solver Developer, Computational Physics (Job ID 499008)}
+
+I am writing to apply for the Computational Physicist position on the M-Star team. I am completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE, after an engineering cycle at ENSPY (Yaound\'e) focused on continuum and fluid mechanics. M-Star's mechanistic, first-principles approach to modelling turbulent mixing, particle transport and multiphase flows is exactly the kind of transport-physics problem my training has prepared me to work on, and building GPU-native solver architecture for these problems is the direction I want to grow into.
+
+\lettersection{Why this role}
+
+My coursework covers Lagrangian and splitting methods for the Navier--Stokes equations, time integration schemes, advection-diffusion and heat transfer, together with model order reduction and uncertainty quantification. I am particularly drawn to the DEM and multiphase aspects of this role: during my current master's research internship at IMT Mines Albi and IMT Mines Saint-\'Etienne, I worked directly with Discrete Element Method simulations of particle systems, extracting particle-scale transition data to feed an inhomogeneous Markov chain model of granular segregation. I designed and implemented, from scratch, an object-oriented Python library to structure this deterministic--stochastic coupling, which gave me a concrete understanding of how particle-mechanics data has to be organised and processed to feed a larger physical model, a problem I expect to be central to M-Star's particle transport and multiphase capabilities.
+
+In a separate project, I built a Physics-Informed Neural Network embedding the heat equation and elasticity constraints directly in the loss function via the PDE residual, and in another I assembled a FEM model of a compliant structure, integrated it in time with the Newmark scheme, and coupled it with a Kalman filter for real-time field prediction. Across these projects I have consistently implemented numerical models from first principles in Python/C++ and validated them against analytical benchmarks or reference software, rather than relying on black-box tools.
+
+I do not yet have hands-on experience with CUDA, multi-GPU MPI programming or Lattice Boltzmann Methods, but I have the numerical-methods and particle-mechanics background to pick these up quickly, and I am motivated to build that expertise on a solver that is used in real industrial and life-sciences applications.
+
+\lettersection{Availability}
+
+I am methodical, curious, and comfortable working in cross-disciplinary teams; I am fluent in French (native) and English (B2 certified). I am available from October 2026 and fully open to relocating within the United States.
+
+Thank you for considering my application. I would welcome the opportunity to discuss how I could contribute to the M-Star team.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

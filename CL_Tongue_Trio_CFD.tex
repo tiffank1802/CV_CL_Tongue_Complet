@@ -1,0 +1,55 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=.8cm, top=.8cm, right=.8cm, bottom=.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{PhD Candidate -- CFD \& Numerical Simulation of Two-Phase Flows}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Doctoral Selection Committee\\CEA -- D\'epartement de Mod\'elisation des Syst\`emes et Structures (ISAS)\\Laboratoire de Mod\'elisation et Simulation en M\'ecanique des Fluides}{France}
+\date{\today}
+% \opening{Dear Members of the Committee,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application -- Code Development and Numerical Simulation of Gas Entrainment in Sodium-Cooled Fast Reactors}
+
+I am writing to apply for the PhD position on the development and numerical simulation of gas entrainment in sodium-cooled fast reactors, using the TrioCFD code developed by CEA. I am completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE, after an engineering cycle at ENSPY (Yaound\'e) with a strong fluid mechanics component. Understanding and modelling vortex-induced gas entrainment in free-surface flows, and contributing to an open-source CFD code with a front-tracking interface method, is exactly the kind of numerically demanding, safety-relevant problem I want to work on.
+
+\lettersection{Why this thesis}
+
+My Master's coursework covers Lagrangian and splitting methods for the Navier--Stokes equations, time integration schemes, and heat transfer, alongside the finite element method more broadly, which gives me a solid basis for understanding the numerical schemes underlying interface-tracking CFD codes. I am particularly motivated by the safety dimension of this project: predicting a phenomenon that depends on many coupled physical, geometrical and numerical parameters, in a context where getting the prediction wrong during the design phase can compromise the reliability of pump components in a primary circuit.
+
+\lettersection{How my background fits}
+
+Across my research projects, I have consistently focused on implementing numerical models from first principles and validating them rigorously against reference solutions rather than treating simulation tools as black boxes: for instance, I implemented and cross-validated two independent Python formulations of a physical failure criterion against analytical benchmarks and reference software, one of them 160 times faster while matching accuracy, an exercise in trading off computational cost against numerical rigour, which is central to CFD code development. During my current Master's research internship, I coupled Discrete Element Method simulations of a particle system with a Markov chain model, reconciling particle-scale transition data with macroscopic distributions, a two-scale reasoning process not unlike reconciling local interface phenomena, such as bubble entrainment, with system-level pump behaviour. I also completed an engineering internship investigating pump failures on industrial equipment, which gave me a practical, hands-on familiarity with centrifugal pump systems, complementing the numerical side of my training.
+
+I do not yet have direct experience with two-phase, free-surface flow simulation, interface-tracking methods or the TrioCFD code itself, but I have the fluid-mechanics and numerical-methods foundation, together with solid C/C++ and Python development skills, to contribute to and extend an existing CFD codebase, and I am motivated to build this specific expertise during the thesis.
+
+\lettersection{Availability}
+
+I am fluent in French (native) and English (B2 certified), methodical, and comfortable working in cross-disciplinary research environments. I am available to start on 1 October 2026 and fully mobile.
+
+Thank you for considering my application. I would be delighted to discuss my profile further.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

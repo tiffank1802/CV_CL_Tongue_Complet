@@ -1,0 +1,99 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=.4cm, top=1.1cm, right=.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Degree -- Mechanical Engineering \& Master in Numerical Solid Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tiffank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient
+  {PhD Selection Committee -- CIFRE Thesis\\
+   Centre des Matériaux -- Mines Paris PSL\\
+   63-65 rue Henri-Auguste Desbruères\\
+   91100 Corbeil-Essonnes, France}
+
+\letterdate{\today}
+
+\lettertitle{Application for the PhD Position -- Probabilistic Numerical Simulation and Artificial Intelligence for Predicting Low Resilience Points in Forged Steels}
+
+\letteropening{Dear Prof. Kerfriden, Dear Dr. Ammar, Dear Dr. Besson,}
+
+\letterclosing{%
+I remain fully available for an interview at your earliest convenience and look forward to hearing from you.}
+
+\begin{document}
+
+\makecvheader[C]
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{Motivation}
+
+The scientific question at the heart of this thesis --- understanding and predicting the
+variability of Charpy impact test results in mesosegregated forged steels --- represents,
+for me, an exceptional convergence of advanced computational mechanics, probabilistic
+modelling, and generative artificial intelligence. This is precisely the frontier at which
+my training and research interests are located, and where I wish to build my career as a
+researcher. I am very pleased to submit my application for this CIFRE position in
+partnership with FRAMATOME.
+
+\lettersection{Why my profile is a strong fit}
+
+I am currently completing a double degree in Mechanical Engineering and an MSc in
+Numerical Solid Mechanics (Centrale Lyon -- ENISE / ENSPY), complemented by a six-month
+research internship conducted jointly at IMT Mines Saint-Étienne and IMT Mines Albi.
+This internship, supervised by Guillaume Dumazer, Éric Serris, Cendrine Gatumel, and
+Éric Feulvarch, focuses on deterministic--stochastic coupling for the statistical
+characterisation of granular segregation dynamics using the Discrete Element Method
+(DEM) and Markov chains. It has given me directly transferable skills for the present
+thesis: probabilistic modelling of heterogeneous systems, Monte Carlo methods,
+uncertainty quantification, and end-to-end Python pipelines (NumPy, SciPy, PyTorch,
+Matplotlib).
+
+On the finite element side, I developed a complete 3D nonlinear FEM solver in
+Python/C++ (static, modal, and transient dynamic analyses) and applied it to validate
+the Dang Van multiaxial fatigue criterion. This solid grounding in nonlinear finite
+element computation under large transformations --- required to work with Zset on
+Charpy specimens --- is therefore firmly established in my practical experience.
+
+Regarding artificial intelligence, I carried out a project on Physics-Informed Neural
+Networks (PINNs, PyTorch) in collaboration with the LTDS laboratory, dedicated to the
+inverse identification of constitutive law parameters from compression test data. This
+work familiarised me with convolutional neural network architectures and ``gray-box''
+approaches combining physical constraints with machine learning --- two central pillars
+of this thesis, particularly for generating 3D mesosegregation fields from 2D
+observations and for the neural correction of simplified mechanical models.
+
+In addition, my project on microstructural image processing and segmentation (Python,
+NumPy, OpenCV) exposed me to the quantitative analysis of phase heterogeneity, directly
+relevant to the Nital-etched images exploited in your project.
+
+\lettersection{Why this project and this laboratory}
+
+The work of Pierre Kerfriden's group on probabilistic model reduction and deep learning
+applied to solid mechanics --- including recent results on graph-based defect criticality
+prediction and machine-learning-based plastic correction --- defines, in my view, one of
+the most promising directions in computational mechanics today. The CIFRE framework
+with FRAMATOME adds a strong industrial dimension: developing robust numerical tools
+with direct impact on the certification of safety-critical nuclear components, which
+fully aligns with my vision of rigorous and applicable research.
+
+I am available from October 1st, 2026, fully mobile geographically, and highly motivated
+to join the Centre des Matériaux to contribute to this ambitious project.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

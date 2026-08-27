@@ -1,0 +1,57 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=2cm, top=1.8cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double diplôme Ingénieur Génie Mécanique \& Master Mécanique Numérique}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{Doctoral Selection Committee\\ICUBE Laboratory – Université de Strasbourg}{Strasbourg, France}
+\date{\today}
+\opening{Dear Members of the Committee,}
+\closing{Yours sincerely,}
+\enclosure[Enclosed]{Curriculum Vitae, Academic transcripts}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application – Multi‑scale AI‑Driven Modelling and Fracture of SiC Ceramics}
+
+I am applying for the PhD position on “Modélisation Multi‑échelle Pilotée par l’Intelligence Artificielle et Analyse du Comportement à la Rupture des Céramiques en Carbure de Silicium” at ICUBE, Université de Strasbourg. I am a double‑degree student in Mechanical Engineering (Engineering degree) and Numerical Solid Mechanics (Master 2) at Centrale Lyon ENISE (graduating September 2026). My training in continuum mechanics, fracture mechanics, finite element modelling, and data‑driven methods is directly aligned with this project.
+
+\lettersection{Why this thesis?}
+
+Silicon carbide ceramics are critical for aerospace, nuclear and industrial applications. Understanding the link between their granular microstructure (grain morphology, intergranular phases, defects) and their effective thermoelastic properties and fracture toughness is a challenging multiscale problem. The combination of statistical microstructure generation, AI‑assisted feature extraction, FEM homogenization, and phase‑field/cohesive zone modelling for crack propagation is exactly the kind of integrated approach I want to pursue. I am particularly motivated by the opportunity to use machine learning (including neural networks) to reconstruct realistic 3D microstructures from experimental images.
+
+\lettersection{How my profile fits}
+
+My research experience provides a solid foundation for each aspect of this thesis:
+\begin{itemize}
+    \item \textbf{Microstructural modelling and homogenisation:} My Master internship at IMT Mines Albi involved coupling DEM simulations with a stochastic Markov chain to describe granular segregation. This required handling statistical distributions of grain‑scale properties – directly transferable to generating realistic SiC microstructures and homogenising their behaviour.
+    \item \textbf{Finite element method and fracture mechanics:} I independently developed a nonlinear FEM solver for fatigue failure prediction (Dang Van criterion) and validated it against benchmarks. I have a strong interest in crack initiation and propagation, and I am eager to learn cohesive zone models (CZM) and phase‑field methods within the FEM framework.
+    \item \textbf{Artificial intelligence and data‑driven approaches:} I built a Physics‑Informed Neural Network (PINN) for inverse identification of material parameters from experimental data. This demonstrates my ability to combine deep learning with physical constraints – a skill directly applicable to extracting microstructural features and building surrogate models.
+    \item \textbf{Programming and data analysis:} I am proficient in Python (NumPy, SciPy, PyTorch, Matplotlib), Matlab, and C/C++. I have experience processing experimental datasets and developing numerical pipelines.
+\end{itemize}
+
+\lettersection{Soft skills \& availability}
+I am methodical, curious, and team‑oriented. I am fluent in French (native) and English (B2 certified). I am available to start on 1 September 2026 and fully mobile to Strasbourg.
+Thank you for considering my application. I would be delighted to discuss how my profile can contribute to the ICUBE laboratory’s research on SiC ceramics.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}

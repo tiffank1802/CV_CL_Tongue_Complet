@@ -1,0 +1,79 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=1.1cm, right=1.4cm, bottom=1.1cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Double Diplôme Ingénieur Génie Mécanique \& Master Mécanique Numérique}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+\cvsection{Formation}
+\begin{cventries}
+  \cventry
+    {Double Diplôme – Ingénieur Génie Mécanique \& Master 2 Mécanique Numérique}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {2023 -- 2026 (attendu)}
+    {
+      \begin{cvitems}
+        \item Spécialisation en calcul de structures, mécanique des fluides numérique et méthodes numériques[cite: 1, 3].
+        \item Cours clés : Éléments Finis (FEM), Calcul Scientifique, Analyse d'incertitudes[cite: 1, 4].
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Expérience en Recherche \& Développement}
+\begin{cventries}
+  \cventry
+    {Stage Master – Couplage Déterministe-Stochastique (Modélisation Granulaire)}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mars 2026 -- Sept. 2026}
+    {
+      \begin{cvitems}
+        \item Développement d'un couplage DEM / Chaînes de Markov pour la simulation statistique[cite: 2, 3].
+        \item Implémentation de pipelines de calcul haute performance en Python (NumPy, SciPy, PyTorch)[cite: 1, 4].
+        \item Analyse de sensibilité Monte Carlo et optimisation de codes numériques[cite: 1, 3].
+      \end{cvitems}
+    }
+  \cventry
+    {Projet de Recherche – Développement d'un Solveur Éléments Finis (C++/Python)}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mars 2026}
+    {
+      \begin{cvitems}
+        \item Conception d'un solveur FEM non-linéaire (Critère de Dang Van) validé sur benchmarks analytiques[cite: 1, 2].
+        \item Déploiement en tant qu'application web pour la démonstration de calculs scientifiques[cite: 1, 3].
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Compétences Techniques}
+\begin{cvskills}
+  \cvskill{Développement}{Python (Expert), C/C++, Matlab, Fortran (notions), Git[cite: 4, 10].}
+  \cvskill{Simulation}{FEM, DEM, Interaction Fluide-Structure, Thermo-mécanique[cite: 3, 4].}
+  \cvskill{Numérique}{HPC, Plans d'expériences (DoE), Monte Carlo, Optimisation numérique[cite: 3, 5].}
+  \cvskill{Data Science}{Physics-Informed Neural Networks (PINN), Surrogate Modelling[cite: 1, 5].}
+  \cvskill{Langues}{Français (Maternel), Anglais (B2 certifié - Professionnel)[cite: 1, 6].}
+\end{cvskills}
+
+\cvsection{Informations Complémentaires}
+\begin{cvitems}
+  \item Disponibilité : Octobre 2026 – Mobilité totale (Pau / International)[cite: 1, 8].
+  \item Soft Skills : Esprit d'analyse, travail en équipe, rigueur scientifique[cite: 1, 10].
+\end{cvitems}
+
+\end{document}

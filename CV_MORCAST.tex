@@ -1,0 +1,152 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% Margin configuration
+\geometry{left=1.4cm, top=1.0cm, right=1.4cm, bottom=1.5cm, footskip=.5cm}
+
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{Computational Mechanics Engineer{\enskip\cdotp\enskip}MSc in Numerical Solid Mechanics}
+\address{65, Rue Jean Parot, 42000 Saint-Étienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\begin{document}
+\makecvheader
+
+%-------------------------------------------------------------------------------
+%	EDUCATION
+%-------------------------------------------------------------------------------
+\cvsection{Education}
+\begin{cventries}
+  \cventry
+    {Double Degree: Engineering Diploma (Mechanical Eng.) \& Master 2 in Numerical Solid Mechanics}
+    {Centrale Lyon - ENISE \& École Nationale Supérieure Polytechnique de Yaoundé (ENSPY)}
+    {Saint-Étienne, France / Yaoundé, Cameroon}
+    {2020 -- Sep. 2026 (Expected)}
+    {
+      \begin{cvitems}
+        \item {\textbf{Specialisation:} Advanced numerical simulation, computational thermomechanics, and scientific programming.}
+        \item {\textbf{Key Master Courses:} Finite Element Method (FEM), Continuum Mechanics, Nonlinear Mechanics, Heat Transfer, Fluid Dynamics, Materials Science \& Phase Transformations, Uncertainty Quantification.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	RESEARCH & PROFESSIONAL EXPERIENCE
+%-------------------------------------------------------------------------------
+\cvsection{Research \& Engineering Experience}
+\begin{cventries}
+  \cventry
+    {Master's Research Intern -- Deterministic-Stochastic Coupling for Complex Media Modeling}
+    {IMT Mines Albi \& IMT Mines Saint-Étienne}
+    {Albi / Saint-Étienne, France}
+    {Mar. 2026 -- Sep. 2026}
+    {
+      \begin{cvitems}
+        \item {Coupled physical Discrete Element Method (DEM) simulations with stochastic Markov chain models to capture dynamic multi-scale phenomena.}
+        \item {Extracted transition probabilities from heavy computational outputs to build macroscopic predictive models.}
+        \item {Executed comprehensive Design of Experiments (DoE) and statistical Monte Carlo sensitivity analyses.}
+        \item {Implemented full scientific computing and data-fusion pipelines natively in Python (NumPy, SciPy, PyTorch).}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Graduate Research Project -- Native Development of a C++/Python Nonlinear FEM Solver}
+    {Centrale Lyon -- ENISE}
+    {Saint-Étienne, France}
+    {Oct. 2025 -- Mar. 2026}
+    {
+      \begin{cvitems}
+        \item {Engineered a 3D non-linear, thermomechanical finite element solver from scratch using C++ and Python.}
+        \item {Successfully implemented mathematical frameworks to manage large structural deformations and multi-axial damage criteria.}
+        \item {Validated computational convergence and numerical accuracy against exact analytical solutions and commercial codes (Abaqus).}
+        \item {Deployed the core solver engine as an accessible web-based simulation tool (\texttt{huggingface.co/spaces/ktongue/simulations\_apps}).}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Graduate Research Project -- Physics-Informed Neural Networks (PINNs) \& Surrogate Modeling}
+    {Centrale Lyon -- ENISE (collaboration with LTDS Laboratory)}
+    {Saint-Étienne, France}
+    {2025}
+    {
+      \begin{cvitems}
+        \item {Constructed hybrid artificial intelligence architectures in PyTorch, embedding physical conservation equations (heat equation, elasticity) within deep learning frameworks.}
+        \item {Resolved data-driven inverse problems for the rapid identification of complex constitutive material laws.}
+        \item {Built fully automated ML pipelines (preprocessing, hyperparameter tuning) directly applicable to creating Digital Twins.}
+      \end{cvitems}
+    }
+
+  \cventry
+    {Academic Project -- Microstructure Partitioning \& Image Segmentation}
+    {École des Mines de Saint-Étienne}
+    {Saint-Étienne, France}
+    {Feb. 2025 -- Jun. 2025}
+    {
+      \begin{cvitems}
+        \item {Segmented and processed complex material microstructural images using Python (OpenCV, SciPy) to extract precise geometric features and statistical phase distributions.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	TECHNICAL SKILLS
+%-------------------------------------------------------------------------------
+\cvsection{Technical Skills}
+\begin{cvskills}
+  \cvskill{Scientific Programming}{Python (NumPy, SciPy, PyTorch, Pandas), C/C++, Fortran (Basics), MATLAB, Git, Linux.}
+  \cvskill{Computational Mechanics}{FEM (Custom C++ codes, Abaqus), Computational Fluid Dynamics (CFD basics), Thermomechanics.}
+  \cvskill{Model Reduction \& ML}{Physics-Informed Neural Networks (PINNs), Surrogate Modeling, Data-driven prediction models.}
+  \cvskill{Stochastics \& UQ}{Monte Carlo simulations, Design of Experiments (DoE), Sensitivity analysis.}
+  \cvskill{Materials \& Physics}{Solidification processes, Phase transformations, Heat transfer, Continuum mechanics.}
+  \cvskill{Languages}{French (Native), English (B2 Certified -- Professional and Scientific Fluency).}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+%	CERTIFICATIONS
+%-------------------------------------------------------------------------------
+\cvsection{Certifications}
+\begin{cventries}
+  \cventry
+    {Professional Analytics \& Computation Certifications}
+    {MathWorks, Google, IBM}
+    {}
+    {2024 -- 2025}
+    {
+      \begin{cvitems}
+        \item {\textbf{Google \& IBM:} Advanced Data Analytics and Data Analyst Professional Certificates (Python, Machine Learning, Statistics).}
+        \item {\textbf{MathWorks:} MATLAB Certified, Simulink Onramp, Computer Vision Onramp.}
+      \end{cvitems}
+    }
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+%	REFERENCES
+%-------------------------------------------------------------------------------
+\cvsection{References}
+\begin{cvitems}
+  \item {\textbf{Guillaume DUMAZER} -- \textit{MINES Saint-Étienne} \textbar{} \href{mailto:guillaume.dumazer@emse.fr}{guillaume.dumazer@emse.fr}}
+  \item {\textbf{Eric SERRIS} -- \textit{MINES Saint-Étienne} \textbar{} \href{mailto:serris@emse.fr}{serris@emse.fr}}
+  \item {\textbf{Cendrine GATUMEL} -- \textit{IMT Mines Albi} \textbar{} \href{mailto:cendrine.gatumel@mines-albi.fr}{cendrine.gatumel@mines-albi.fr}}
+  \item {\textbf{Eric FEULVARCH} -- \textit{Centrale Lyon - ENISE} \textbar{} \href{mailto:eric.feulvarch@enise.fr}{eric.feulvarch@enise.fr}}
+\end{cvitems}
+
+%-------------------------------------------------------------------------------
+%	ADDITIONAL INFORMATION
+%-------------------------------------------------------------------------------
+\vspace{2mm}
+\cvsection{Additional Information}
+\begin{cvitems}
+  \item {\textbf{Availability:} Available starting October 2026. Fully mobile to Sophia Antipolis / Île-de-France.}
+  \item {\textbf{Research Interests:} Model Order Reduction (MOR), Digital Twins, Computational Mechanics, Scientific Machine Learning.}
+\end{cvitems}
+
+\end{document}

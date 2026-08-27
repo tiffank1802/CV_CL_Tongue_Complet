@@ -1,0 +1,55 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=.8cm, top=.8cm, right=.8cm, bottom=.8cm, footskip=.5cm}
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+\name{Kevin}{Tongue}
+\position{PhD Candidate -- AI-Enriched Stochastic \& CFD Modelling of Coating Microstructures}
+\address{65, Rue Jean Parot, 42000 Saint-\'Etienne, France}
+\mobile{(+33) 6 98 06 37 69}
+\email{tonguekevin00@gmail.com}
+\github{tittank1802}
+\linkedin{tongue-kevin-52b100330}
+
+\recipient{E. Abisset-Chavanne, S. Glockner (I2M-Bordeaux)\\V. Rat (IRCER-Limoges)}{Bordeaux / Limoges, France}
+\date{\today}
+% \opening{Dear Members of the Committee,}
+% \closing{Yours sincerely,}
+% \enclosure[Enclosed]{Curriculum Vitae}
+
+\begin{document}
+\makecvheader
+\makelettertitle
+
+\begin{cvletter}
+
+\lettersection{PhD Application -- AI/CFD Modelling of Suspension Plasma Sprayed Coatings (ANR, I2M-Bordeaux / IRCER-Limoges / Safran Tech)}
+
+I am writing to apply for the ANR-funded PhD position on AI-enriched stochastic and CFD modelling of suspension plasma sprayed coatings, in collaboration with Safran Tech. I am completing a double degree in Mechanical Engineering and a Master 2 in Numerical Solid Mechanics at Centrale Lyon -- ENISE, after an engineering cycle at ENSPY (Yaound\'e) with a strong fluid mechanics and materials component. The three-tier approach at the core of this project, droplet-scale CFD, a stochastic representation of spray conditions, and a neural network predicting coating-scale states, matches closely with research I have already carried out at a smaller scale.
+
+\lettersection{Why this thesis}
+
+Predicting a final microstructural state, dense or columnar, from an initial volume-fraction field and impact parameters, while properly quantifying the reliability of that prediction, is a compelling problem because it requires combining physical modelling, stochastic representation and interpretable machine learning rather than treating any one of them as sufficient on its own. I am particularly motivated by the idea of using a neural network to go beyond what full CFD simulation of the whole spraying process can achieve, while keeping the tool verifiable against additional CFD runs.
+
+\lettersection{How my background fits}
+
+During my current Master's research internship at IMT Mines Albi and IMT Mines Saint-\'Etienne, I coupled Discrete Element Method simulations, a fine-scale physical model, with an inhomogeneous Markov chain model to statistically represent macroscopic segregation dynamics, following exactly the logic proposed here: fine-scale simulation feeding a stochastic representation that is in turn used for macroscopic prediction. I designed this coupling as an object-oriented Python library and validated it through a Design of Experiments plan and Monte Carlo sensitivity analysis, giving me direct experience quantifying prediction uncertainty. In a separate project with the LTDS laboratory, I built a Physics-Informed Neural Network in PyTorch that predicts physical field states from initial conditions and boundary constraints, validated against an independent FEM simulation, an approach directly analogous to predicting a post-impact volume-fraction field from a pre-impact state. I also developed microstructural image segmentation algorithms (Python, OpenCV) to extract geometric features and statistically characterise material phases, which gives me hands-on experience processing image-like field data to characterise internal structure, transferable to distinguishing dense and columnar coating topologies.
+
+I do not yet have direct experience with two-phase droplet-impact CFD, the Notus code, or production Fortran development, but I have solid Python programming skills, basic Fortran, and the numerical-methods and stochastic-modelling background to contribute quickly to the AI/CFD component of this project, and I am motivated to build the missing domain-specific expertise during the thesis.
+
+\lettersection{Availability}
+
+I am fluent in French (native) and English (B2 certified), methodical, and comfortable working in cross-disciplinary, industry-academia collaborations. I am available to start on 1 October 2026 and fully mobile.
+
+Thank you for considering my application. I would be delighted to discuss my profile further, and I am enclosing my CV along with my transcripts as requested.
+
+\end{cvletter}
+
+\makeletterclosing
+
+\end{document}
